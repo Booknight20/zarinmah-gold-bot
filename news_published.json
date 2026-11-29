@@ -49310,5 +49310,29 @@
     "group_message_id": 3676,
     "fully_published": true,
     "last_checked_at": "2026-11-28T23:10:38.636448+00:00"
+  },
+  "b4e157aaf38606d43afb2eb72e5fc01d9f672a51532b081699d657758a8692d6": {
+    "title": "قیمت این وانت ۷۲ ساله ۱۳ میلیارد تومان است/ شورولت ۳۱۰۰ دوباره متولد می شود + عکس",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311379-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%DB%8C%D9%86-%D9%88%D8%A7%D9%86%D8%AA-%D8%B3%D8%A7%D9%84%D9%87-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA-%D8%B4%D9%88%D8%B1%D9%88%D9%84%D8%AA-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%AA%D9%88%D9%84%D8%AF-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B9%DA%A9%D8%B3",
+    "telegram_message_ids": [
+      3917
+    ],
+    "eitaa_message_ids": [
+      184445025
+    ],
+    "group_message_ids": [
+      3680
+    ],
+    "content_hash": "3f849c48ee5031d19a6625fdc662f0e321fc297fcd9beb5c5b6bd768329133ad",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-29T03:57:39.702805+00:00",
+    "telegram_message_id": 3917,
+    "eitaa_last_sent_at": "2026-11-29T03:57:40.944670+00:00",
+    "eitaa_message_id": 184445025,
+    "group_last_sent_at": "2026-11-29T03:57:42.608703+00:00",
+    "group_message_id": 3680,
+    "fully_published": true,
+    "last_checked_at": "2026-11-29T03:57:42.680330+00:00"
   }
 }
