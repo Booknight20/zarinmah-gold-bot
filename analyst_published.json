@@ -70144,5 +70144,77 @@
     "group_sent_at": "2026-11-30T00:40:23.917931+03:30",
     "group_message_id": 3747,
     "published_at": "2026-11-30T00:40:23.985491+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26556": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "بیت کوین دوباره به بالای ۶۰ هزار دلار رفت و میتونه نوید بازگشایی مثبت طلا و نقره جهانی تو چند ساعت آینده باشه.",
+      "summary": "بیت کوین دوباره به بالای ۶۰ هزار دلار رفت و میتونه نوید بازگشایی مثبت طلا و نقره جهانی تو چند ساعت آینده باشه. یه نکته جالب هم خدمتتون بگم شنبه یکشنبه که بازار جهانی بسته هستن ، رمز ارز طلای جهانی با نماد xauusdt تو صرافی بایننس معامله میشه چون معاملات کریپتوها…",
+      "full_text": "بیت کوین دوباره به بالای ۶۰ هزار دلار رفت و میتونه نوید بازگشایی مثبت طلا و نقره جهانی تو چند ساعت آینده باشه. یه نکته جالب هم خدمتتون بگم شنبه یکشنبه که بازار جهانی بسته هستن ، رمز ارز طلای جهانی با نماد xauusdt تو صرافی بایننس معامله میشه چون معاملات کریپتوها…",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26556",
+      "analysis_score": 22,
+      "market_matches": [
+        "طلا",
+        "دلار",
+        "ارز",
+        "نماد",
+        "بیت کوین",
+        "بیت‌کوین",
+        "کریپتو"
+      ],
+      "analysis_matches": [
+        "معامله"
+      ],
+      "market_groups": [
+        "gold",
+        "currency",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 262,
+      "content_complete_from_source": true,
+      "collected_at": "2026-11-30T06:26:00.782681+03:30"
+    },
+    "content_signature": "eb73c73559f298677275809659e6de99f286bf2da5ddc75ad6fd8d1f234cd5e4",
+    "first_seen_at": "2026-11-30T06:26:20.171121+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      3988
+    ],
+    "telegram_last_success_at": "2026-11-30T06:26:20.727622+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-11-30T06:26:20.797428+03:30",
+    "telegram_message_id": 3988,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      184601617
+    ],
+    "eitaa_last_success_at": "2026-11-30T06:26:22.430405+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-11-30T06:26:22.498804+03:30",
+    "eitaa_message_id": 184601617,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      3751
+    ],
+    "group_last_success_at": "2026-11-30T06:26:23.108985+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-11-30T06:26:23.180019+03:30",
+    "group_message_id": 3751,
+    "published_at": "2026-11-30T06:26:23.247947+03:30"
   }
 }
