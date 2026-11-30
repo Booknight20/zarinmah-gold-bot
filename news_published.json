@@ -50150,5 +50150,485 @@
     "group_message_id": 3750,
     "fully_published": true,
     "last_checked_at": "2026-11-30T02:56:19.890080+00:00"
+  },
+  "6a18df4445b6b092d6c832afbce5417e9eae126a5b465dd8aeef0bd4744dd4ce": {
+    "title": "دستگیری متهم کلاهبرداری در معاملات طلا",
+    "source": "مهر",
+    "link": "https://www.mehrnews.com/news/7028171/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D8%AA%D9%87%D9%85-%DA%A9%D9%84%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%B7%D9%84%D8%A7",
+    "telegram_message_ids": [
+      3990
+    ],
+    "eitaa_message_ids": [
+      184702764
+    ],
+    "group_message_ids": [
+      3753
+    ],
+    "content_hash": "ed4b643dd85fa6382c73df0aa68fe9bda4be2cc62c9bacb75c2781524cd7fab8",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:42:32.364849+00:00",
+    "telegram_message_id": 3990,
+    "eitaa_last_sent_at": "2026-11-30T12:42:33.573692+00:00",
+    "eitaa_message_id": 184702764,
+    "group_last_sent_at": "2026-11-30T12:42:35.297905+00:00",
+    "group_message_id": 3753,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:42:35.378794+00:00"
+  },
+  "00ec1d0e18b22042273b6ffce5472aa278cde466eb86f70106b9b3b157f6c146": {
+    "title": "7 روز صعودی بورس",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4311676-%D8%B1%D9%88%D8%B2-%D8%B5%D8%B9%D9%88%D8%AF%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3",
+    "telegram_message_ids": [
+      3991
+    ],
+    "eitaa_message_ids": [
+      184702772
+    ],
+    "group_message_ids": [
+      3754
+    ],
+    "content_hash": "38d798f0506849a243cc15b6099da4aa8b14d2e5f8f2bf555d5edeb4db828413",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:42:37.080068+00:00",
+    "telegram_message_id": 3991,
+    "eitaa_last_sent_at": "2026-11-30T12:42:38.099133+00:00",
+    "eitaa_message_id": 184702772,
+    "group_last_sent_at": "2026-11-30T12:42:39.760372+00:00",
+    "group_message_id": 3754,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:42:39.840323+00:00"
+  },
+  "feca034fb69b67d2f353f9f755b34694a273924c19b4f66ebdeda79ebe58e3af": {
+    "title": "نرخ دلار، طلا و یورو امروز دوشنبه ۹ آذر ۱۴۰۵ / کاهش قیمت طلا و سکه",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311643-%D9%86%D8%B1%D8%AE-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7-%DB%8C%D9%88%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
+    "telegram_message_ids": [
+      3992
+    ],
+    "eitaa_message_ids": [
+      184702782
+    ],
+    "group_message_ids": [
+      3755
+    ],
+    "content_hash": "bf57cac940f9a5a74b41e534ca0e2cbbd78d82ecffa7941c430ea8c9b6f6e3b3",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:42:41.572035+00:00",
+    "telegram_message_id": 3992,
+    "eitaa_last_sent_at": "2026-11-30T12:42:42.740780+00:00",
+    "eitaa_message_id": 184702782,
+    "group_last_sent_at": "2026-11-30T12:42:44.474619+00:00",
+    "group_message_id": 3755,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:42:44.556547+00:00"
+  },
+  "1873e634f7f2176bd914661862de63d1e7c5af0482c07ab52460738615555282": {
+    "title": "پنج سال مدیریت در سالکو؛ از عبور از تعهدات ارزی تا جانشین پروری مدیران صنعتی و اعتماد به جوانان بومی",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B1-104/4311667-%D9%BE%D9%86%D8%AC-%D8%B3%D8%A7%D9%84-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84%DA%A9%D9%88-%D8%A7%D8%B2-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%AA%D8%A7-%D8%AC%D8%A7%D9%86%D8%B4%DB%8C%D9%86-%D9%BE%D8%B1%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A8%D9%87-%D8%AC%D9%88%D8%A7%D9%86%D8%A7%D9%86-%D8%A8%D9%88%D9%85%DB%8C",
+    "telegram_message_ids": [
+      3993
+    ],
+    "eitaa_message_ids": [
+      184702791
+    ],
+    "group_message_ids": [
+      3756
+    ],
+    "content_hash": "359667bd3a1dd3bb16722642693a55ca6feb8b72b440c9b64b54ba7c70a3bfd0",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:42:46.305281+00:00",
+    "telegram_message_id": 3993,
+    "eitaa_last_sent_at": "2026-11-30T12:42:47.352503+00:00",
+    "eitaa_message_id": 184702791,
+    "group_last_sent_at": "2026-11-30T12:42:49.021643+00:00",
+    "group_message_id": 3756,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:42:49.102298+00:00"
+  },
+  "2e322dcbed944ecb69a7a3c6d176a788c8ac7e28a26e0bf65c289e6c395bae7c": {
+    "title": "قیمت سکه، نیم سکه و ربع سکه امروز دوشنبه ۹ آذر ۱۴۰۵ / کاهش قیمت سکه",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311642-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87",
+    "telegram_message_ids": [
+      3994
+    ],
+    "eitaa_message_ids": [
+      184702798
+    ],
+    "group_message_ids": [
+      3757
+    ],
+    "content_hash": "6151d8864cf20fe3ce88565ec7baecbc3d4cc9154c24b116d42f391a565133a6",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:42:50.802854+00:00",
+    "telegram_message_id": 3994,
+    "eitaa_last_sent_at": "2026-11-30T12:42:51.891361+00:00",
+    "eitaa_message_id": 184702798,
+    "group_last_sent_at": "2026-11-30T12:42:53.604035+00:00",
+    "group_message_id": 3757,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:42:53.684351+00:00"
+  },
+  "5fba04c6d717d5c25e1f12e20aa11252e34d2f79bf8f069499cf3c95f7681bcd": {
+    "title": "قیمت طلا امروز دوشنبه ۹ آذر ۱۴۰۵/ کاهش قیمت طلا",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311623-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
+    "telegram_message_ids": [
+      3995
+    ],
+    "eitaa_message_ids": [
+      184702808
+    ],
+    "group_message_ids": [
+      3758
+    ],
+    "content_hash": "c8357afa07e14f40fe427fe576e8fdd5f2c0d136d60c1a38e0a360162c451e82",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:42:55.389501+00:00",
+    "telegram_message_id": 3995,
+    "eitaa_last_sent_at": "2026-11-30T12:42:56.509907+00:00",
+    "eitaa_message_id": 184702808,
+    "group_last_sent_at": "2026-11-30T12:42:58.135728+00:00",
+    "group_message_id": 3758,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:42:58.218328+00:00"
+  },
+  "8c5689fde06cb904eac2f1399de0c2995763792247d2edffb2f88c566b9119cd": {
+    "title": "قیمت طلا و سکه امروز دوشنبه ۹ آذر ۱۴۰۵ / کاهش قیمت طلای ۱۸ عیار و سکه امامی",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311621-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%A7%D9%85%DB%8C",
+    "telegram_message_ids": [
+      3996
+    ],
+    "eitaa_message_ids": [
+      184702816
+    ],
+    "group_message_ids": [
+      3759
+    ],
+    "content_hash": "de1d83b00eb9a2d319a4e6d5f44b2bb7c066166ce3b1378bfc938e8a9dd939e7",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:42:59.955352+00:00",
+    "telegram_message_id": 3996,
+    "eitaa_last_sent_at": "2026-11-30T12:43:01.111116+00:00",
+    "eitaa_message_id": 184702816,
+    "group_last_sent_at": "2026-11-30T12:43:02.887525+00:00",
+    "group_message_id": 3759,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:02.968016+00:00"
+  },
+  "406a20468eb5534b42a1de04fc30f19597bf2fca92e4bcdf44baa40b229e2cde": {
+    "title": "به زودی؛ عرضه قطعات مسکوک طلا توسط بانک ملی",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311664-%D8%A8%D9%87-%D8%B2%D9%88%D8%AF%DB%8C-%D8%B9%D8%B1%D8%B6%D9%87-%D9%82%D8%B7%D8%B9%D8%A7%D8%AA-%D9%85%D8%B3%DA%A9%D9%88%DA%A9-%D8%B7%D9%84%D8%A7-%D8%AA%D9%88%D8%B3%D8%B7-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D9%84%DB%8C",
+    "telegram_message_ids": [
+      3997
+    ],
+    "eitaa_message_ids": [
+      184702825
+    ],
+    "group_message_ids": [
+      3760
+    ],
+    "content_hash": "322b64bc5c26edb7fab00f0a1db2c9c9301fcf12f58658528639c617ebddd7f5",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:04.678035+00:00",
+    "telegram_message_id": 3997,
+    "eitaa_last_sent_at": "2026-11-30T12:43:05.767655+00:00",
+    "eitaa_message_id": 184702825,
+    "group_last_sent_at": "2026-11-30T12:43:07.429335+00:00",
+    "group_message_id": 3760,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:07.510568+00:00"
+  },
+  "53b60ab733850afd2d1e9137600e91b0b21f576ad79b412e392f9896b75cf1d9": {
+    "title": "گزارش بازار سرمایه امروز ۹ آذر ۱۴۰۵ / بورس رکورد تاریخی ارزش معاملات را شکست/ شاخص کل از قله ۹.۲ میلیون واحدی عقب نشست",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/live/2308763/%D8%A8%D9%88%D8%B1%D8%B3-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%DA%A9%D8%B1%D8%AF-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D8%A8%D9%87-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%DB%B9-%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
+    "telegram_message_ids": [
+      3998
+    ],
+    "eitaa_message_ids": [
+      184702832
+    ],
+    "group_message_ids": [
+      3761
+    ],
+    "content_hash": "975a04905cce08df42dbd42e86382144b80159830661a37cedb99ea8c8d4d03e",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:09.239699+00:00",
+    "telegram_message_id": 3998,
+    "eitaa_last_sent_at": "2026-11-30T12:43:10.331601+00:00",
+    "eitaa_message_id": 184702832,
+    "group_last_sent_at": "2026-11-30T12:43:11.970727+00:00",
+    "group_message_id": 3761,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:12.052000+00:00"
+  },
+  "a530a26575fe35b609e42c3bc24b91179713aa44cc90b8a03bd1da65a96c6cd1": {
+    "title": "عیارسنجی نسخه ۲۰ هزار دلاری بانک مرکزی / وزیر اقتصاد باید با بسنت کری می خواند، نه همتی / دلار از مسیر صعودی بازمی گردد؟",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2308613/%D8%B9%DB%8C%D8%A7%D8%B1%D8%B3%D9%86%D8%AC%DB%8C-%D9%86%D8%B3%D8%AE%D9%87-%DB%B2%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D8%A7",
+    "telegram_message_ids": [
+      3999
+    ],
+    "eitaa_message_ids": [
+      184702839
+    ],
+    "group_message_ids": [
+      3762
+    ],
+    "content_hash": "737f3c63f194a30f648067881c812f5ed0cf141a00ceef37e190fe9b6985296a",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:13.767292+00:00",
+    "telegram_message_id": 3999,
+    "eitaa_last_sent_at": "2026-11-30T12:43:14.920311+00:00",
+    "eitaa_message_id": 184702839,
+    "group_last_sent_at": "2026-11-30T12:43:16.570504+00:00",
+    "group_message_id": 3762,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:16.651493+00:00"
+  },
+  "37fbaca92677daa25584b3dbb8f5677fbf48cfecad8a331e0a5a2c029ee7c281": {
+    "title": "قیمت خودرو امروز ۹ آذرماه ۱۴۰۵/ افت قدرت خرید، جلوی جهش های سنگین قیمت را گرفت؛ دنا ۴ میلیارد و ۵۲۰ میلیون تومان شد + جدول",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2308724/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B9-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A7%D9%81%D8%AA-%D9%82%D8%AF%D8%B1%D8%AA-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AC%D9%84%D9%88%DB%8C-%D8%AC%D9%87%D8%B4-%D9%87%D8%A7%DB%8C-%D8%B3%D9%86%DA%AF%DB%8C%D9%86",
+    "telegram_message_ids": [
+      4000
+    ],
+    "eitaa_message_ids": [
+      184702847
+    ],
+    "group_message_ids": [
+      3763
+    ],
+    "content_hash": "64c42957a88fe0a4f23e6ab225f78c7ee98c4b82d7b31e45cdc7a4faef279c6f",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:18.358491+00:00",
+    "telegram_message_id": 4000,
+    "eitaa_last_sent_at": "2026-11-30T12:43:19.531352+00:00",
+    "eitaa_message_id": 184702847,
+    "group_last_sent_at": "2026-11-30T12:43:21.213470+00:00",
+    "group_message_id": 3763,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:21.294218+00:00"
+  },
+  "7b38fcf956ead8e808d887fe00b7a16c781cdf93a2ac9225edec73846e9caece": {
+    "title": "قیمت سکه ظهر امروز ۹ آذر ۱۴۰۵/ سکه ۲۶۴ میلیون و ۴۰۰ هزار تومان قیمت خورد + جدول",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2308832/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B3%DA%A9%D9%87-%DB%B2%DB%B6%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88-%DB%B4%DB%B0%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86",
+    "telegram_message_ids": [
+      4001
+    ],
+    "eitaa_message_ids": [
+      184702853
+    ],
+    "group_message_ids": [
+      3764
+    ],
+    "content_hash": "9197ec2e36a721765105ad177fa622844d10f9301adbadd3d71497d2ced29709",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:23.025531+00:00",
+    "telegram_message_id": 4001,
+    "eitaa_last_sent_at": "2026-11-30T12:43:23.606662+00:00",
+    "eitaa_message_id": 184702853,
+    "group_last_sent_at": "2026-11-30T12:43:25.236551+00:00",
+    "group_message_id": 3764,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:25.317590+00:00"
+  },
+  "ab188f8c57feeea5302f8d928c42453a24b0da32d1ae380a8719613b4fba5541": {
+    "title": "قیمت طلا امروز ۹ آذر ۱۴۰۵/ مثقال طلا ۱۱۲ میلیون و ۶۴۰ هزار تومان شد + جدول",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2308829/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%85%D8%AB%D9%82%D8%A7%D9%84-%D8%B7%D9%84%D8%A7-%DB%B1%DB%B1%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88-%DB%B6%DB%B4%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86",
+    "telegram_message_ids": [
+      4002
+    ],
+    "eitaa_message_ids": [
+      184702857
+    ],
+    "group_message_ids": [
+      3765
+    ],
+    "content_hash": "39c95d97db81b7443ec3f0f0eca17dc8f128de5311f936dbaf906c6f305ca529",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:27.082770+00:00",
+    "telegram_message_id": 4002,
+    "eitaa_last_sent_at": "2026-11-30T12:43:28.194569+00:00",
+    "eitaa_message_id": 184702857,
+    "group_last_sent_at": "2026-11-30T12:43:29.835139+00:00",
+    "group_message_id": 3765,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:29.916297+00:00"
+  },
+  "e23c383ffb6081055c2b6aeceb605de2f58c5367b54e0e942f35d84d49113c7c": {
+    "title": "شما نظر بدهید/ بانک مرکزی چگونه می تواند روند افزایشی قیمت ارز را متوقف کند؟",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2307998/%D8%B4%D9%85%D8%A7-%D9%86%D8%B8%D8%B1-%D8%A8%D8%AF%D9%87%DB%8C%D8%AF-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%B1%D9%88%D9%86%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D8%B1%D8%B2-%D8%B1%D8%A7-%D9%85%D8%AA%D9%88%D9%82%D9%81",
+    "telegram_message_ids": [
+      4003
+    ],
+    "eitaa_message_ids": [
+      184702869
+    ],
+    "group_message_ids": [
+      3766
+    ],
+    "content_hash": "9e81a975c32c1adc1405bbcf110d9c004fb950dcb34617f3d8635dfcb4d508ec",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:31.633826+00:00",
+    "telegram_message_id": 4003,
+    "eitaa_last_sent_at": "2026-11-30T12:43:32.225769+00:00",
+    "eitaa_message_id": 184702869,
+    "group_last_sent_at": "2026-11-30T12:43:33.892131+00:00",
+    "group_message_id": 3766,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:33.972761+00:00"
+  },
+  "fd8553fb234f7cdd1c20eb45cec6a726631f39f17d3f0a08d73d572050eabde1": {
+    "title": "طلا در آستانه ثبت سومین افت ماهانه متوالی؛ اونس طلا در بازار معاملات آتی ۳۶۷۲ دلار شد/ قیمت جدید طلای جهانی امروز ۹ آذر ۱۴۰۵",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2308731/%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%AB%D8%A8%D8%AA-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%A7%D9%81%D8%AA-%D9%85%D8%A7%D9%87%D8%A7%D9%86%D9%87-%D9%85%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D8%A7%D9%88%D9%86%D8%B3-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+    "telegram_message_ids": [
+      4004
+    ],
+    "eitaa_message_ids": [
+      184702879
+    ],
+    "group_message_ids": [
+      3767
+    ],
+    "content_hash": "1ebbb378ee93390155465ff07f5ded094fe0d28023466aeb34b33a9a94a1aa31",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:35.703461+00:00",
+    "telegram_message_id": 4004,
+    "eitaa_last_sent_at": "2026-11-30T12:43:36.867839+00:00",
+    "eitaa_message_id": 184702879,
+    "group_last_sent_at": "2026-11-30T12:43:38.574146+00:00",
+    "group_message_id": 3767,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:38.654697+00:00"
+  },
+  "9a9b446d236e3eb14ae3cd53d8dca82ea1f63cb2f1f3ec516d94bcd9c6b88499": {
+    "title": "قیمت طلا امروز ۹ آذر ۱۴۰۵ در زمان بازگشایی بازار/ مثقال طلا ۱۱۴ میلیون و ۵۸۰ هزار تومان شد + جدول",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2308670/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%D8%AB%D9%82%D8%A7%D9%84-%D8%B7%D9%84%D8%A7-%DB%B1%DB%B1%DB%B4",
+    "telegram_message_ids": [
+      4005
+    ],
+    "eitaa_message_ids": [
+      184702884
+    ],
+    "group_message_ids": [
+      3768
+    ],
+    "content_hash": "604808812b56f6559b41c5d5e49d172d19693b9d14786e16155560ba250e06e6",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:40.347721+00:00",
+    "telegram_message_id": 4005,
+    "eitaa_last_sent_at": "2026-11-30T12:43:40.933557+00:00",
+    "eitaa_message_id": 184702884,
+    "group_last_sent_at": "2026-11-30T12:43:42.553857+00:00",
+    "group_message_id": 3768,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:42.635697+00:00"
+  },
+  "182586d580e17bdaaa23fd012951e420957b93003bc51082bb0a22d3ced487bb": {
+    "title": "جشن بورس ۹ میلیونی زیر سایه دلار ۳۰۰ هزار تومانی / سهامداران واقعاً سود کرده اند؟",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2308420/%D8%AC%D8%B4%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%DB%B9-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B3%D8%A7%DB%8C%D9%87-%D8%AF%D9%84%D8%A7%D8%B1-%DB%B3%DB%B0%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%B3%D9%87%D8%A7%D9%85%D8%AF%D8%A7%D8%B1%D8%A7%D9%86",
+    "telegram_message_ids": [
+      4006
+    ],
+    "eitaa_message_ids": [
+      184702887
+    ],
+    "group_message_ids": [
+      3769
+    ],
+    "content_hash": "0233c507a275cbac0ade6f857ef54c23cbde32439d0f98addaa5be6994ea8189",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:44.367553+00:00",
+    "telegram_message_id": 4006,
+    "eitaa_last_sent_at": "2026-11-30T12:43:45.496353+00:00",
+    "eitaa_message_id": 184702887,
+    "group_last_sent_at": "2026-11-30T12:43:47.190205+00:00",
+    "group_message_id": 3769,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:47.272202+00:00"
+  },
+  "e86292bdd10807c010c0cc0fdbe1f3e82d62a3ce0a880f92d033251fd0d49667": {
+    "title": "تولیدکننده را وادار نکنید که ارز صادراتی اش را بفروشد و دوباره برای خرید ارز روانه بازار شود",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2308692/%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%B1%D8%A7-%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%86%DA%A9%D9%86%DB%8C%D8%AF-%DA%A9%D9%87-%D8%A7%D8%B1%D8%B2-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B4-%D8%B1%D8%A7-%D8%A8%D9%81%D8%B1%D9%88%D8%B4%D8%AF-%D9%88-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87",
+    "telegram_message_ids": [
+      4007
+    ],
+    "eitaa_message_ids": [
+      184702896
+    ],
+    "group_message_ids": [
+      3770
+    ],
+    "content_hash": "6f4eff97b1edc73c24b53c5bde4ae86b56f9c07c2c0b3b32ba8afe2bcd6570df",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:49.019258+00:00",
+    "telegram_message_id": 4007,
+    "eitaa_last_sent_at": "2026-11-30T12:43:49.600051+00:00",
+    "eitaa_message_id": 184702896,
+    "group_last_sent_at": "2026-11-30T12:43:51.271738+00:00",
+    "group_message_id": 3770,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:51.352530+00:00"
+  },
+  "b5fc5ff57bc1e8b31ec241603da5b1246b9b17586ecc3c7a830a937243ec621a": {
+    "title": "عقب نشینی دلار آزاد از کانال ۳۰۰ هزار تومانی/ تداوم روند افزایشی نرخ حواله ها",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4205323/%D8%B9%D9%82%D8%A8-%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%A7%D8%B2-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%DB%B3%DB%B0%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%B1%D9%88%D9%86%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4%DB%8C-%D9%86%D8%B1%D8%AE-%D8%AD%D9%88%D8%A7%D9%84%D9%87%D9%87%D8%A7",
+    "telegram_message_ids": [
+      4008
+    ],
+    "eitaa_message_ids": [
+      184702901
+    ],
+    "group_message_ids": [
+      3771
+    ],
+    "content_hash": "da35b541a3f320a3aa01378ecd8aacc31b31086794070dce2ab7fc015b1756ed",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:53.067264+00:00",
+    "telegram_message_id": 4008,
+    "eitaa_last_sent_at": "2026-11-30T12:43:53.654778+00:00",
+    "eitaa_message_id": 184702901,
+    "group_last_sent_at": "2026-11-30T12:43:55.315801+00:00",
+    "group_message_id": 3771,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:55.396717+00:00"
+  },
+  "07563e235ed5da685fd2b175cc17792729e58154c66e479093a171ce2943500c": {
+    "title": "سوددهی متوالی بورس و جابجایی سنگین نقدینگی؛ بازدهی شاخص چند درصد شد؟",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4205291/%D8%B3%D9%88%D8%AF%D8%AF%D9%87%DB%8C-%D9%85%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D9%88-%D8%AC%D8%A7%D8%A8%D8%AC%D8%A7%DB%8C%DB%8C-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%86%D9%82%D8%AF%DB%8C%D9%86%DA%AF%DB%8C-%D8%A8%D8%A7%D8%B2%D8%AF%D9%87%DB%8C-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%86%D9%86%D8%AF-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%B4%D8%AF",
+    "telegram_message_ids": [
+      4009
+    ],
+    "eitaa_message_ids": [
+      184702913
+    ],
+    "group_message_ids": [
+      3772
+    ],
+    "content_hash": "cf6220f98f93d82fab1a2d3c030751d39020271f3a2f40c1e2093c1fe8520bd3",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-11-30T12:43:57.229765+00:00",
+    "telegram_message_id": 4009,
+    "eitaa_last_sent_at": "2026-11-30T12:43:57.818353+00:00",
+    "eitaa_message_id": 184702913,
+    "group_last_sent_at": "2026-11-30T12:43:59.481673+00:00",
+    "group_message_id": 3772,
+    "fully_published": true,
+    "last_checked_at": "2026-11-30T12:43:59.562336+00:00"
   }
 }
