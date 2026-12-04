@@ -191,100 +191,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "نرخ دلار، طلا و یورو امروز شنبه ۷ آذر ۱۴۰۵ / افزایش قیمت ها",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311196-%D9%86%D8%B1%D8%AE-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7-%DB%8C%D9%88%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7",
-    "summary": "طبق اعلام سایت اتحادیه طلا و جواهر، بازار امروز شاهد افزایش قیمت طلای ۱۸ عیار و سکه امامی نسبت به قیمت بسته شده روز گذشته است؛ همزمان نرخ ارز در مرکز مبادله ارز و طلا نسبت به دیروز نوسان صعودی ثبت کرده است.",
-    "published": "Sat, 28 Nov 2026 08:02:46 +0000",
-    "collected_at": "2026-11-28T13:10:49.875932+03:30",
-    "filter_market_score": 47,
-    "market_score": 50,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ],
-      "currency": [
-        "دلار",
-        "نرخ دلار",
-        "یورو",
-        "نرخ ارز",
-        "ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار",
-        "نرخ دلار",
-        "یورو"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ],
-      "currency": [
-        "نرخ ارز",
-        "ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "نرخ",
-      "صعود",
-      "نوسان"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "سکه",
-      "سکه امامی",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار"
-    ],
-    "currency_matches": [
-      "دلار",
-      "نرخ دلار",
-      "یورو",
-      "نرخ ارز",
-      "ارز",
-      "مرکز مبادله"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "نرخ دلار، طلا و یورو امروز چهارشنبه ۱۱ آذر ۱۴۰۵ / رشد قیمت طلا و سکه",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312124-%D9%86%D8%B1%D8%AE-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7-%DB%8C%D9%88%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%B1%D8%B4%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
     "summary": "طبق اعلام سایت اتحادیه طلا و جواهر، بازار امروز شاهد رشد قیمت طلای ۱۸ عیار و سکه امامی نسبت به قیمت بسته شده روز گذشته است.",
@@ -1380,79 +1286,6 @@
     "ranking_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت طلا بالا رفت؛ اونس طلا ۳۶۵۳ دلار شد/ قیمت جدید طلای جهانی امروز ۷ آذر ۱۴۰۵",
-    "link": "https://www.khabaronline.ir/news/2307839/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A8%D8%A7%D9%84%D8%A7-%D8%B1%D9%81%D8%AA-%D8%A7%D9%88%D9%86%D8%B3-%D8%B7%D9%84%D8%A7-%DB%B3%DB%B6%DB%B5%DB%B3-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B4%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C",
-    "summary": "قیمت طلا پرید. در پایان معاملات جمعه، بهای هر اونس طلا با رشد ۲.۳۹ درصدی به ۳.۶۵۳ دلار رسید.",
-    "published": "Sat, 28 Nov 2026 05:52:34 GMT",
-    "collected_at": "2026-11-28T13:11:03.672108+03:30",
-    "filter_market_score": 34,
-    "market_score": 39,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "اونس طلا",
-        "طلای جهانی"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "اونس طلا",
-        "طلای جهانی"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "اونس طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "رشد",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "اونس طلا",
-      "طلای جهانی"
-    ],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "تابناک",
     "title": "رکوردشکنی تاریخی بورس هم پای دلار؛ شاخص کل وارد کانال ۹ میلیون واحد شد",
     "link": "https://tabnak.ir/fa/news/4205063/%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D9%87%D9%85%D9%BE%D8%A7%DB%8C-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D9%88%D8%A7%D8%B1%D8%AF-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%DB%B9-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B4%D8%AF",
@@ -1577,72 +1410,6 @@
       "ارز",
       "یورو",
       "درهم"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت پوند، یورو، دلار و انواع ارزها امروز ۷ آذر ۱۴۰۵ در زمان بازگشایی بازار/ پوند ۳۸۳ هزار و ۸۹۰ تومان شد + جدول",
-    "link": "https://www.khabaronline.ir/news/2307814/%D9%82%DB%8C%D9%85%D8%AA-%D9%BE%D9%88%D9%86%D8%AF-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D9%84%D8%A7%D8%B1-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86",
-    "summary": "قیمت پوند، یورو، دلار و سایر ارزها ۷ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۹۲ هزار و ۸۹۰ تومان قیمت خورد. پوند نیز به قیمت ۳۸۳ هزار و ۸۹۰ تومان فروخته شد.",
-    "published": "Sat, 28 Nov 2026 05:15:00 GMT",
-    "collected_at": "2026-11-28T13:11:03.672135+03:30",
-    "filter_market_score": 34,
-    "market_score": 37,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو",
-        "پوند"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو",
-        "پوند"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو",
-        "پوند"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "بازگشایی",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "ارز",
-      "یورو",
-      "پوند"
     ],
     "stock_matches": [],
     "high_impact_matches": [],
@@ -2237,6 +2004,76 @@
     "ranking_applied": true
   },
   {
+    "source": "تابناک",
+    "title": "صعود ۷۱۷ هزار واحدی شاخص بورس در یک هفته/ بازدهی شش ماهه به ۱۱۶ درصد رسید/ خروج ۲ همت از صندوق طلا",
+    "link": "https://tabnak.ir/fa/news/4206092/%D8%B5%D8%B9%D9%88%D8%AF-%DB%B7%DB%B1%DB%B7-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF%DB%8C-%D8%B4%D8%A7%D8%AE%D8%B5-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%87%D9%81%D8%AA%D9%87-%D8%A8%D8%A7%D8%B2%D8%AF%D9%87%DB%8C-%D8%B4%D8%B4%D9%85%D8%A7%D9%87%D9%87-%D8%A8%D9%87-%DB%B1%DB%B1%DB%B6-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%B1%D8%B3%DB%8C%D8%AF-%D8%AE%D8%B1%D9%88%D8%AC-%DB%B2-%D9%87%D9%85%D8%AA-%D8%A7%D8%B2-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%B7%D9%84%D8%A7",
+    "summary": "شاخص کل بورس در هفته ای که گذشت، با رشد نزدیک به ۷۱۷ هزار واحد از مرز ۹ میلیون واحد عبور کرد و در پایان هفته به رکورد ۹ میلیون و ۳۹۰ هزار واحد رسید.",
+    "published": "Fri, 04 Dec 2026 15:49:31 +0000",
+    "collected_at": "2026-12-04T22:06:25.625212+03:30",
+    "filter_market_score": 42,
+    "market_score": 34,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "صندوق طلا"
+      ],
+      "stock": [
+        "بورس",
+        "شاخص کل"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "صندوق طلا"
+      ],
+      "stock": [
+        "بورس"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس",
+        "شاخص کل"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "صعود",
+      "بازدهی",
+      "رشد",
+      "رکورد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا",
+      "صندوق طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس",
+      "شاخص کل"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 2,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "گزارش بازار سهام امروز چهارشنبه ۱۱ آذر ۱۴۰۵ / شاخص کل بورس ۲۱۸ هزار واحد رشد کرد",
     "link": "https://www.khabaronline.ir/live/2309641/%D8%B1%D8%B4%D8%AF-%DB%B1%DB%B8%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF%DB%8C-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B1-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B4%D8%A7%D8%AE%D8%B5-%D9%87%D9%85-%D9%88%D8%B2%D9%86",
@@ -2569,79 +2406,6 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "ردپای دلار در رشد بورس",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4311053-%D8%B1%D8%AF%D9%BE%D8%A7%DB%8C-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AF-%D8%A8%D9%88%D8%B1%D8%B3",
-    "summary": "درحالی که شاخص کل بورس از ابتدای سال رشد ۱۳۴درصدی را تجربه کرده و در هفته گذشته نیز با رشد 3.4درصدی به قله تاریخی خود رسید، عبور دلار از مرز ۲۹۰هزار تومان، ارزش دلاری بازار سهام را به کمتر از ۱۰۰ میلیارد دلار رساند.",
-    "published": "Fri, 27 Nov 2026 20:30:00 +0000",
-    "collected_at": "2026-11-28T05:20:14.628909+03:30",
-    "filter_market_score": 33,
-    "market_score": 33,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [
-      "بورس",
-      "شاخص کل",
-      "سهام",
-      "بازار سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "مداخله فوری بانک مرکزی برای مدیریت بازار ارز/ فروش دلار به حقوقی ها رسید/ عرضه ۲۰ هزار دلار به دارندگان کارت بازرگانی",
     "link": "https://www.khabaronline.ir/news/2308473/%D9%85%D8%AF%D8%A7%D8%AE%D9%84%D9%87-%D9%81%D9%88%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D9%81%D8%B1%D9%88%D8%B4-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D9%87%D8%A7",
@@ -2763,70 +2527,6 @@
       "ارزش معاملات",
       "سهام"
     ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت طلا ظهر امروز ۷ آذر ۱۴۰۵/ هر گرم طلای ۱۸ عیار ۲۵ میلیون و ۹۶۸ هزار تومان شد + جدول",
-    "link": "https://www.khabaronline.ir/news/2307943/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%87%D8%B1-%DA%AF%D8%B1%D9%85-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8-%D8%B9%DB%8C%D8%A7%D8%B1-%DB%B2%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
-    "summary": "قیمت طلا در بازار تهران ۷ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸ عیار ۲۵ میلیون و ۹۶۸ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۱۲ میلیون و ۴۹۰ هزار تومان رسید.",
-    "published": "Sat, 28 Nov 2026 08:25:02 GMT",
-    "collected_at": "2026-11-28T13:11:03.671994+03:30",
-    "filter_market_score": 36,
-    "market_score": 32,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار",
-        "مثقال طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار",
-      "مثقال طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": true,
@@ -3570,68 +3270,6 @@
     "ranking_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "گزارش بازار سرمایه امروز ۷ آذر ۱۴۰۵/شاخص کل بورس ۲۰۸ هزار واحد رشد کرد/ شاخص به مرز ۹ میلیون واحد نزدیک شد",
-    "link": "https://www.khabaronline.ir/live/2307888/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D8%A8%D9%88%D8%B1%D8%B3-%DB%B2%DB%B0%DB%B8-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF",
-    "summary": "شاخص کل بورس تهران در معاملات صبح شنبه ۷ آذر ۱۴۰۵ با افزایش ۲۰۸ هزار و ۶۱ واحدی به ۸ میلیون و ۸۸۱ هزار و ۷۲۳ واحد رسید.",
-    "published": "Sat, 28 Nov 2026 06:40:00 GMT",
-    "collected_at": "2026-11-28T13:11:03.672058+03:30",
-    "filter_market_score": 33,
-    "market_score": 30,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه",
-        "شاخص کل"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه",
-        "شاخص کل"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد",
-      "گزارش",
-      "افزایش",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "بازار سرمایه",
-      "شاخص کل"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "مشرق",
     "title": "بازار طلای جهانی دوباره سرد شد",
     "link": "https://www.mashreghnews.ir/news/1857107/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%B3%D8%B1%D8%AF-%D8%B4%D8%AF",
@@ -4018,67 +3656,6 @@
     "summary": "قیمت دلار، یورو و سایر ارزها ۷ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۹۸ هزار و ۷۰۰ تومان قیمت خورد. یورو نیز به قیمت ۳۲۷ هزار و ۴۷۰ تومان فروخته شد.",
     "published": "Sat, 28 Nov 2026 20:00:00 GMT",
     "collected_at": "2026-11-29T02:39:20.876743+03:30",
-    "filter_market_score": 26,
-    "market_score": 30,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "ارز",
-      "یورو"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت دلار، یورو و انواع ارزها ظهر امروز ۷ آذر ۱۴۰۵/ دلار ۲۹۳ هزار و ۹۸۵ تومان قیمت خورد + جدول",
-    "link": "https://www.khabaronline.ir/news/2307953/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D9%84%D8%A7%D8%B1-%DB%B2%DB%B9%DB%B3",
-    "summary": "قیمت دلار، یورو و سایر ارزها ۷ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۹۳ هزار و ۹۸۵ تومان قیمت خورد. یورو نیز به قیمت ۳۲۱ هزار و ۹۸۰ تومان فروخته شد.",
-    "published": "Sat, 28 Nov 2026 08:54:00 GMT",
-    "collected_at": "2026-11-28T13:11:03.671962+03:30",
     "filter_market_score": 26,
     "market_score": 30,
     "market_matches": {
@@ -4585,6 +4162,139 @@
     "ranking_applied": true
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "پیش بینی بورس شنبه ۱۴ آذر ۱۴۰۵ / بازار سهام صعودی می شود؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312567-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%B5%D8%B9%D9%88%D8%AF%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+    "summary": "ورود بیش از ۶ هزار میلیارد تومان پول حقیقی و برتری خریداران، چشم انداز بورس در آغاز هفته را مثبت کرده است.",
+    "published": "Fri, 04 Dec 2026 18:01:05 +0000",
+    "collected_at": "2026-12-04T22:06:08.015267+03:30",
+    "filter_market_score": 25,
+    "market_score": 28,
+    "market_matches": {
+      "stock": [
+        "بورس",
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس",
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "صعود",
+      "پیش‌بینی",
+      "پیش بینی",
+      "چشم‌انداز",
+      "چشم انداز"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس",
+      "سهام",
+      "بازار سهام"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "تابناک",
+    "title": "نوسان دلار در مرز ۳۰۰ هزار تومان؛ چشم انداز بازار با پیک تقاضای دسامبر",
+    "link": "https://tabnak.ir/fa/news/4206184/%D9%86%D9%88%D8%B3%D8%A7%D9%86-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%DB%B3%DB%B0%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%DA%86%D8%B4%D9%85%D8%A7%D9%86%D8%AF%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%DB%8C%DA%A9-%D8%AA%D9%82%D8%A7%D8%B6%D8%A7%DB%8C-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1",
+    "summary": "بازار ارز با ثبت رکوردی جدید، برای نخستین بار ورود به کانال ۳۰۰ هزار تومانی را تجربه کرد. نوساناتی که تحت تأثیر عوامل همچون تقاضای تجاری پایان سال میلادی، چالش های صادراتی و انتظارات تورمی شکل گرفته، بار دیگر توجه کارشناسان را به بررسی دقیق تر روندهای پیش رو جلب کرده است",
+    "published": "Fri, 04 Dec 2026 15:50:25 +0000",
+    "collected_at": "2026-12-04T22:06:25.625201+03:30",
+    "filter_market_score": 23,
+    "market_score": 28,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "بازار ارز",
+        "ارز"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "بازار ارز",
+        "ارز"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "تورم",
+      "صادرات"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "نوسان",
+      "چشم‌انداز",
+      "چشم انداز",
+      "تقاضا",
+      "رکورد",
+      "روند"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار",
+      "بازار ارز",
+      "ارز"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "تورم"
+    ],
+    "medium_impact_matches": [
+      "صادرات"
+    ],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "عامل اقتصادی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "مشرق",
     "title": "شاخص کل بورس از ۹ میلیون واحد گذشت",
     "link": "https://www.mashreghnews.ir/news/1856002/%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A7%D8%B2-%DB%B9-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF-%DA%AF%D8%B0%D8%B4%D8%AA",
@@ -4903,66 +4613,6 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت دلار، یورو و درهم امروز شنبه ۷ آذر ۱۴۰۵ / کاهش قیمت دلار",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311197-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
-    "summary": "قیمت دلار در بازار آزاد امروز با کاهش نسبت به نرخ بسته شدن روز پنجشنبه، 294,010 (دویست و نود و چهار هزار و ده) تومان نرخ گذاری شد.",
-    "published": "Sat, 28 Nov 2026 07:56:52 +0000",
-    "collected_at": "2026-11-28T13:10:49.875958+03:30",
-    "filter_market_score": 23,
-    "market_score": 27,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "یورو",
-      "درهم"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "قیمت سکه امروز ۱۱ آذر ۱۴۰۵ در زمان بازگشایی بازار/ نیم سکه ۱۳۸ میلیون و ۳۰۰ هزار تومان قیمت خورد + جدول",
     "link": "https://www.khabaronline.ir/news/2309525/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B1-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%DB%B1%DB%B3%DB%B8",
@@ -5258,72 +4908,6 @@
       "تتر"
     ],
     "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "ایسنا",
-    "title": "صعود پرقدرت بورس/ شاخص در آستانه ۸.۹ میلیون واحدی",
-    "link": "https://www.isna.ir/news/1405090704445/%D8%B5%D8%B9%D9%88%D8%AF-%D9%BE%D8%B1%D9%82%D8%AF%D8%B1%D8%AA-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B4%D8%A7%D8%AE%D8%B5-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%DB%B8-%DB%B9-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF%DB%8C",
-    "summary": "بورس تهران در نخستین روز معاملاتی هفته یکی از پرقدرت ترین روزهای صعودی خود را پشت سر گذاشت؛ به طوری که شاخص کل با جهش بیش از ۲۲۵ هزار واحدی، ضمن ثبت رکوردی تازه، در فاصله اندک از ورود به کانال ۸.۹ میلیون واحد قرار گرفت و شاخص هم وزن نیز از رشد گسترده قیمت سهام در بازار حکایت داشت.",
-    "published": "Sat, 28 Nov 2026 09:27:08 GMT",
-    "collected_at": "2026-11-28T13:10:25.545981+03:30",
-    "filter_market_score": 24,
-    "market_score": 26,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "شاخص هم وزن",
-        "سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "شاخص هم وزن",
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "صعود",
-      "رشد",
-      "جهش",
-      "رکورد",
-      "قیمت",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "شاخص کل",
-      "شاخص هم وزن",
-      "سهام"
-    ],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": true,
@@ -6029,73 +5613,6 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "چندصدایی در سیاست وارداتی خودرو",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-17/4311088-%DA%86%D9%86%D8%AF%D8%B5%D8%AF%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
-    "summary": "واردات خودرو در حالی بار دیگر با تغییرات تعرفه ای و محدودیت های جدید مواجه شده که اختلاف نظر میان نهادهای تصمیم گیر درباره چگونگی مدیریت این بازار همچنان ادامه دارد. تعرفه ۱۰۰درصدی خودروهای بنزینی و هیبریدی، منشأ ارز واردات و سازوکار عرضه ثبت سفارش در بورس کالا از جمله موضوعاتی است که به محل اختلاف سیاستگذاران و فعالان این حوزه تبدیل شده اند. بررسی دیدگاه های یک نماینده مجلس، سخنگوی صمت، رئیس انجمن واردکنندگان خودرو و یک مقام مسوول در اندیشکده اقتصاد مقاومتی در میزگرد «دنیای اقتصاد» نشان می دهد که سیاست وارداتی خودرو با چندصدایی و ناهماهنگی میان نهادهای تصمیم گیر همراه است؛ وضعیتی که می تواند بر مسیر ورود خودروهای خارجی، قیمت ها و میزان رقابت در بازار اثر بگذارد. اختلاف بر سر نحوه تخصیص منابع ارزی و حدود اختیارات نهادهای سیاستگذار نیز نشان می دهد واردات خودرو بیش از آنکه با یک سیاست منسجم و باثبات اداره شود، تحت تاثیر تصمیم های متفاوت و بعضا ناهماهنگ قرار دارد؛ شرایطی که پیامدهای آن در نهایت متوجه بازار و مصرف کنندگان خواهد بود.",
-    "published": "Fri, 27 Nov 2026 20:30:00 +0000",
-    "collected_at": "2026-11-28T05:20:14.628841+03:30",
-    "filter_market_score": 20,
-    "market_score": 24,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ],
-      "stock": [
-        "بورس",
-        "بورس کالا"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ],
-      "stock": [
-        "بورس",
-        "بورس کالا"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "واردات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "عرضه",
-      "تصمیم",
-      "مقاومت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [
-      "بورس",
-      "بورس کالا"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [
-      "واردات"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "مجوز فعالیت صندوق سرمایه گذاری ارزی «ملی کیمیا» با مشارکت بانک ملی ایران صادر شد",
     "link": "https://www.khabaronline.ir/news/2310000/%D9%85%D8%AC%D9%88%D8%B2-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B1%D8%B2%DB%8C-%D9%85%D9%84%DB%8C-%DA%A9%DB%8C%D9%85%DB%8C%D8%A7-%D8%A8%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-%D8%A8%D8%A7%D9%86%DA%A9",
@@ -6504,63 +6021,6 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "تفاوت قیمت ربع سکه بانکی و غیربانکی+راهنمای کامل",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4311211-bank-vs-nonbank-quarter-coin-price",
-    "summary": "تفاوت قیمت ربع سکه بانکی و غیربانکی را با وزن، عیار، حباب و نرخ بازخرید بسنجید و پیش از خرید بدانید کدام گزینه برای شما مناسب تر است.",
-    "published": "Sat, 28 Nov 2026 08:48:00 +0000",
-    "collected_at": "2026-11-28T13:10:49.875836+03:30",
-    "filter_market_score": 13,
-    "market_score": 23,
-    "market_matches": {
-      "gold": [
-        "سکه",
-        "ربع سکه"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "سکه",
-        "ربع سکه"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "سکه",
-        "ربع سکه"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "نرخ",
-      "حباب"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "سکه",
-      "ربع سکه"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "سقوط ارزش دلاری حقوق ۲۵ میلیونی از ۱۶۴ به ۸۲ دلار / وعده ترمیم دستمزدها هنوز در کشوی مسئولان خاک می خورد",
     "link": "https://www.khabaronline.ir/live/2308679/%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D8%B1%D8%B2%D8%B4-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AD%D9%82%D9%88%D9%82-%DB%B2%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D8%A7%D8%B2-%DB%B1%DB%B6%DB%B4-%D8%A8%D9%87-%DB%B8%DB%B2-%D8%AF%D9%84%D8%A7%D8%B1-%D9%88%D8%B9%D8%AF%D9%87-%D8%AA%D8%B1%D9%85%DB%8C%D9%85",
@@ -6674,64 +6134,6 @@
       "ارتباط بازار در خلاصه",
       "عامل پراثر اقتصادی یا سیاسی",
       "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "رشد 2درصدی شاخص های بورسی",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4311204-%D8%B1%D8%B4%D8%AF-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%B4%D8%A7%D8%AE%D8%B5-%D9%87%D8%A7%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3%DB%8C",
-    "summary": "دنیای اقتصاد: بورس تهران در میانه معاملات امروز با موج گسترده تقاضا همراه شد و شاخص کل با رشد ۲.۵۳ درصدی، معادل ۲۱۹ هزار واحد، به محدوده ۸ میلیون و ۸۹۲ هزار واحد رسید؛ سطحی که نماگر اصلی بازار را در نزدیکی کانال 8.9 میلیون واحد قرار داده است.",
-    "published": "Sat, 28 Nov 2026 07:45:25 +0000",
-    "collected_at": "2026-11-28T13:10:49.876019+03:30",
-    "filter_market_score": 17,
-    "market_score": 22,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد",
-      "معاملات",
-      "تقاضا",
-      "داده"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "شاخص کل"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
@@ -6982,58 +6384,59 @@
     "ranking_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت سکه ظهر امروز ۷ آذر ۱۴۰۵/ سکه ۲۶۶ میلیون تومان شد + جدول",
-    "link": "https://www.khabaronline.ir/news/2307949/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B3%DA%A9%D9%87-%DB%B2%DB%B6%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B4%D8%AF-%D8%AC%D8%AF%D9%88%D9%84",
-    "summary": "قیمت سکه در بازار تهران ۷ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۶۶ میلیون تومان فروش رفت. نیم سکه هم در بازار با قیمت ۱۴۱ میلیون و ۷۰۰ هزار تومان به فروش رفت.",
-    "published": "Sat, 28 Nov 2026 09:12:00 GMT",
-    "collected_at": "2026-11-28T13:11:03.671935+03:30",
-    "filter_market_score": 9,
-    "market_score": 22,
+    "source": "ایسنا",
+    "title": "صادرات تسلیحاتی آلمان به اسرائیل در آستانه عبور از یک میلیارد یورو است",
+    "link": "https://www.isna.ir/news/1405091309135/%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA%DB%8C-%D8%A2%D9%84%D9%85%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%DB%8C%DA%A9-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF",
+    "summary": "روزنامه «برلینر تسایتونگ» روز جمعه گزارش داد که دولت آلمان در ۹ ماه نخست سال ۲۰۲۶ مجوز صادرات تسلیحات به ارزش حدود ۹۰۳ میلیون یورو (۹۷۶ میلیون دلار) به اسرائیل صادر کرده است؛ رقمی که نشان می دهد ارزش این صادرات تا پایان سال از یک میلیارد یورو (۱.۰۸ میلیارد دلار) فراتر خواهد رفت.",
+    "published": "Fri, 04 Dec 2026 17:29:30 GMT",
+    "collected_at": "2026-12-04T22:05:50.540178+03:30",
+    "filter_market_score": 17,
+    "market_score": 21,
     "market_matches": {
-      "gold": [
-        "سکه",
-        "سکه امامی",
-        "نیم سکه"
+      "currency": [
+        "یورو",
+        "دلار"
       ]
     },
     "title_market_matches": {
-      "gold": [
-        "سکه"
+      "currency": [
+        "یورو"
       ]
     },
     "summary_market_matches": {
-      "gold": [
-        "سکه",
-        "سکه امامی",
-        "نیم سکه"
+      "currency": [
+        "دلار",
+        "یورو"
       ]
     },
     "full_text_market_matches": {},
-    "driver_matches": [],
+    "driver_matches": [
+      "صادرات"
+    ],
     "major_event_matches": [],
     "signal_matches": [
-      "قیمت",
-      "اعلام شد"
+      "گزارش"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true,
     "priority": "high",
     "filter_score_bonus": 6,
-    "gold_matches": [
-      "سکه",
-      "سکه امامی",
-      "نیم سکه"
+    "gold_matches": [],
+    "currency_matches": [
+      "یورو",
+      "دلار"
     ],
-    "currency_matches": [],
     "stock_matches": [],
     "high_impact_matches": [],
-    "medium_impact_matches": [],
+    "medium_impact_matches": [
+      "صادرات"
+    ],
     "has_numeric_evidence": true,
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
+      "عامل اقتصادی",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -7330,47 +6733,46 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "رشد ۹۱ درصدی ارزش سبد سرمایه گذاری خارجی در بورس",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4311215-%D8%B1%D8%B4%D8%AF-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%A7%D8%B1%D8%B2%D8%B4-%D8%B3%D8%A8%D8%AF-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%AF%D8%B1-%D8%A8%D9%88%D8%B1%D8%B3",
-    "summary": "ارزش سبد سرمایه گذاران خارجی فعال در بورس تهران و فرابورس ایران با ۹۱ درصد رشد از ۴۰ همت فراتر رفته است.",
-    "published": "Sat, 28 Nov 2026 09:11:36 +0000",
-    "collected_at": "2026-11-28T13:10:49.875774+03:30",
-    "filter_market_score": 14,
+    "source": "مشرق",
+    "title": "قیمت بیت کوین به حدود ۵۰ هزار دلار سقوط کرد",
+    "link": "https://www.mashreghnews.ir/news/1857197/%D9%82%DB%8C%D9%85%D8%AA-%D8%A8%DB%8C%D8%AA-%DA%A9%D9%88%DB%8C%D9%86-%D8%A8%D9%87-%D8%AD%D8%AF%D9%88%D8%AF-%DB%B5%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B3%D9%82%D9%88%D8%B7-%DA%A9%D8%B1%D8%AF",
+    "summary": "قیمت بیت کوین در معاملات امروز (جمعه) به حدود ۵۰ هزار دلار سقوط کرد که کمترین سطح از اوت ۲۰۲۴ محسوب می شود.",
+    "published": "Fri, 04 Dec 2026 16:24:00 GMT",
+    "collected_at": "2026-12-04T22:06:35.978560+03:30",
+    "filter_market_score": 13,
     "market_score": 19,
     "market_matches": {
-      "stock": [
-        "بورس",
-        "فرابورس"
+      "currency": [
+        "دلار"
       ]
     },
     "title_market_matches": {
-      "stock": [
-        "بورس"
+      "currency": [
+        "دلار"
       ]
     },
     "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "فرابورس"
+      "currency": [
+        "دلار"
       ]
     },
     "full_text_market_matches": {},
     "driver_matches": [],
     "major_event_matches": [],
     "signal_matches": [
-      "رشد"
+      "سقوط",
+      "قیمت",
+      "معاملات"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true,
     "priority": "high",
     "filter_score_bonus": 6,
     "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "فرابورس"
+    "currency_matches": [
+      "دلار"
     ],
+    "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": true,
@@ -8152,6 +7554,58 @@
     "ranking_applied": true
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "پزشکیان: اراده ملت ایران را نمی توان با زور و تهدید درهم شکست/ قلمرو کشورهای منطقه نباید علیه کشور دیگری مورد استفاده قرار گیرد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312502-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A7%D8%B1%D8%A7%D8%AF%D9%87-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D9%86%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B2%D9%88%D8%B1-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1%D9%87%D9%85-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%82%D9%84%D9%85%D8%B1%D9%88-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D9%86%D8%A8%D8%A7%DB%8C%D8%AF-%D8%B9%D9%84%DB%8C%D9%87-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1%DB%8C-%D9%85%D9%88%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%DB%8C%D8%B1%D8%AF",
+    "summary": "مسعود پزشکیان گفت: ملت بزرگ ایران با اتکا به وحدت ملی و مقاومت پایدار نشان داده است که اراده ملت ها را نمی توان با زور و تهدید درهم شکست.",
+    "published": "Fri, 04 Dec 2026 14:22:03 +0000",
+    "collected_at": "2026-12-04T22:06:08.015469+03:30",
+    "filter_market_score": 12,
+    "market_score": 16,
+    "market_matches": {
+      "currency": [
+        "درهم"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "درهم"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "درهم"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "مقاومت",
+      "داده"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "درهم"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "قیمت خودرو امروز ۱۲ آذرماه ۱۴۰۵/ افزایش قیمت خودرو اوج گرفت؛ شاهین ۲۶۳ میلیون تومان گران و ۴ میلیارد و ۵۲۳ میلیون تومان شد + جدول",
     "link": "https://www.khabaronline.ir/news/2309954/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B2-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%88%D8%AC-%DA%AF%D8%B1%D9%81%D8%AA",
@@ -8319,60 +7773,6 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت خوردرو امروز ۷ آذرماه ۱۴۰۵/ افزایش سنگین قیمت خودروهای پرفروش؛ پژو ۲۰۷ حدود ۱۸۰ میلیون تومان گران شد و ۴ میلیارد و ۳۳۰ میلیون تومان قیمت خورد +",
-    "link": "https://www.khabaronline.ir/news/2307830/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%B1%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B7-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D9%81%D8%B1%D9%88%D8%B4",
-    "summary": "قیمت خودرو امروز در بازار آزاد تحت تأثیر جهش نرخ ارز صعودی شد و محصولات خودرویی افزایش قیمت های سنگینی را ثبت کردند. بر این اساس، قیمت پژو ۲۰۷ اتوماتیک از ابتدای آذرماه تاکنون ۱۸۰ میلیون تومان گران شد و به چهار میلیارد و ۳۳۰ میلیون تومان رسید.",
-    "published": "Sat, 28 Nov 2026 06:14:00 GMT",
-    "collected_at": "2026-11-28T13:11:03.672075+03:30",
-    "filter_market_score": 12,
-    "market_score": 16,
-    "market_matches": {
-      "currency": [
-        "نرخ ارز",
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "نرخ ارز",
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "صعود",
-      "جهش",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "نرخ ارز",
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
     "title": "سود سهام عدالت از ۶ میلیون تومان عبور کرد / مرحله جدید سود سهام عدالت احتمالا تا آخر آذر واریز شود",
     "link": "https://www.khabaronline.ir/news/2309809/%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%A7%D8%B2-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B9%D8%A8%D9%88%D8%B1-%DA%A9%D8%B1%D8%AF-%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85",
     "summary": "آخرین مرحله واریز سود سهام عدالت مربوط به 23 اسفند۱۴۰۴ بود و انتظار می رود تا پایان آذرماه یک مرحله دیگر از واریز سود انجام شود. بررسی سوابق پرداخت ها نشان می دهد دارندگان سبد ۵۳۲ هزار تومانی در مراحل مختلف، مبالغ متفاوتی دریافت کرده اند. با احتساب تمام مراحل پرداخت سود سهام عدالت از سال ۱۳۹۹ تاکنون، دارندگان برگه سهام عدالت با ارزش اولیه ۵۳۲ هزار تومان در مجموع ۶ میلیون و ۴۸۸ هزار و ۹۲۷ تومان سود دریافت کرده اند.",
@@ -8477,6 +7877,55 @@
       "ارتباط بازار در خلاصه",
       "عامل اقتصادی",
       "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "انتقال سهام عدالت متوفیان بعد از سال ۱۳۹۹ همچنان بلاتکلیف است",
+    "link": "https://www.khabaronline.ir/news/2310499/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D9%85%D8%AA%D9%88%D9%81%DB%8C%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B3%D8%A7%D9%84-%DB%B1%DB%B3%DB%B9%DB%B9-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D8%A8%D9%84%D8%A7%D8%AA%DA%A9%D9%84%DB%8C%D9%81-%D8%A7%D8%B3%D8%AA",
+    "summary": "انتقال سهام عدالت متوفیانِ پس از سال ۱۳۹۹ به وراث همچنان بلاتکلیف است؛ وب سرویس مالیات بر ارث با وجود وعده اصلاح، هنوز تعیین تکلیف نشده و زمان رفع مانع اعلام نشده است.",
+    "published": "Fri, 04 Dec 2026 13:57:42 GMT",
+    "collected_at": "2026-12-04T22:06:18.585548+03:30",
+    "filter_market_score": 10,
+    "market_score": 16,
+    "market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "سهام"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
@@ -8934,6 +8383,59 @@
     "ranking_applied": true
   },
   {
+    "source": "مشرق",
+    "title": "افت بازارهای سهام آمریکا و اروپا در پی نگرانی از سودآوری هوش مصنوعی",
+    "link": "https://www.mashreghnews.ir/news/1857196/%D8%A7%D9%81%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B3%D9%87%D8%A7%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AF%D8%B1-%D9%BE%DB%8C-%D9%86%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%B3%D9%88%D8%AF%D8%A2%D9%88%D8%B1%DB%8C-%D9%87%D9%88%D8%B4",
+    "summary": "عقب ماندن شرکت اوپن ای آی از اهداف تعیین شده و نگرانی از سودآوری هوش مصنوعی، بازارهای بورس آمریکا و اروپا را قرمزپوش کرد.",
+    "published": "Fri, 04 Dec 2026 16:18:00 GMT",
+    "collected_at": "2026-12-04T22:06:35.978569+03:30",
+    "filter_market_score": 12,
+    "market_score": 15,
+    "market_matches": {
+      "stock": [
+        "سهام",
+        "بورس"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افت"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "سهام",
+      "بورس"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "مهر",
     "title": "اقتصادِ محاصره",
     "link": "https://www.mehrnews.com/news/7027013/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87",
@@ -9026,57 +8528,6 @@
       "طلا"
     ],
     "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "مهر",
-    "title": "دلار زدایی رمز پیروزی اقتصاد ملی",
-    "link": "https://www.mehrnews.com/news/7025579/%D8%AF%D9%84%D8%A7%D8%B1-%D8%B2%D8%AF%D8%A7%DB%8C%DB%8C-%D8%B1%D9%85%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D9%84%DB%8C",
-    "summary": "آنچه امروز در اقتصاد ایران به عنوان یک چالش اساسی مورد نظر است وجود دلار است چرا که نوسان این برگ سبز شوم در مایحتاج عمومی مردمی و کالاها تاثیرگذار است.",
-    "published": "Sat, 28 Nov 2026 09:14:16 GMT",
-    "collected_at": "2026-11-28T13:10:37.625126+03:30",
-    "filter_market_score": 11,
-    "market_score": 15,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "نوسان"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
     "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
@@ -9349,57 +8800,6 @@
     "ranking_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "هشدار معاون سابق وزیر:احتمال سهمیه بندی نان هم مطرح شد، اما بساط ولخرجی های بودجه ای جمع نشد",
-    "link": "https://www.khabaronline.ir/news/2306155/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%B3%D8%A7%D8%A8%D9%82-%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%B3%D9%87%D9%85%DB%8C%D9%87-%D8%A8%D9%86%D8%AF%DB%8C-%D9%86%D8%A7%D9%86-%D9%87%D9%85-%D9%85%D8%B7%D8%B1%D8%AD-%D8%B4%D8%AF-%D8%A7%D9%85%D8%A7-%D8%A8%D8%B3%D8%A7%D8%B7",
-    "summary": "وابستگی به واردات گندم، محاصره اقتصادی و محدودیت منابع ارزی، تأمین نان را نیز با دشواری روبه رو کرده است. علی قنبری، معاون پیشین وزیر جهاد کشاورزی، معتقد است دولت در بودجه ۱۴۰۶ باید هزینه های غیرضروری را کنار بگذارد، اعتبارات فرهنگی را به حداقل برساند و منابع محدود کشور را صرف تأمین غذا، دارو، ارز و حقوق کارکنان و بازنشستگان کند.",
-    "published": "Fri, 27 Nov 2026 20:04:00 GMT",
-    "collected_at": "2026-11-28T05:20:28.671937+03:30",
-    "filter_market_score": 9,
-    "market_score": 14,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "بودجه",
-      "واردات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [
-      "بودجه",
-      "واردات"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل اقتصادی",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "تابناک",
     "title": "هشدار جدی نماینده مجلس:۱۲۲ همت دود شد؛ کالا در گمرک می ماند، کارخانه ها می خوابند؛ مقصر کیست؟",
     "link": "https://tabnak.ir/fa/news/4204762/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AC%D8%AF%DB%8C-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%B1%DB%B2%DB%B2-%D9%87%D9%85%D8%AA-%D8%AF%D9%88%D8%AF-%D8%B4%D8%AF-%DA%A9%D8%A7%D9%84%D8%A7-%D8%AF%D8%B1-%DA%AF%D9%85%D8%B1%DA%A9-%D9%85%DB%8C%D9%85%D8%A7%D9%86%D8%AF-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87%D9%87%D8%A7-%D9%85%DB%8C%D8%AE%D9%88%D8%A7%D8%A8%D9%86%D8%AF-%D9%85%D9%82%D8%B5%D8%B1-%DA%A9%DB%8C%D8%B3%D8%AA",
@@ -9536,54 +8936,6 @@
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "امضای تفاهم نامه تأمین مالی نیروگاه بادی ۲۰۰ مگاواتی فولاد سنگان با حضور رئیس جمهور",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B1-104/4311194-%D8%A7%D9%85%D8%B6%D8%A7%DB%8C-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%86%D8%A7%D9%85%D9%87-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D9%85%D8%A7%D9%84%DB%8C-%D9%86%DB%8C%D8%B1%D9%88%DA%AF%D8%A7%D9%87-%D8%A8%D8%A7%D8%AF%DB%8C-%D9%85%DA%AF%D8%A7%D9%88%D8%A7%D8%AA%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%B3%D9%86%DA%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1",
-    "summary": "به گزارش روابط عمومی فولاد سنگان خراسان، تفاهم نامه تأمین مالی احداث نیروگاه بادی ۲۰۰ مگاواتی شرکت صنایع معدنی فولاد سنگان خراسان، با سرمایه گذاری ۲۰۸ میلیون یورو در حضور دکتر مسعود پزشکیان رئیس جمهور، به امضای علی رسولیان مدیرعامل فولاد سنگان خراسان، فرخ نژاد مدیرعامل بانک ملت و مظفری استاندار خراسان رضوی رسید؛ پروژه ای راهبردی که با هدف توسعه انرژی های تجدیدپذیر، کمک به کاهش ناترازی برق کشور، پشتیبانی از استمرار تولید در صنایع معدنی و ایجاد فرصت های شغلی جدید در منطقه اجرا خواهد شد.",
-    "published": "Sat, 28 Nov 2026 07:51:00 +0000",
-    "collected_at": "2026-11-28T13:10:49.876004+03:30",
-    "filter_market_score": 8,
-    "market_score": 12,
-    "market_matches": {
-      "currency": [
-        "یورو"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش",
-      "گزارش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "یورو"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -9973,6 +9325,52 @@
     "ranking_applied": true
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "پایان اجلاس اکو در تهران با تصویب بیانیه تهران/پزشکیان: اراده ملت ایران با زور و تهدید درهم نمی شکند",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312531-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A7%D8%AC%D9%84%D8%A7%D8%B3-%D8%A7%DA%A9%D9%88-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A7%D8%B1%D8%A7%D8%AF%D9%87-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B2%D9%88%D8%B1-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1%D9%87%D9%85-%D9%86%D9%85%DB%8C-%D8%B4%DA%A9%D9%86%D8%AF",
+    "summary": "رئیس جمهور بیانیه پایانی نشست سران اکو در تهران را قرائت کرد.",
+    "published": "Fri, 04 Dec 2026 16:53:55 +0000",
+    "collected_at": "2026-12-04T22:06:08.015320+03:30",
+    "filter_market_score": 6,
+    "market_score": 11,
+    "market_matches": {
+      "currency": [
+        "درهم"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "درهم"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "تصویب"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "درهم"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "نشانه اطلاعات کاربردی بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "ایسنا",
     "title": "آینده مبهم مشاغل صنعتی اروپا",
     "link": "https://www.isna.ir/news/1405090704602/%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D9%85%D8%A8%D9%87%D9%85-%D9%85%D8%B4%D8%A7%D8%BA%D9%84-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7",
@@ -10101,53 +9499,6 @@
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "اخذ مجوز راه اندازی معاملات برخط برق توسط کارگزاری کارآمد",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B1-104/4311200-%D8%A7%D8%AE%D8%B0-%D9%85%D8%AC%D9%88%D8%B2-%D8%B1%D8%A7%D9%87-%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D8%B1%D8%AE%D8%B7-%D8%A8%D8%B1%D9%82-%D8%AA%D9%88%D8%B3%D8%B7-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D8%AF",
-    "summary": "بازار برق کشور که پیش تر عمدتاً از طریق شرکت مدیریت شبکه برق ایران و بر مبنای پیشنهاد نیروگاه ها قیمت گذاری می شد، با توسعه قراردادهای دوجانبه و معاملات بورس انرژی به سمت فضایی رقابتی و دوسویه حرکت کرده است.",
-    "published": "Sat, 28 Nov 2026 08:03:24 +0000",
-    "collected_at": "2026-11-28T13:10:49.875917+03:30",
-    "filter_market_score": 6,
-    "market_score": 10,
-    "market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "معاملات",
-      "قیمت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
