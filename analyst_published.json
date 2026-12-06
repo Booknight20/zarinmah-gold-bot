@@ -82611,5 +82611,532 @@
     "group_sent_at": "2026-12-06T03:56:02.856792+03:30",
     "group_message_id": 4079,
     "published_at": "2026-12-06T03:56:02.911535+03:30"
+  },
+  "https://t.me/drarashamini/7645": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "یکی از خطرناک‌ترین خطاهای ذهنی توی بورس و بازارهای مالی اینه که روی کاغذی بودن نقدشوندگی حساب باز کنیم!",
+      "summary": "یکی از خطرناک‌ترین خطاهای ذهنی توی بورس و بازارهای مالی اینه که روی کاغذی بودن نقدشوندگی حساب باز کنیم! وقتی بازار صعودیه و همه خریدارن، نقد کردن دارایی مثل آب خوردنه؛ اما اصل ماجرا روزیه که شوک منفی یا پنیک فروش میاد و همون سهمی که فکر می‌کردی دو ثانیه‌ای نقد میشه، قفل صف فروش میشه. نقدشوندگی واقعی یک حق تضمین‌شده نیست؛ بلکه لطف طرف مقابل معامله‌ست. معامله‌گر حرفه‌ای حجم پوزیشن و اهرمش رو طوری نمی‌چینه که برای نجات سرمایه‌اش محتاج خریدار تو روزهای ریزش باشه.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "یکی از خطرناک‌ترین خطاهای ذهنی توی بورس و بازارهای مالی اینه که روی کاغذی بودن نقدشوندگی حساب باز کنیم! وقتی بازار صعودیه و همه خریدارن، نقد کردن دارایی مثل آب خوردنه؛ اما اصل ماجرا روزیه که شوک منفی یا پنیک فروش میاد و همون سهمی که فکر می‌کردی دو ثانیه‌ای نقد میشه، قفل صف فروش میشه. نقدشوندگی واقعی یک حق تضمین‌شده نیست؛ بلکه لطف طرف مقابل معامله‌ست. معامله‌گر حرفه‌ای حجم پوزیشن و اهرمش رو طوری نمی‌چینه که برای نجات سرمایه‌اش محتاج خریدار تو روزهای ریزش باشه.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7645",
+      "analysis_score": 23,
+      "market_matches": [
+        "طلا",
+        "بورس"
+      ],
+      "analysis_matches": [
+        "صعود",
+        "ریزش",
+        "صعودی",
+        "معامله",
+        "خرید",
+        "فروش"
+      ],
+      "market_groups": [
+        "gold",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای استدلال",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 588,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T11:32:44.955976+03:30"
+    },
+    "content_signature": "320130c524b5e60d36458da3923e2526a47f58784f5f15f6011626be36d30d8e",
+    "first_seen_at": "2026-12-06T11:34:09.600317+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4333
+    ],
+    "telegram_last_success_at": "2026-12-06T11:34:10.185451+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T11:34:10.271657+03:30",
+    "telegram_message_id": 4333,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185690162
+    ],
+    "eitaa_last_success_at": "2026-12-06T11:34:11.900843+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T11:34:11.979682+03:30",
+    "eitaa_message_id": 185690162,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4096
+    ],
+    "group_last_success_at": "2026-12-06T11:34:12.516215+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T11:34:12.594996+03:30",
+    "group_message_id": 4096,
+    "published_at": "2026-12-06T11:34:12.672889+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26703": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "ارزش دلاری بورس به ۱۱۴ میلیارد دلار رسید",
+      "summary": "ارزش دلاری بورس به ۱۱۴ میلیارد دلار رسید \nماشین پشتی بورس (دلار حواله)به ۱۹۹ هزارتومان رسیده و ماشین جلویی که دلار آزاده هم خیلی آروم در حال حرکته و بازار هم آروم خودشو با این دوتا هماهنگ میکنه\nارزش دلاری بورس تو اواخر خرداد امسال ۱۱۶ میلیارد دلار بود و اون موقع شاخص نزدیک ۵ میلیون واحد بود و دلار هم حدود ۱۶۰ هزارتومان بود\nتقریبا بورس تو این ۵ ماه به اندازه دلار که ماشین جلوییش هست رشد کرده و هیچ سبقتی نگرفته\n\n @payamelyaskordi ✅",
+      "full_text": "ارزش دلاری بورس به ۱۱۴ میلیارد دلار رسید \nماشین پشتی بورس (دلار حواله)به ۱۹۹ هزارتومان رسیده و ماشین جلویی که دلار آزاده هم خیلی آروم در حال حرکته و بازار هم آروم خودشو با این دوتا هماهنگ میکنه\nارزش دلاری بورس تو اواخر خرداد امسال ۱۱۶ میلیارد دلار بود و اون موقع شاخص نزدیک ۵ میلیون واحد بود و دلار هم حدود ۱۶۰ هزارتومان بود\nتقریبا بورس تو این ۵ ماه به اندازه دلار که ماشین جلوییش هست رشد کرده و هیچ سبقتی نگرفته\n\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26703",
+      "analysis_score": 18,
+      "market_matches": [
+        "دلار",
+        "دلار آزاد",
+        "ارز",
+        "بورس",
+        "شاخص"
+      ],
+      "analysis_matches": [
+        "رشد"
+      ],
+      "market_groups": [
+        "currency",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 433,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T11:32:44.408785+03:30"
+    },
+    "content_signature": "1745473f408da0e03c55f6db984bd82eac16baabaa9d107419391b4936c4d85b",
+    "first_seen_at": "2026-12-06T11:34:12.805732+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4334
+    ],
+    "telegram_last_success_at": "2026-12-06T11:34:13.278708+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T11:34:13.357856+03:30",
+    "telegram_message_id": 4334,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185690172
+    ],
+    "eitaa_last_success_at": "2026-12-06T11:34:15.039621+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T11:34:15.118134+03:30",
+    "eitaa_message_id": 185690172,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4097
+    ],
+    "group_last_success_at": "2026-12-06T11:34:15.692159+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T11:34:15.770852+03:30",
+    "group_message_id": 4097,
+    "published_at": "2026-12-06T11:34:15.849626+03:30"
+  },
+  "https://t.me/drarashamini/7643": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "🚀 نوای سود بالاتر با آکورد!",
+      "summary": "🚀 نوای سود بالاتر با آکورد!\n\n 🦁 نرخ سود صندوق آکورد به ۴۱.۵ درصد افزایش یافت!\n\n 🟢 هر ۱۰۰ میلیون تومان سرمایه‌گذاری = ۴۱.۵ میلیون تومان سود سالانه!\n\n 💡 مزایای کلیدی صندوق آکورد: \n \n 🟢 بدون نرخ شکست\n\n 🟢 نقدشوندگی آنی\n\n 🖥 مسیر سرمایه‌گذاری: \nبا جست‌وجوی نماد \n\n ◀️ آکورد ➡️ \n\n در پنل کارگزاری خود، همین امروز به جمع سرمایه‌گذاران آکورد بپیوندید.\n\n ℹ️ جهت کسب اطلاعات بیشتر، با ما در ارتباط باشید:\n\n۰۲۱۵۷۲۰۶۰۰۰\n\n ❤️ یک آتیه آرمانی... \n 📱 @ArmanAti",
+      "full_text": "🚀 نوای سود بالاتر با آکورد!\n\n 🦁 نرخ سود صندوق آکورد به ۴۱.۵ درصد افزایش یافت!\n\n 🟢 هر ۱۰۰ میلیون تومان سرمایه‌گذاری = ۴۱.۵ میلیون تومان سود سالانه!\n\n 💡 مزایای کلیدی صندوق آکورد: \n \n 🟢 بدون نرخ شکست\n\n 🟢 نقدشوندگی آنی\n\n 🖥 مسیر سرمایه‌گذاری: \nبا جست‌وجوی نماد \n\n ◀️ آکورد ➡️ \n\n در پنل کارگزاری خود، همین امروز به جمع سرمایه‌گذاران آکورد بپیوندید.\n\n ℹ️ جهت کسب اطلاعات بیشتر، با ما در ارتباط باشید:\n\n۰۲۱۵۷۲۰۶۰۰۰\n\n ❤️ یک آتیه آرمانی... \n 📱 @ArmanAti",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7643",
+      "analysis_score": 18,
+      "market_matches": [
+        "طلا",
+        "نماد"
+      ],
+      "analysis_matches": [
+        "مسیر",
+        "شکست",
+        "افزایش",
+        "نرخ"
+      ],
+      "market_groups": [
+        "gold",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 443,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T11:32:44.951735+03:30"
+    },
+    "content_signature": "e4ba2e1ba8695a8a77ef9d1db533287d253ae94150af28380a663eb885db252f",
+    "first_seen_at": "2026-12-06T11:34:15.931112+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4335
+    ],
+    "telegram_last_success_at": "2026-12-06T11:34:16.373160+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T11:34:16.451510+03:30",
+    "telegram_message_id": 4335,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185690185
+    ],
+    "eitaa_last_success_at": "2026-12-06T11:34:17.278708+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T11:34:17.357676+03:30",
+    "eitaa_message_id": 185690185,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4098
+    ],
+    "group_last_success_at": "2026-12-06T11:34:18.031611+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T11:34:18.110027+03:30",
+    "group_message_id": 4098,
+    "published_at": "2026-12-06T11:34:18.188444+03:30"
+  },
+  "https://t.me/rahavard365/58856": {
+    "item": {
+      "analyst": "ره‌آورد ۳۶۵",
+      "title": "🔴 مهم‌ترین اخبار اقتصادی روز",
+      "summary": "🔴 مهم‌ترین اخبار اقتصادی روز \n\n ✅ معاون برق و انرژی وزارت نیرو از آمادگی حدود ۳ هزار مگاوات ظرفیت برق برای عرضه به صنایع در بورس انرژی خبر داد.\n\n ✅ وزیر اقتصاد ادعاهای مقامات آمریکایی درباره کاهش ۳۰ درصدی حقوق کارکنان دولت را تکذیب کرد و وعده تلاش برای افزایش حقوق داد.\n\n ✅ شرکت گاز تهران تعرفه هر مترمکعب گاز خانگی را ۳۰۵ تا ۳۰ هزار تومان را برای چهار رده از مشترکان از خوش‌ تا بد مصرف اعلام کرد.\n\n ✅ وزیر خارجه با اعلام عدم داوم وضعیت نه جنگ و نه صلح، گفت: آمادگی نظامی ایران بیش از جنگ گذشته بوده اما دیپلماسی در اولویت قرار دارد.\n\n ✅ دبیر کل سازمان ملل، پیشنهاد داد تنگه در برابر به رسمیت شناختن حق ایران در غنی‌ سازی اورانیوم ۳.۶۷ درصدی، باز شود.\n\n ✅ نخست‌ وزیر قطر، گفت: تبادل دیدگاه‌ های ایران و آمریکا با وجود به بن بست رسیدن برخی موارد، رو به تحول و بهبود است!\n\n ✅ ترامپ مدعی شد: هر زمان که بخواهد می‌ تواند کار با ایران را یکسره کند اما فعلا دست نگه داشته و صبوری پیشه کرده است.\n\n ✅ جهت مشاهده مشروح اخبار کلیک کنید. \n\n 🗓 یکشنبه ۱۵ آذر ۱۴۰۵ \n\n ✉️ @rahavard365 ‌",
+      "full_text": "🔴 مهم‌ترین اخبار اقتصادی روز \n\n ✅ معاون برق و انرژی وزارت نیرو از آمادگی حدود ۳ هزار مگاوات ظرفیت برق برای عرضه به صنایع در بورس انرژی خبر داد.\n\n ✅ وزیر اقتصاد ادعاهای مقامات آمریکایی درباره کاهش ۳۰ درصدی حقوق کارکنان دولت را تکذیب کرد و وعده تلاش برای افزایش حقوق داد.\n\n ✅ شرکت گاز تهران تعرفه هر مترمکعب گاز خانگی را ۳۰۵ تا ۳۰ هزار تومان را برای چهار رده از مشترکان از خوش‌ تا بد مصرف اعلام کرد.\n\n ✅ وزیر خارجه با اعلام عدم داوم وضعیت نه جنگ و نه صلح، گفت: آمادگی نظامی ایران بیش از جنگ گذشته بوده اما دیپلماسی در اولویت قرار دارد.\n\n ✅ دبیر کل سازمان ملل، پیشنهاد داد تنگه در برابر به رسمیت شناختن حق ایران در غنی‌ سازی اورانیوم ۳.۶۷ درصدی، باز شود.\n\n ✅ نخست‌ وزیر قطر، گفت: تبادل دیدگاه‌ های ایران و آمریکا با وجود به بن بست رسیدن برخی موارد، رو به تحول و بهبود است!\n\n ✅ ترامپ مدعی شد: هر زمان که بخواهد می‌ تواند کار با ایران را یکسره کند اما فعلا دست نگه داشته و صبوری پیشه کرده است.\n\n ✅ جهت مشاهده مشروح اخبار کلیک کنید. \n\n 🗓 یکشنبه ۱۵ آذر ۱۴۰۵ \n\n ✉️ @rahavard365 ‌",
+      "source": "ره‌آورد ۳۶۵",
+      "link": "https://t.me/rahavard365/58856",
+      "analysis_score": 12,
+      "market_matches": [
+        "بورس"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "کاهش",
+        "عرضه"
+      ],
+      "market_groups": [
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی"
+      ],
+      "priority": "high",
+      "content_length": 971,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T11:32:46.512785+03:30"
+    },
+    "content_signature": "a9783862312fd00eba6964067b71b7c6ba6914986df127946f01506c22dc1571",
+    "first_seen_at": "2026-12-06T11:34:18.268769+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4336
+    ],
+    "telegram_last_success_at": "2026-12-06T11:34:18.894227+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T11:34:18.973691+03:30",
+    "telegram_message_id": 4336,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185690194
+    ],
+    "eitaa_last_success_at": "2026-12-06T11:34:20.696964+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T11:34:20.775883+03:30",
+    "eitaa_message_id": 185690194,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4099
+    ],
+    "group_last_success_at": "2026-12-06T11:34:21.330215+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T11:34:21.409075+03:30",
+    "group_message_id": 4099,
+    "published_at": "2026-12-06T11:34:21.486539+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26702": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "نهنگ‌ها برای اولین بار از یکسال اخیر تا امروز ، دوباره در حال انباشت بیت‌کوین(خرید سنگین) هستن و بیت کوین هم تا الان...",
+      "summary": "نهنگ‌ها برای اولین بار از یکسال اخیر تا امروز ، دوباره در حال انباشت بیت‌کوین(خرید سنگین) هستن و بیت کوین هم تا الان تونسته کف ۴۴ هزار دلاری خودشو حفظ کنه.\n\n @payamelyaskordi ✅",
+      "full_text": "نهنگ‌ها برای اولین بار از یکسال اخیر تا امروز ، دوباره در حال انباشت بیت‌کوین(خرید سنگین) هستن و بیت کوین هم تا الان تونسته کف ۴۴ هزار دلاری خودشو حفظ کنه.\n\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26702",
+      "analysis_score": 10,
+      "market_matches": [
+        "دلار",
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "خرید"
+      ],
+      "market_groups": [
+        "currency"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 176,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T11:32:44.406361+03:30"
+    },
+    "content_signature": "527c47655c8ccb3eed93247a8aecf3dc8f8308b6a5dc194422c38849d3458f8c",
+    "first_seen_at": "2026-12-06T11:34:21.566874+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4337
+    ],
+    "telegram_last_success_at": "2026-12-06T11:34:22.008996+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T11:34:22.088165+03:30",
+    "telegram_message_id": 4337,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185690209
+    ],
+    "eitaa_last_success_at": "2026-12-06T11:34:23.779253+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T11:34:23.858264+03:30",
+    "eitaa_message_id": 185690209,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4100
+    ],
+    "group_last_success_at": "2026-12-06T11:34:24.466460+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T11:34:24.546774+03:30",
+    "group_message_id": 4100,
+    "published_at": "2026-12-06T11:34:24.625210+03:30"
+  },
+  "https://t.me/drarashamini/7640": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "31 همت اوردر خرید",
+      "summary": "31 همت اوردر خرید\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "31 همت اوردر خرید\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7640",
+      "analysis_score": 9,
+      "market_matches": [
+        "طلا"
+      ],
+      "analysis_matches": [
+        "خرید"
+      ],
+      "market_groups": [
+        "gold"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی",
+        "دارای استدلال"
+      ],
+      "priority": "medium",
+      "content_length": 142,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T11:32:44.945445+03:30"
+    },
+    "content_signature": "31e88fdc8fe33f03fadae3d1f40566efd19fca2d99796c627bfea37d02a30ed9",
+    "first_seen_at": "2026-12-06T11:34:24.706424+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4338
+    ],
+    "telegram_last_success_at": "2026-12-06T11:34:25.159318+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T11:34:25.238910+03:30",
+    "telegram_message_id": 4338,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185690220
+    ],
+    "eitaa_last_success_at": "2026-12-06T11:34:26.768800+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T11:34:26.846864+03:30",
+    "eitaa_message_id": 185690220,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4101
+    ],
+    "group_last_success_at": "2026-12-06T11:34:27.388640+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T11:34:27.469539+03:30",
+    "group_message_id": 4101,
+    "published_at": "2026-12-06T11:34:27.548301+03:30"
+  },
+  "https://t.me/drarashamini/7642": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "نسبت سفارشات خرید به فروش وضعیت بهتری پیدا کرد",
+      "summary": "نسبت سفارشات خرید به فروش وضعیت بهتری پیدا کرد\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "نسبت سفارشات خرید به فروش وضعیت بهتری پیدا کرد\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7642",
+      "analysis_score": 9,
+      "market_matches": [
+        "طلا"
+      ],
+      "analysis_matches": [
+        "خرید",
+        "فروش"
+      ],
+      "market_groups": [
+        "gold"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای استدلال"
+      ],
+      "priority": "medium",
+      "content_length": 171,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T11:32:44.949309+03:30"
+    },
+    "content_signature": "39c65516561d280944824991db8b572c49184a08b5a926869783c7ea87acf66e",
+    "first_seen_at": "2026-12-06T11:34:27.629498+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4339
+    ],
+    "telegram_last_success_at": "2026-12-06T11:34:28.059181+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T11:34:28.138933+03:30",
+    "telegram_message_id": 4339,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185690255
+    ],
+    "eitaa_last_success_at": "2026-12-06T11:34:29.743571+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T11:34:29.822519+03:30",
+    "eitaa_message_id": 185690255,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4102
+    ],
+    "group_last_success_at": "2026-12-06T11:34:30.332353+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T11:34:30.411767+03:30",
+    "group_message_id": 4102,
+    "published_at": "2026-12-06T11:34:30.491386+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9288": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "بورس با ۶۰ درصد مثبت باز شد ‼️",
+      "summary": "بورس با ۶۰ درصد مثبت باز شد ‼️ \n\nصف خرید: ۱۶ همت\nصف فروش: ۱,۵ همت\n\n @Alirezamehrabi_ir",
+      "full_text": "بورس با ۶۰ درصد مثبت باز شد ‼️ \n\nصف خرید: ۱۶ همت\nصف فروش: ۱,۵ همت\n\n @Alirezamehrabi_ir",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9288",
+      "analysis_score": 8,
+      "market_matches": [
+        "بورس"
+      ],
+      "analysis_matches": [
+        "خرید",
+        "فروش"
+      ],
+      "market_groups": [
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 86,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T11:32:45.897760+03:30"
+    },
+    "content_signature": "5aa3ff89ea2a2cd19dee04393b9494923dbed775fa098ce21b5183b2f5ff9850",
+    "first_seen_at": "2026-12-06T11:34:30.572872+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4340
+    ],
+    "telegram_last_success_at": "2026-12-06T11:34:31.015768+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T11:34:31.095172+03:30",
+    "telegram_message_id": 4340,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185690269
+    ],
+    "eitaa_last_success_at": "2026-12-06T11:34:33.074117+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T11:34:33.154152+03:30",
+    "eitaa_message_id": 185690269,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4103
+    ],
+    "group_last_success_at": "2026-12-06T11:34:33.682660+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T11:34:33.761253+03:30",
+    "group_message_id": 4103,
+    "published_at": "2026-12-06T11:34:33.840721+03:30"
   }
 }
