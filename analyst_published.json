@@ -82351,5 +82351,265 @@
     "group_sent_at": "2026-12-05T21:55:30.237623+03:30",
     "group_message_id": 4068,
     "published_at": "2026-12-05T21:55:30.306560+03:30"
+  },
+  "https://t.me/nasiirry/18262": {
+    "item": {
+      "analyst": "حسین نصیری",
+      "title": "بیت‌کوین با افت شدید تا محدوده ۴۱ هزار دلار پایین اومد!",
+      "summary": "بیت‌کوین با افت شدید تا محدوده ۴۱ هزار دلار پایین اومد!\n\n​خروج بیش از ۷۰۰ میلیون دلار از صندوق های ETF و نگرانی از تهدید کامپیوتر های کوانتومی برای امنیت شبکه، موج فروش رو سنگین کرده.\n\n @nasiirry",
+      "full_text": "بیت‌کوین با افت شدید تا محدوده ۴۱ هزار دلار پایین اومد!\n\n​خروج بیش از ۷۰۰ میلیون دلار از صندوق های ETF و نگرانی از تهدید کامپیوتر های کوانتومی برای امنیت شبکه، موج فروش رو سنگین کرده.\n\n @nasiirry",
+      "source": "حسین نصیری",
+      "link": "https://t.me/nasiirry/18262",
+      "analysis_score": 17,
+      "market_matches": [
+        "دلار",
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "فروش",
+        "خروج",
+        "محدوده"
+      ],
+      "market_groups": [
+        "currency",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 195,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T03:55:23.814424+03:30"
+    },
+    "content_signature": "3a3e4ab3fdd0cb4c549b225af269b8119608c89ae0e4711bc0e8c5118b995192",
+    "first_seen_at": "2026-12-06T03:55:53.846834+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4313
+    ],
+    "telegram_last_success_at": "2026-12-06T03:55:54.244649+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T03:55:54.309123+03:30",
+    "telegram_message_id": 4313,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185634116
+    ],
+    "eitaa_last_success_at": "2026-12-06T03:55:55.733238+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T03:55:55.790097+03:30",
+    "eitaa_message_id": 185634116,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4076
+    ],
+    "group_last_success_at": "2026-12-06T03:55:56.284591+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T03:55:56.347388+03:30",
+    "group_message_id": 4076,
+    "published_at": "2026-12-06T03:55:56.402017+03:30"
+  },
+  "https://t.me/nasiirry/18264": {
+    "item": {
+      "analyst": "حسین نصیری",
+      "title": "پس فعلاً نباید عجله کرد؛",
+      "summary": "پس فعلاً نباید عجله کرد؛ تا وقتی خروج پول از صندوق های ETF آروم نگیره، کف قیمت قطعی نیست و نگاه بازار روی حمایت محدوده ۳۷ تا ۴۰ هزار دلاره.\n\n ​ @nasiirry",
+      "full_text": "پس فعلاً نباید عجله کرد؛ تا وقتی خروج پول از صندوق های ETF آروم نگیره، کف قیمت قطعی نیست و نگاه بازار روی حمایت محدوده ۳۷ تا ۴۰ هزار دلاره.\n\n ​ @nasiirry",
+      "source": "حسین نصیری",
+      "link": "https://t.me/nasiirry/18264",
+      "analysis_score": 15,
+      "market_matches": [
+        "دلار"
+      ],
+      "analysis_matches": [
+        "حمایت",
+        "خروج",
+        "قیمت",
+        "محدوده"
+      ],
+      "market_groups": [
+        "currency",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 153,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T03:55:23.816934+03:30"
+    },
+    "content_signature": "3d5b33ff69e35246620e49c00f73f1657e782009d57489d79c076c822dbfb56f",
+    "first_seen_at": "2026-12-06T03:55:56.468950+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4314
+    ],
+    "telegram_last_success_at": "2026-12-06T03:55:56.896712+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T03:55:56.950293+03:30",
+    "telegram_message_id": 4314,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185634117
+    ],
+    "eitaa_last_success_at": "2026-12-06T03:55:58.366808+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T03:55:58.423403+03:30",
+    "eitaa_message_id": 185634117,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4077
+    ],
+    "group_last_success_at": "2026-12-06T03:55:58.877815+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T03:55:58.933652+03:30",
+    "group_message_id": 4077,
+    "published_at": "2026-12-06T03:55:58.996765+03:30"
+  },
+  "https://t.me/nasiirry/18261": {
+    "item": {
+      "analyst": "حسین نصیری",
+      "title": "بیت‌کوین توی چند روز گذشته یه سقوط سنگین داشته و کانال ۵۰ هزار دلار رو هم از دست داده...",
+      "summary": "بیت‌کوین توی چند روز گذشته یه سقوط سنگین داشته و کانال ۵۰ هزار دلار رو هم از دست داده...\n\n​اما پشت این ریزش فقط فشار فروش عادی نیست و یه ترس تازه بازار رو گرفته! 👇 \n\n @nasiirry",
+      "full_text": "بیت‌کوین توی چند روز گذشته یه سقوط سنگین داشته و کانال ۵۰ هزار دلار رو هم از دست داده...\n\n​اما پشت این ریزش فقط فشار فروش عادی نیست و یه ترس تازه بازار رو گرفته! 👇 \n\n @nasiirry",
+      "source": "حسین نصیری",
+      "link": "https://t.me/nasiirry/18261",
+      "analysis_score": 12,
+      "market_matches": [
+        "دلار",
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "ریزش",
+        "فروش"
+      ],
+      "market_groups": [
+        "currency"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "high",
+      "content_length": 176,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T03:55:23.813215+03:30"
+    },
+    "content_signature": "6ece1a6caf217e61482cd1aa5947858d4ddba1ca5d68e43863cd91269233396e",
+    "first_seen_at": "2026-12-06T03:55:59.054105+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4315
+    ],
+    "telegram_last_success_at": "2026-12-06T03:55:59.462004+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T03:55:59.514696+03:30",
+    "telegram_message_id": 4315,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185634119
+    ],
+    "eitaa_last_success_at": "2026-12-06T03:56:00.151519+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T03:56:00.247629+03:30",
+    "eitaa_message_id": 185634119,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4078
+    ],
+    "group_last_success_at": "2026-12-06T03:56:00.710093+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T03:56:00.759311+03:30",
+    "group_message_id": 4078,
+    "published_at": "2026-12-06T03:56:00.811169+03:30"
+  },
+  "https://t.me/nasiirry/18263": {
+    "item": {
+      "analyst": "حسین نصیری",
+      "title": "اما نکته مهمی وجود داره ...",
+      "summary": "اما نکته مهمی وجود داره ...\n\n متخصص ها میگن کامپیوتر های کوانتومی فعلی هنوز خیلی با شکستن رمزنگاری بیت‌کوین فاصله دارن.\n\nیعنی بخش بزرگی از این افت بیشتر از هیجان و ترس بازاره تا یه خطر فوری.\n\n @nasiirry",
+      "full_text": "اما نکته مهمی وجود داره ...\n\n متخصص ها میگن کامپیوتر های کوانتومی فعلی هنوز خیلی با شکستن رمزنگاری بیت‌کوین فاصله دارن.\n\nیعنی بخش بزرگی از این افت بیشتر از هیجان و ترس بازاره تا یه خطر فوری.\n\n @nasiirry",
+      "source": "حسین نصیری",
+      "link": "https://t.me/nasiirry/18263",
+      "analysis_score": 6,
+      "market_matches": [
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "شکست"
+      ],
+      "market_groups": [],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل"
+      ],
+      "priority": "medium",
+      "content_length": 202,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-06T03:55:23.815617+03:30"
+    },
+    "content_signature": "ac1eb41bae944d8e645b48cef2df4b8dd825d5a874f381a4d917ebabda9f3752",
+    "first_seen_at": "2026-12-06T03:56:00.862322+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4316
+    ],
+    "telegram_last_success_at": "2026-12-06T03:56:01.277990+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-06T03:56:01.337732+03:30",
+    "telegram_message_id": 4316,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      185634120
+    ],
+    "eitaa_last_success_at": "2026-12-06T03:56:01.986413+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-06T03:56:02.273818+03:30",
+    "eitaa_message_id": 185634120,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4079
+    ],
+    "group_last_success_at": "2026-12-06T03:56:02.800443+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-06T03:56:02.856792+03:30",
+    "group_message_id": 4079,
+    "published_at": "2026-12-06T03:56:02.911535+03:30"
   }
 }
