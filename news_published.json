@@ -54278,5 +54278,53 @@
     "group_message_id": 4137,
     "fully_published": true,
     "last_checked_at": "2026-12-06T23:08:31.539570+00:00"
+  },
+  "7ff1cddf6648e8001509d7c393ad9b0d540d3a31d5ebd3b8dfd634afeb111a6a": {
+    "title": "واکنش کیهان به صدور گواهینامه موتورسواری برای زنان/ چرا در میان انبوه مشکلات اقتصادی، حل این موضوع باید به یکی از مسائل اصلی تبدیل شود؟",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4313103-%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%DA%A9%DB%8C%D9%87%D8%A7%D9%86-%D8%A8%D9%87-%D8%B5%D8%AF%D9%88%D8%B1-%DA%AF%D9%88%D8%A7%D9%87%DB%8C%D9%86%D8%A7%D9%85%D9%87-%D9%85%D9%88%D8%AA%D9%88%D8%B1%D8%B3%D9%88%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B2%D9%86%D8%A7%D9%86-%DA%86%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A7%D9%86%D8%A8%D9%88%D9%87-%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%AD%D9%84-%D8%A7%DB%8C%D9%86-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%DB%8C%DA%A9%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D8%B5%D9%84%DB%8C-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%B4%D9%88%D8%AF",
+    "telegram_message_ids": [
+      4381
+    ],
+    "eitaa_message_ids": [
+      185833526
+    ],
+    "group_message_ids": [
+      4144
+    ],
+    "content_hash": "9a68e5543533538510284d5b274ec7aed4132301da042ea1efec12dddd4bf1a9",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-07T04:12:00.808367+00:00",
+    "telegram_message_id": 4381,
+    "eitaa_last_sent_at": "2026-12-07T04:12:02.555943+00:00",
+    "eitaa_message_id": 185833526,
+    "group_last_sent_at": "2026-12-07T04:12:04.474786+00:00",
+    "group_message_id": 4144,
+    "fully_published": true,
+    "last_checked_at": "2026-12-07T04:12:04.559270+00:00"
+  },
+  "006a336a4c0b2b67e56b96cdbf2bd7f5b4f4c680164711a7b0dcf0dede6a9aa2": {
+    "title": "تصمیم سرنوشت ساز فدرال رزرو؛ طلا، نقره و بیت کوین چه می شوند؟",
+    "source": "مشرق",
+    "link": "https://www.mashreghnews.ir/news/1857604/%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D8%B3%D8%B1%D9%86%D9%88%D8%B4%D8%AA-%D8%B3%D8%A7%D8%B2-%D9%81%D8%AF%D8%B1%D8%A7%D9%84-%D8%B1%D8%B2%D8%B1%D9%88-%D8%B7%D9%84%D8%A7-%D9%86%D9%82%D8%B1%D9%87-%D9%88-%D8%A8%DB%8C%D8%AA-%DA%A9%D9%88%DB%8C%D9%86-%DA%86%D9%87-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+    "telegram_message_ids": [
+      4382
+    ],
+    "eitaa_message_ids": [
+      185833535
+    ],
+    "group_message_ids": [
+      4145
+    ],
+    "content_hash": "7aae1236beee4c2322968e10eee48d14ba648d51cd882408b222861c182d559d",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-07T04:12:06.438464+00:00",
+    "telegram_message_id": 4382,
+    "eitaa_last_sent_at": "2026-12-07T04:12:08.244265+00:00",
+    "eitaa_message_id": 185833535,
+    "group_last_sent_at": "2026-12-07T04:12:10.075140+00:00",
+    "group_message_id": 4145,
+    "fully_published": true,
+    "last_checked_at": "2026-12-07T04:12:10.160460+00:00"
   }
 }
