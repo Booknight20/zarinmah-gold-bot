@@ -85866,10 +85866,10 @@
     "content_signature": "95b8f119b5bf9baf10acc7f62f520fa54454591b1939b5a9f06ea1d02112d1a6",
     "first_seen_at": "2026-12-07T19:29:37.246146+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4433
     ],
     "errors": [
       {
@@ -85893,14 +85893,23 @@
     ],
     "eitaa_last_success_at": "2026-12-07T19:29:38.536763+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-07T19:29:38.595977+03:30",
+    "eitaa_sent_at": "2026-12-08T08:18:03.317408+03:30",
     "eitaa_message_id": 185962648,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
-    ]
+      4197
+    ],
+    "telegram_last_success_at": "2026-12-08T08:18:03.167012+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-08T08:18:03.241483+03:30",
+    "telegram_message_id": 4433,
+    "group_last_success_at": "2026-12-08T08:18:03.782323+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-08T08:18:03.851883+03:30",
+    "group_message_id": 4197,
+    "published_at": "2026-12-08T08:18:03.922492+03:30"
   },
   "https://t.me/rahavard365/58873": {
     "item": {
@@ -86622,10 +86631,10 @@
     "content_signature": "872ec59e1a7a55ea2af04a2c6f0f9c7bca82821c00cf3f25c6244f8d42e0903f",
     "first_seen_at": "2026-12-07T19:30:11.099563+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4434
     ],
     "errors": [
       {
@@ -86643,7 +86652,7 @@
     ],
     "eitaa_last_success_at": "2026-12-07T19:30:16.496423+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-07T19:30:16.556097+03:30",
+    "eitaa_sent_at": "2026-12-08T08:18:04.527584+03:30",
     "eitaa_message_id": 185962886,
     "group_parts_sent": [
       true
@@ -86653,8 +86662,13 @@
     ],
     "group_last_success_at": "2026-12-07T19:30:17.046634+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-07T19:30:17.105184+03:30",
-    "group_message_id": 4185
+    "group_sent_at": "2026-12-08T08:18:04.597435+03:30",
+    "group_message_id": 4185,
+    "telegram_last_success_at": "2026-12-08T08:18:04.381870+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-08T08:18:04.458153+03:30",
+    "telegram_message_id": 4434,
+    "published_at": "2026-12-08T08:18:04.667016+03:30"
   },
   "https://t.me/PayamElyaskordi/26722": {
     "item": {
@@ -86970,5 +86984,132 @@
     "group_sent_at": "2026-12-07T19:30:31.798213+03:30",
     "group_message_id": 4190,
     "published_at": "2026-12-07T19:30:31.857704+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26744": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "نهنگ‌ها برای اولین بار از یکسال اخیر تا امروز ، دوباره در حال انباشت بیت‌کوین(خرید سنگین) هستن و بیت کوین هم تا الان...",
+      "summary": "نهنگ‌ها برای اولین بار از یکسال اخیر تا امروز ، دوباره در حال انباشت بیت‌کوین(خرید سنگین) هستن و بیت کوین هم تا الان تونسته کف ۴۴ هزار دلاری خودشو حفظ کنه. @payamelyaskordi ✅",
+      "full_text": "نهنگ‌ها برای اولین بار از یکسال اخیر تا امروز ، دوباره در حال انباشت بیت‌کوین(خرید سنگین) هستن و بیت کوین هم تا الان تونسته کف ۴۴ هزار دلاری خودشو حفظ کنه. @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26744",
+      "analysis_score": 10,
+      "market_matches": [
+        "دلار",
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "خرید"
+      ],
+      "market_groups": [
+        "currency"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 174,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-08T08:17:32.377969+03:30"
+    },
+    "content_signature": "ed5463584a71df96839e9b7ddc908aac8792e8bc20ea0bf90ffd745665a6d7c5",
+    "first_seen_at": "2026-12-08T08:18:04.739021+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4435
+    ],
+    "telegram_last_success_at": "2026-12-08T08:18:05.140657+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-08T08:18:05.212537+03:30",
+    "telegram_message_id": 4435,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186026814
+    ],
+    "eitaa_last_success_at": "2026-12-08T08:18:05.894428+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-08T08:18:05.967271+03:30",
+    "eitaa_message_id": 186026814,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4198
+    ],
+    "group_last_success_at": "2026-12-08T08:18:06.399473+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-08T08:18:06.456670+03:30",
+    "group_message_id": 4198,
+    "published_at": "2026-12-08T08:18:06.526981+03:30"
+  },
+  "https://t.me/drarashamini/7660": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "کارنامه نگران‌کننده هیئت سرپرستی موسسه ملل به ریاست جعفر جمالی | ۲۰ همت زیان عملیاتی در ۶ ماه با کفایت سرمایه منفی ۶۰...",
+      "summary": "کارنامه نگران‌کننده هیئت سرپرستی موسسه ملل به ریاست جعفر جمالی | ۲۰ همت زیان عملیاتی در ۶ ماه با کفایت سرمایه منفی ۶۰ درصد \n\nمؤسسه اعتباری ملل که از آبان‌ماه ۱۴۰۴ تحت مدیریت هیئت سرپرستی منصوب بانک مرکزی قرار گرفته، پس از گذشت حدود یک سال نه‌تنها نشانه‌ای از بهبود عملکرد مالی نشان نمی‌دهد، بلکه صورت‌های مالی ۶‌ماهه منتهی به شهریور ۱۴۰۵ از تشدید بحران در این مؤسسه حکایت دارد.\n\nبررسی عملکرد هیئت سرپرستی به ریاست جعفر جمالی و عضویت مهدی صیدی و علیرضا صادقی نشان می‌دهد نسخه مدیریتی بانک مرکزی تاکنون نتوانسته موتور زیان‌دهی یکی از مؤسسات ناتراز شبکه بانکی را متوقف کند؛ به‌طوری‌که زیان عملیاتی ملل در نیمه نخست امسال با رشد ۷۴ درصدی به بیش از ۲۰ هزار میلیارد تومان رسیده است.\n\n مشروح گزارش \n\n https://www.faraz.ir/000UM2 \n\n @farazdaily",
+      "full_text": "کارنامه نگران‌کننده هیئت سرپرستی موسسه ملل به ریاست جعفر جمالی | ۲۰ همت زیان عملیاتی در ۶ ماه با کفایت سرمایه منفی ۶۰ درصد \n\nمؤسسه اعتباری ملل که از آبان‌ماه ۱۴۰۴ تحت مدیریت هیئت سرپرستی منصوب بانک مرکزی قرار گرفته، پس از گذشت حدود یک سال نه‌تنها نشانه‌ای از بهبود عملکرد مالی نشان نمی‌دهد، بلکه صورت‌های مالی ۶‌ماهه منتهی به شهریور ۱۴۰۵ از تشدید بحران در این مؤسسه حکایت دارد.\n\nبررسی عملکرد هیئت سرپرستی به ریاست جعفر جمالی و عضویت مهدی صیدی و علیرضا صادقی نشان می‌دهد نسخه مدیریتی بانک مرکزی تاکنون نتوانسته موتور زیان‌دهی یکی از مؤسسات ناتراز شبکه بانکی را متوقف کند؛ به‌طوری‌که زیان عملیاتی ملل در نیمه نخست امسال با رشد ۷۴ درصدی به بیش از ۲۰ هزار میلیارد تومان رسیده است.\n\n مشروح گزارش \n\n https://www.faraz.ir/000UM2 \n\n @farazdaily",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7660",
+      "analysis_score": 8,
+      "market_matches": [
+        "بانک مرکزی"
+      ],
+      "analysis_matches": [
+        "رشد"
+      ],
+      "market_groups": [
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 736,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-08T08:17:32.787791+03:30"
+    },
+    "content_signature": "0e23de6684dcac81f23d9b26d34f00cb10dd88c8a1b2ef3bdc995bccafe2dab3",
+    "first_seen_at": "2026-12-08T08:18:06.587862+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4436
+    ],
+    "telegram_last_success_at": "2026-12-08T08:18:06.965699+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-08T08:18:07.026224+03:30",
+    "telegram_message_id": 4436,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186026817
+    ],
+    "eitaa_last_success_at": "2026-12-08T08:18:07.727881+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-08T08:18:07.786638+03:30",
+    "eitaa_message_id": 186026817,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4199
+    ],
+    "group_last_success_at": "2026-12-08T08:18:08.223923+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-08T08:18:08.286044+03:30",
+    "group_message_id": 4199,
+    "published_at": "2026-12-08T08:18:08.346093+03:30"
   }
 }
