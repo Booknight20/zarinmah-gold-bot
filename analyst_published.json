@@ -87477,7 +87477,7 @@
     ],
     "telegram_last_success_at": "2026-12-08T19:42:41.801609+03:30",
     "telegram_sent": true,
-    "telegram_sent_at": "2026-12-08T19:42:41.991945+03:30",
+    "telegram_sent_at": "2026-12-09T05:36:51.860726+03:30",
     "telegram_message_id": 4462,
     "eitaa_parts_sent": [
       true
@@ -87487,13 +87487,13 @@
     ],
     "eitaa_last_success_at": "2026-12-08T19:42:43.441920+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-08T19:42:43.518031+03:30",
+    "eitaa_sent_at": "2026-12-09T05:36:51.947282+03:30",
     "eitaa_message_id": 186156854,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
+      4250
     ],
     "errors": [
       {
@@ -87502,7 +87502,12 @@
         "time": "2026-12-08T19:42:47.444371+03:30",
         "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       }
-    ]
+    ],
+    "group_last_success_at": "2026-12-09T05:36:52.584807+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:36:52.670991+03:30",
+    "group_message_id": 4250,
+    "published_at": "2026-12-09T05:36:52.758165+03:30"
   },
   "https://t.me/PayamElyaskordi/26758": {
     "item": {
@@ -87762,10 +87767,10 @@
     "content_signature": "eb18980afe74e35143e4141f24a2e21a4f50a87f9e462fcdb7c6953e49f7e64d",
     "first_seen_at": "2026-12-08T19:42:55.527116+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4483
     ],
     "errors": [
       {
@@ -87783,7 +87788,7 @@
     ],
     "eitaa_last_success_at": "2026-12-08T19:42:57.094649+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-08T19:42:57.181134+03:30",
+    "eitaa_sent_at": "2026-12-09T05:36:53.553290+03:30",
     "eitaa_message_id": 186156880,
     "group_parts_sent": [
       true
@@ -87793,8 +87798,13 @@
     ],
     "group_last_success_at": "2026-12-08T19:42:57.803697+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-08T19:42:57.984044+03:30",
-    "group_message_id": 4228
+    "group_sent_at": "2026-12-09T05:36:53.640834+03:30",
+    "group_message_id": 4228,
+    "telegram_last_success_at": "2026-12-09T05:36:53.378058+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:36:53.466309+03:30",
+    "telegram_message_id": 4483,
+    "published_at": "2026-12-09T05:36:53.728113+03:30"
   },
   "https://t.me/AlirezaMehrabi_ir/9325": {
     "item": {
@@ -87909,10 +87919,10 @@
     "content_signature": "81c0857e293d7fa473377f53b7b8167ac89fed925e90d50321c8595fbc8eeeb0",
     "first_seen_at": "2026-12-08T19:43:02.625475+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4484
     ],
     "errors": [
       {
@@ -87930,7 +87940,7 @@
     ],
     "eitaa_last_success_at": "2026-12-08T19:43:03.982628+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-08T19:43:04.062752+03:30",
+    "eitaa_sent_at": "2026-12-09T05:36:54.525688+03:30",
     "eitaa_message_id": 186156902,
     "group_parts_sent": [
       true
@@ -87940,8 +87950,13 @@
     ],
     "group_last_success_at": "2026-12-08T19:43:04.711917+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-08T19:43:04.794556+03:30",
-    "group_message_id": 4230
+    "group_sent_at": "2026-12-09T05:36:54.615288+03:30",
+    "group_message_id": 4230,
+    "telegram_last_success_at": "2026-12-09T05:36:54.353334+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:36:54.439937+03:30",
+    "telegram_message_id": 4484,
+    "published_at": "2026-12-09T05:36:54.701580+03:30"
   },
   "https://t.me/nasiirry/18298": {
     "item": {
@@ -88324,10 +88339,10 @@
     "content_signature": "b5910dc1ed033afa5d371f2b6c48e8c07716ae2b26eb959401e3fcd4103108ca",
     "first_seen_at": "2026-12-08T19:43:20.038221+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4487
     ],
     "errors": [
       {
@@ -88345,7 +88360,7 @@
     ],
     "eitaa_last_success_at": "2026-12-08T19:43:23.490769+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-08T19:43:23.570565+03:30",
+    "eitaa_sent_at": "2026-12-09T05:37:01.932635+03:30",
     "eitaa_message_id": 186156952,
     "group_parts_sent": [
       true
@@ -88355,8 +88370,13 @@
     ],
     "group_last_success_at": "2026-12-08T19:43:24.176484+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-08T19:43:24.260080+03:30",
-    "group_message_id": 4236
+    "group_sent_at": "2026-12-09T05:37:02.020432+03:30",
+    "group_message_id": 4236,
+    "telegram_last_success_at": "2026-12-09T05:37:01.760700+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:37:01.846762+03:30",
+    "telegram_message_id": 4487,
+    "published_at": "2026-12-09T05:37:02.107456+03:30"
   },
   "https://t.me/AlirezaMehrabi_ir/9322": {
     "item": {
@@ -88521,10 +88541,10 @@
     "content_signature": "1e99827f55e731635869212cb2aeaa2aab5bb875bb2b1b7b72ac99ac92828d8d",
     "first_seen_at": "2026-12-08T19:43:33.081432+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4489
     ],
     "errors": [
       {
@@ -88542,7 +88562,7 @@
     ],
     "eitaa_last_success_at": "2026-12-08T19:43:34.539198+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-08T19:43:34.622176+03:30",
+    "eitaa_sent_at": "2026-12-09T05:37:05.534430+03:30",
     "eitaa_message_id": 186156988,
     "group_parts_sent": [
       true
@@ -88552,8 +88572,13 @@
     ],
     "group_last_success_at": "2026-12-08T19:43:36.390704+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-08T19:43:36.468188+03:30",
-    "group_message_id": 4239
+    "group_sent_at": "2026-12-09T05:37:05.622241+03:30",
+    "group_message_id": 4239,
+    "telegram_last_success_at": "2026-12-09T05:37:05.358478+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:37:05.447523+03:30",
+    "telegram_message_id": 4489,
+    "published_at": "2026-12-09T05:37:05.708959+03:30"
   },
   "https://t.me/drarashamini/7665": {
     "item": {
@@ -88711,10 +88736,10 @@
     "content_signature": "b7e40294ec850e8a8e26ea549d0f261a84940826f401c16442803ed3b15aa6c9",
     "first_seen_at": "2026-12-08T19:43:42.252760+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4491
     ],
     "errors": [
       {
@@ -88732,7 +88757,7 @@
     ],
     "eitaa_last_success_at": "2026-12-08T19:43:43.746602+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-08T19:43:43.826857+03:30",
+    "eitaa_sent_at": "2026-12-09T05:37:09.152440+03:30",
     "eitaa_message_id": 186157006,
     "group_parts_sent": [
       true
@@ -88742,7 +88767,548 @@
     ],
     "group_last_success_at": "2026-12-08T19:43:44.443604+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-08T19:43:44.526383+03:30",
-    "group_message_id": 4242
+    "group_sent_at": "2026-12-09T05:37:09.239491+03:30",
+    "group_message_id": 4242,
+    "telegram_last_success_at": "2026-12-09T05:37:08.978396+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:37:09.065486+03:30",
+    "telegram_message_id": 4491,
+    "published_at": "2026-12-09T05:37:09.328153+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26765": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "خلاصه بازار 17 آذر 1405",
+      "summary": "خلاصه بازار 17 آذر 1405 \n\n ۱- طلا فیزیکی 18 عیار 26/097/000 تومان \n ۲- صندوق طلا 8551 میلیارد تومان ارزش معاملات ، 1237 میلیارد خروج پول (میانگین حباب ۱٪-)\n ۳- شمش طلای 24 عیار 33/500/000 تومان\n ۴- صندوق نقره 426 میلیارد تومان ارزش معاملات ، 80 میلیارد خروج پول (حباب نداشتن)\n ۵- شمش 999‌ نقره 427/000 تومان \n ۶- صندوق درآمد ثابت 49265 میلیارد تومان ارزش معاملات ، 535 میلیارد تومان ورود پول\n ۷- انس طلا 3773 $ انس نقره 45 $\nنسبت طلا به نقره 83 \n ۸- بیت کوین 47000 $ معادل 14/100 میلیارد تومان\n\n @payamelyaskordi ✅",
+      "full_text": "خلاصه بازار 17 آذر 1405 \n\n ۱- طلا فیزیکی 18 عیار 26/097/000 تومان \n ۲- صندوق طلا 8551 میلیارد تومان ارزش معاملات ، 1237 میلیارد خروج پول (میانگین حباب ۱٪-)\n ۳- شمش طلای 24 عیار 33/500/000 تومان\n ۴- صندوق نقره 426 میلیارد تومان ارزش معاملات ، 80 میلیارد خروج پول (حباب نداشتن)\n ۵- شمش 999‌ نقره 427/000 تومان \n ۶- صندوق درآمد ثابت 49265 میلیارد تومان ارزش معاملات ، 535 میلیارد تومان ورود پول\n ۷- انس طلا 3773 $ انس نقره 45 $\nنسبت طلا به نقره 83 \n ۸- بیت کوین 47000 $ معادل 14/100 میلیارد تومان\n\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26765",
+      "analysis_score": 28,
+      "market_matches": [
+        "طلا",
+        "طلای ۲۴",
+        "طلای 24",
+        "ارز",
+        "ارزش معاملات",
+        "صندوق طلا",
+        "صندوق نقره",
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "ورود",
+        "خروج",
+        "حباب"
+      ],
+      "market_groups": [
+        "gold",
+        "currency",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 514,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-09T05:36:17.884807+03:30"
+    },
+    "content_signature": "7478fd850a89abdd3e9132100502f1620b31f51b31cedb0c129c668ae4581ab5",
+    "first_seen_at": "2026-12-09T05:36:48.652834+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4482
+    ],
+    "telegram_last_success_at": "2026-12-09T05:36:49.180184+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:36:49.267685+03:30",
+    "telegram_message_id": 4482,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186208640
+    ],
+    "eitaa_last_success_at": "2026-12-09T05:36:50.883172+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-09T05:36:50.970915+03:30",
+    "eitaa_message_id": 186208640,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4249
+    ],
+    "group_last_success_at": "2026-12-09T05:36:51.600564+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:36:51.687866+03:30",
+    "group_message_id": 4249,
+    "published_at": "2026-12-09T05:36:51.773626+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9330": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "فردا شب نرخ بهره آمریکا منتشر میشه و برای بازارها مهمه ‼️ طلا 18 عیار حباب منفی داره و دلار تو محدوده 300 تومن نوسان...",
+      "summary": "فردا شب نرخ بهره آمریکا منتشر میشه و برای بازارها مهمه ‼️ طلا 18 عیار حباب منفی داره و دلار تو محدوده 300 تومن نوسان میکنه ⏰ تحلیل جدید بازارها تو وبینار امشب؛ ساعت ۲۱ ثبت‌نام رایگان: https://b2n.ir/zw5332 ✅ ✅",
+      "full_text": "فردا شب نرخ بهره آمریکا منتشر میشه و برای بازارها مهمه ‼️ طلا 18 عیار حباب منفی داره و دلار تو محدوده 300 تومن نوسان میکنه ⏰ تحلیل جدید بازارها تو وبینار امشب؛ ساعت ۲۱ ثبت‌نام رایگان: https://b2n.ir/zw5332 ✅ ✅",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9330",
+      "analysis_score": 21,
+      "market_matches": [
+        "طلا",
+        "دلار",
+        "نرخ بهره",
+        "نرخ بهره آمریکا"
+      ],
+      "analysis_matches": [
+        "تحلیل",
+        "نرخ",
+        "حباب",
+        "محدوده"
+      ],
+      "market_groups": [
+        "gold",
+        "currency",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 209,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-09T05:36:19.785136+03:30"
+    },
+    "content_signature": "b1a69cc0646ea6fce0c660b7f7f5f55b7c139272f3af3e44f5a1abd980f37038",
+    "first_seen_at": "2026-12-09T05:36:54.790141+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4485
+    ],
+    "telegram_last_success_at": "2026-12-09T05:36:55.314181+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:36:55.400648+03:30",
+    "telegram_message_id": 4485,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186208643
+    ],
+    "eitaa_last_success_at": "2026-12-09T05:36:57.055413+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-09T05:36:57.142075+03:30",
+    "eitaa_message_id": 186208643,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4251
+    ],
+    "group_last_success_at": "2026-12-09T05:36:57.792413+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:36:57.884961+03:30",
+    "group_message_id": 4251,
+    "published_at": "2026-12-09T05:36:57.979697+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9331": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "فردا شب نرخ بهره آمریکا منتشر میشه و برای بازارها مهمه ‼️ طلا 18 عیار حباب منفی داره و دلار تو محدوده 300 تومن نوسان...",
+      "summary": "فردا شب نرخ بهره آمریکا منتشر میشه و برای بازارها مهمه ‼️ طلا 18 عیار حباب منفی داره و دلار تو محدوده 300 تومن نوسان میکنه ⏰ تحلیل جدید بازارها تو وبینار امشب؛ ساعت ۲۱ ثبت‌نام رایگان: https://b2n.ir/zw5332 ✅ ✅",
+      "full_text": "فردا شب نرخ بهره آمریکا منتشر میشه و برای بازارها مهمه ‼️ طلا 18 عیار حباب منفی داره و دلار تو محدوده 300 تومن نوسان میکنه ⏰ تحلیل جدید بازارها تو وبینار امشب؛ ساعت ۲۱ ثبت‌نام رایگان: https://b2n.ir/zw5332 ✅ ✅",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9331",
+      "analysis_score": 21,
+      "market_matches": [
+        "طلا",
+        "دلار",
+        "نرخ بهره",
+        "نرخ بهره آمریکا"
+      ],
+      "analysis_matches": [
+        "تحلیل",
+        "نرخ",
+        "حباب",
+        "محدوده"
+      ],
+      "market_groups": [
+        "gold",
+        "currency",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 209,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-09T05:36:19.787281+03:30"
+    },
+    "content_signature": "83d296704822719bcabb4c3303320965826db822db2276479db6659176eb011d",
+    "first_seen_at": "2026-12-09T05:36:58.067776+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4486
+    ],
+    "telegram_last_success_at": "2026-12-09T05:36:58.598561+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:36:58.698937+03:30",
+    "telegram_message_id": 4486,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186208648
+    ],
+    "eitaa_last_success_at": "2026-12-09T05:37:00.281442+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-09T05:37:00.367771+03:30",
+    "eitaa_message_id": 186208648,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4252
+    ],
+    "group_last_success_at": "2026-12-09T05:37:00.971766+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:37:01.059109+03:30",
+    "group_message_id": 4252,
+    "published_at": "2026-12-09T05:37:01.145048+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9336": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "وبینار امشب هم به پایان رسید",
+      "summary": "وبینار امشب هم به پایان رسید \n\nامیدوارم براتون مفید بوده باشه\n\nوضعیت طلا، بورس، ارزدیجیتال و بقیه بازارها رو تحلیل کردیم و نقاط ورود رو گفتیم...\n\n ممنون از همراهیتون، موفق و پر سود باشید ❤️",
+      "full_text": "وبینار امشب هم به پایان رسید \n\nامیدوارم براتون مفید بوده باشه\n\nوضعیت طلا، بورس، ارزدیجیتال و بقیه بازارها رو تحلیل کردیم و نقاط ورود رو گفتیم...\n\n ممنون از همراهیتون، موفق و پر سود باشید ❤️",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9336",
+      "analysis_score": 13,
+      "market_matches": [
+        "طلا",
+        "ارز",
+        "بورس"
+      ],
+      "analysis_matches": [
+        "تحلیل",
+        "ورود"
+      ],
+      "market_groups": [
+        "gold",
+        "currency",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 189,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-09T05:36:19.797413+03:30"
+    },
+    "content_signature": "c6c0a80bd9601cb627f8c1a71acc79e78305cffc87a07b747182cb0a7b50064a",
+    "first_seen_at": "2026-12-09T05:37:02.196020+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4488
+    ],
+    "telegram_last_success_at": "2026-12-09T05:37:02.726635+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:37:02.813299+03:30",
+    "telegram_message_id": 4488,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186208658
+    ],
+    "eitaa_last_success_at": "2026-12-09T05:37:03.893538+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-09T05:37:03.980850+03:30",
+    "eitaa_message_id": 186208658,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4253
+    ],
+    "group_last_success_at": "2026-12-09T05:37:04.573230+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:37:04.659940+03:30",
+    "group_message_id": 4253,
+    "published_at": "2026-12-09T05:37:04.747309+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9332": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "داخل وبینار تحلیل بیت کوین در حال انجامه",
+      "summary": "داخل وبینار تحلیل بیت کوین در حال انجامه\n\nورود به وبینار 👇 \n\n https://B2n.ir/zw5332",
+      "full_text": "داخل وبینار تحلیل بیت کوین در حال انجامه\n\nورود به وبینار 👇 \n\n https://B2n.ir/zw5332",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9332",
+      "analysis_score": 10,
+      "market_matches": [
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "تحلیل",
+        "ورود"
+      ],
+      "market_groups": [],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 83,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-09T05:36:19.789302+03:30"
+    },
+    "content_signature": "7ed054635e90a5fe56f8f357111ab9798a4a6f77dd3cd58afe5f7e4337bca63e",
+    "first_seen_at": "2026-12-09T05:37:05.797887+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4490
+    ],
+    "telegram_last_success_at": "2026-12-09T05:37:06.301676+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:37:06.387337+03:30",
+    "telegram_message_id": 4490,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186208669
+    ],
+    "eitaa_last_success_at": "2026-12-09T05:37:07.472982+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-09T05:37:07.560528+03:30",
+    "eitaa_message_id": 186208669,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4254
+    ],
+    "group_last_success_at": "2026-12-09T05:37:08.162339+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:37:08.249309+03:30",
+    "group_message_id": 4254,
+    "published_at": "2026-12-09T05:37:08.336036+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9333": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "داخل وبینار تحلیل طلا در حال انجامه",
+      "summary": "داخل وبینار تحلیل طلا در حال انجامه\n\nورود به وبینار 👇 \n\n https://B2n.ir/zw5332",
+      "full_text": "داخل وبینار تحلیل طلا در حال انجامه\n\nورود به وبینار 👇 \n\n https://B2n.ir/zw5332",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9333",
+      "analysis_score": 8,
+      "market_matches": [
+        "طلا"
+      ],
+      "analysis_matches": [
+        "تحلیل",
+        "ورود"
+      ],
+      "market_groups": [
+        "gold"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 78,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-09T05:36:19.791306+03:30"
+    },
+    "content_signature": "80ce995bfecd105071bcaa9af26d520cffb49ae82817b7490d9863db6314d486",
+    "first_seen_at": "2026-12-09T05:37:09.415876+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4492
+    ],
+    "telegram_last_success_at": "2026-12-09T05:37:09.968348+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:37:10.055839+03:30",
+    "telegram_message_id": 4492,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186208671
+    ],
+    "eitaa_last_success_at": "2026-12-09T05:37:10.896495+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-09T05:37:10.982806+03:30",
+    "eitaa_message_id": 186208671,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4255
+    ],
+    "group_last_success_at": "2026-12-09T05:37:11.602100+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:37:11.688068+03:30",
+    "group_message_id": 4255,
+    "published_at": "2026-12-09T05:37:11.773971+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9334": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "داخل وبینار تحلیل دلار در حال انجامه",
+      "summary": "داخل وبینار تحلیل دلار در حال انجامه\n\nورود به وبینار 👇 \n\n https://B2n.ir/zw5332",
+      "full_text": "داخل وبینار تحلیل دلار در حال انجامه\n\nورود به وبینار 👇 \n\n https://B2n.ir/zw5332",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9334",
+      "analysis_score": 8,
+      "market_matches": [
+        "دلار"
+      ],
+      "analysis_matches": [
+        "تحلیل",
+        "ورود"
+      ],
+      "market_groups": [
+        "currency"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 79,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-09T05:36:19.793309+03:30"
+    },
+    "content_signature": "07a44f749f685875374eb746b7915777313f29572d22d2a086e566069016b5b3",
+    "first_seen_at": "2026-12-09T05:37:11.862053+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4493
+    ],
+    "telegram_last_success_at": "2026-12-09T05:37:12.377073+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:37:12.463374+03:30",
+    "telegram_message_id": 4493,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186208674
+    ],
+    "eitaa_last_success_at": "2026-12-09T05:37:13.291834+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-09T05:37:13.378068+03:30",
+    "eitaa_message_id": 186208674,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4256
+    ],
+    "group_last_success_at": "2026-12-09T05:37:13.945579+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:37:14.033211+03:30",
+    "group_message_id": 4256,
+    "published_at": "2026-12-09T05:37:14.119625+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9335": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "داخل وبینار تحلیل بورس در حال انجامه",
+      "summary": "داخل وبینار تحلیل بورس در حال انجامه\n\nورود به وبینار 👇 \n\n https://B2n.ir/zw5332",
+      "full_text": "داخل وبینار تحلیل بورس در حال انجامه\n\nورود به وبینار 👇 \n\n https://B2n.ir/zw5332",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9335",
+      "analysis_score": 8,
+      "market_matches": [
+        "بورس"
+      ],
+      "analysis_matches": [
+        "تحلیل",
+        "ورود"
+      ],
+      "market_groups": [
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 79,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-09T05:36:19.795280+03:30"
+    },
+    "content_signature": "7e3d73aff6d7f4dd83a0988acf7cc4de64aea6cef3044127f4b15633a6ac85c3",
+    "first_seen_at": "2026-12-09T05:37:14.207746+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4494
+    ],
+    "telegram_last_success_at": "2026-12-09T05:37:14.719642+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-09T05:37:14.805829+03:30",
+    "telegram_message_id": 4494,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186208675
+    ],
+    "eitaa_last_success_at": "2026-12-09T05:37:16.372035+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-09T05:37:16.458660+03:30",
+    "eitaa_message_id": 186208675,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4257
+    ],
+    "group_last_success_at": "2026-12-09T05:37:17.062162+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-09T05:37:17.149004+03:30",
+    "group_message_id": 4257,
+    "published_at": "2026-12-09T05:37:17.236156+03:30"
   }
 }
