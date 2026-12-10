@@ -90440,7 +90440,7 @@
     ],
     "telegram_last_success_at": "2026-12-09T17:49:11.987149+03:30",
     "telegram_sent": true,
-    "telegram_sent_at": "2026-12-09T17:49:12.045682+03:30",
+    "telegram_sent_at": "2026-12-10T08:46:41.467176+03:30",
     "telegram_message_id": 4524,
     "eitaa_parts_sent": [
       true
@@ -90450,13 +90450,13 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:12.688707+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:12.747338+03:30",
+    "eitaa_sent_at": "2026-12-10T08:46:41.554987+03:30",
     "eitaa_message_id": 186307931,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
+      4309
     ],
     "errors": [
       {
@@ -90465,7 +90465,12 @@
         "time": "2026-12-09T17:49:12.970620+03:30",
         "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       }
-    ]
+    ],
+    "group_last_success_at": "2026-12-10T08:46:42.108311+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:42.194429+03:30",
+    "group_message_id": 4309,
+    "published_at": "2026-12-10T08:46:42.281201+03:30"
   },
   "https://t.me/nasiirry/18304": {
     "item": {
@@ -90771,10 +90776,10 @@
     "content_signature": "257d32ff83089c85dda0df1e5c66bc14149cdc23db60d91ae5b490a69d7db301",
     "first_seen_at": "2026-12-09T17:49:19.924159+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4547
     ],
     "errors": [
       {
@@ -90792,7 +90797,7 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:20.762671+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:20.821426+03:30",
+    "eitaa_sent_at": "2026-12-10T08:46:47.516716+03:30",
     "eitaa_message_id": 186307950,
     "group_parts_sent": [
       true
@@ -90802,8 +90807,13 @@
     ],
     "group_last_success_at": "2026-12-09T17:49:21.225803+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-09T17:49:21.283936+03:30",
-    "group_message_id": 4291
+    "group_sent_at": "2026-12-10T08:46:47.616758+03:30",
+    "group_message_id": 4291,
+    "telegram_last_success_at": "2026-12-10T08:46:47.342596+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:47.432467+03:30",
+    "telegram_message_id": 4547,
+    "published_at": "2026-12-10T08:46:47.706577+03:30"
   },
   "https://t.me/drarashamini/7675": {
     "item": {
@@ -90840,10 +90850,10 @@
     "content_signature": "8d345ac7af8472170b2a5d5647a1c25caae1659453208dfc3c1c6e10a6e3bc6c",
     "first_seen_at": "2026-12-09T17:49:21.402053+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4548
     ],
     "errors": [
       {
@@ -90867,14 +90877,23 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:22.292786+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:22.351174+03:30",
+    "eitaa_sent_at": "2026-12-10T08:46:48.490778+03:30",
     "eitaa_message_id": 186307957,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
-    ]
+      4312
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:48.326363+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:48.408760+03:30",
+    "telegram_message_id": 4548,
+    "group_last_success_at": "2026-12-10T08:46:49.121937+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:49.204423+03:30",
+    "group_message_id": 4312,
+    "published_at": "2026-12-10T08:46:49.285861+03:30"
   },
   "https://t.me/nasiirry/18308": {
     "item": {
@@ -90911,10 +90930,10 @@
     "content_signature": "931e9dd27dbeb03c69430421bfd03a2f3a29bf2c8db2ee007c1825ee2e0b88ea",
     "first_seen_at": "2026-12-09T17:49:22.805270+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4550
     ],
     "errors": [
       {
@@ -90938,14 +90957,23 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:23.688994+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:23.747567+03:30",
+    "eitaa_sent_at": "2026-12-10T08:46:53.317434+03:30",
     "eitaa_message_id": 186307963,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
-    ]
+      4314
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:53.145470+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:53.235930+03:30",
+    "telegram_message_id": 4550,
+    "group_last_success_at": "2026-12-10T08:46:53.922743+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:54.046592+03:30",
+    "group_message_id": 4314,
+    "published_at": "2026-12-10T08:46:54.131588+03:30"
   },
   "https://t.me/AlirezaMehrabi_ir/9346": {
     "item": {
@@ -90979,10 +91007,10 @@
     "content_signature": "20b30e2a220e68354238ae7a1e95a703c5d13e9caf51b9a0c0d4cbd48f803a49",
     "first_seen_at": "2026-12-09T17:49:24.205919+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4551
     ],
     "errors": [
       {
@@ -91006,14 +91034,23 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:25.122937+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:25.181293+03:30",
+    "eitaa_sent_at": "2026-12-10T08:46:54.875362+03:30",
     "eitaa_message_id": 186307967,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
-    ]
+      4315
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:54.711510+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:54.793720+03:30",
+    "telegram_message_id": 4551,
+    "group_last_success_at": "2026-12-10T08:46:55.436654+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:55.522746+03:30",
+    "group_message_id": 4315,
+    "published_at": "2026-12-10T08:46:55.604380+03:30"
   },
   "https://t.me/PayamElyaskordi/26776": {
     "item": {
@@ -91049,10 +91086,10 @@
     "content_signature": "a86e82b38dce67ca2ceaf18e356f76d8051b7f0c110103bacb670b727f9b6f74",
     "first_seen_at": "2026-12-09T17:49:25.634954+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4553
     ],
     "errors": [
       {
@@ -91076,14 +91113,23 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:26.501967+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:26.560793+03:30",
+    "eitaa_sent_at": "2026-12-10T08:46:58.617199+03:30",
     "eitaa_message_id": 186307969,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
-    ]
+      4317
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:58.452817+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:58.535232+03:30",
+    "telegram_message_id": 4553,
+    "group_last_success_at": "2026-12-10T08:46:59.251042+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:59.335896+03:30",
+    "group_message_id": 4317,
+    "published_at": "2026-12-10T08:46:59.417901+03:30"
   },
   "https://t.me/AlirezaMehrabi_ir/9338": {
     "item": {
@@ -91118,10 +91164,10 @@
     "content_signature": "957f9cb71b2203982e11c34f8737c73db2b179aaca1f4a5bcaf491f4a8b53f56",
     "first_seen_at": "2026-12-09T17:49:27.000365+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4554
     ],
     "errors": [
       {
@@ -91145,14 +91191,23 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:27.904150+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:27.963637+03:30",
+    "eitaa_sent_at": "2026-12-10T08:47:00.161626+03:30",
     "eitaa_message_id": 186307974,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
-    ]
+      4318
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:59.981893+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:47:00.066666+03:30",
+    "telegram_message_id": 4554,
+    "group_last_success_at": "2026-12-10T08:47:00.710229+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:47:00.792889+03:30",
+    "group_message_id": 4318,
+    "published_at": "2026-12-10T08:47:00.874653+03:30"
   },
   "https://t.me/PayamElyaskordi/26771": {
     "item": {
@@ -91186,10 +91241,10 @@
     "content_signature": "cb4a41f85de99318966beea1f1e0c5afe2977b1929a38507134032632b5d2f4a",
     "first_seen_at": "2026-12-09T17:49:28.501809+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4557
     ],
     "errors": [
       {
@@ -91213,14 +91268,23 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:29.388428+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:29.448214+03:30",
+    "eitaa_sent_at": "2026-12-10T08:47:06.258629+03:30",
     "eitaa_message_id": 186307979,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
-    ]
+      4321
+    ],
+    "telegram_last_success_at": "2026-12-10T08:47:06.093141+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:47:06.176807+03:30",
+    "telegram_message_id": 4557,
+    "group_last_success_at": "2026-12-10T08:47:06.869430+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:47:06.952449+03:30",
+    "group_message_id": 4321,
+    "published_at": "2026-12-10T08:47:07.034134+03:30"
   },
   "https://t.me/AlirezaMehrabi_ir/9337": {
     "item": {
@@ -91254,10 +91318,10 @@
     "content_signature": "99f36cbe4013fd0ac539a9f2d3187c8f4fde2099edcbe79dd46928d394411f51",
     "first_seen_at": "2026-12-09T17:49:29.888777+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      4558
     ],
     "errors": [
       {
@@ -91275,7 +91339,7 @@
     ],
     "eitaa_last_success_at": "2026-12-09T17:49:37.872609+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-09T17:49:37.931827+03:30",
+    "eitaa_sent_at": "2026-12-10T08:47:07.767221+03:30",
     "eitaa_message_id": 186308006,
     "group_parts_sent": [
       true
@@ -91285,7 +91349,551 @@
     ],
     "group_last_success_at": "2026-12-09T17:49:41.370885+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-09T17:49:41.429849+03:30",
-    "group_message_id": 4292
+    "group_sent_at": "2026-12-10T08:47:07.848928+03:30",
+    "group_message_id": 4292,
+    "telegram_last_success_at": "2026-12-10T08:47:07.601022+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:47:07.684726+03:30",
+    "telegram_message_id": 4558,
+    "published_at": "2026-12-10T08:47:07.930647+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26782": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "خلاصه بازار 18 آذر 1405",
+      "summary": "خلاصه بازار 18 آذر 1405 \n\n ۱- طلا فیزیکی 18 عیار 26/408/000 تومان \n ۲- صندوق طلا 10067 میلیارد تومان ارزش معاملات ، 1269 میلیارد خروج پول (میانگین حباب ۱٪-)\n ۳- شمش طلای 24 عیار 34/399/000 تومان\n ۴- صندوق نقره 510 میلیارد تومان ارزش معاملات ، 107 میلیارد ورود پول (حباب نداشتن)\n ۵- شمش 999‌ نقره 426/000 تومان \n ۶- صندوق درآمد ثابت 43405 میلیارد تومان ارزش معاملات ، 481 میلیارد تومان ورود پول\n ۷- انس طلا 3784 $ انس نقره 45 $\nنسبت طلا به نقره 82 \n ۸- بیت‌کوین 50600 $ معادل 14/900 میلیارد تومان\n\n @payamelyaskordi ✅",
+      "full_text": "خلاصه بازار 18 آذر 1405 \n\n ۱- طلا فیزیکی 18 عیار 26/408/000 تومان \n ۲- صندوق طلا 10067 میلیارد تومان ارزش معاملات ، 1269 میلیارد خروج پول (میانگین حباب ۱٪-)\n ۳- شمش طلای 24 عیار 34/399/000 تومان\n ۴- صندوق نقره 510 میلیارد تومان ارزش معاملات ، 107 میلیارد ورود پول (حباب نداشتن)\n ۵- شمش 999‌ نقره 426/000 تومان \n ۶- صندوق درآمد ثابت 43405 میلیارد تومان ارزش معاملات ، 481 میلیارد تومان ورود پول\n ۷- انس طلا 3784 $ انس نقره 45 $\nنسبت طلا به نقره 82 \n ۸- بیت‌کوین 50600 $ معادل 14/900 میلیارد تومان\n\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26782",
+      "analysis_score": 28,
+      "market_matches": [
+        "طلا",
+        "طلای ۲۴",
+        "طلای 24",
+        "ارز",
+        "ارزش معاملات",
+        "صندوق طلا",
+        "صندوق نقره",
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "ورود",
+        "خروج",
+        "حباب"
+      ],
+      "market_groups": [
+        "gold",
+        "currency",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 516,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-10T08:45:28.041282+03:30"
+    },
+    "content_signature": "f1342a3881990f780b3a17807d5289687ceb73011a1e2712da62cab6b3c7c4f4",
+    "first_seen_at": "2026-12-10T08:46:36.013331+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4543
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:36.556637+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:36.639591+03:30",
+    "telegram_message_id": 4543,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186380562
+    ],
+    "eitaa_last_success_at": "2026-12-10T08:46:37.420148+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-10T08:46:37.502216+03:30",
+    "eitaa_message_id": 186380562,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4307
+    ],
+    "group_last_success_at": "2026-12-10T08:46:38.149700+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:38.237147+03:30",
+    "group_message_id": 4307,
+    "published_at": "2026-12-10T08:46:38.325932+03:30"
+  },
+  "https://t.me/drarashamini/7677": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "خبر فوری: فدرال رزرو به‌طور رسمی نرخ بهره را ۲۵ واحد پایه افزایش داد؛ دومین افزایش نرخ بهره این نهاد در سال ۲۰۲۶.",
+      "summary": "خبر فوری: فدرال رزرو به‌طور رسمی نرخ بهره را ۲۵ واحد پایه افزایش داد؛ دومین افزایش نرخ بهره این نهاد در سال ۲۰۲۶.\n\nاین افزایش با وجود چندین اظهارات علنی و خصوصی از سوی ترامپ صورت می‌گیرد که امروز خواستار کاهش «عظیم» نرخ بهره شده بودند.\n\nپ.ن: قبلا عرض کرده بود که بخش زیادی از این افزایش نرخ بهره پیش خور شده و شاید فردا معاملات مثبتی روی انس جهانی داشته باشیم.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "خبر فوری: فدرال رزرو به‌طور رسمی نرخ بهره را ۲۵ واحد پایه افزایش داد؛ دومین افزایش نرخ بهره این نهاد در سال ۲۰۲۶.\n\nاین افزایش با وجود چندین اظهارات علنی و خصوصی از سوی ترامپ صورت می‌گیرد که امروز خواستار کاهش «عظیم» نرخ بهره شده بودند.\n\nپ.ن: قبلا عرض کرده بود که بخش زیادی از این افزایش نرخ بهره پیش خور شده و شاید فردا معاملات مثبتی روی انس جهانی داشته باشیم.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7677",
+      "analysis_score": 21,
+      "market_matches": [
+        "طلا",
+        "نرخ بهره",
+        "فدرال رزرو"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "کاهش",
+        "نرخ"
+      ],
+      "market_groups": [
+        "gold",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "دارای استدلال",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 485,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-10T08:45:28.613669+03:30"
+    },
+    "content_signature": "0dabecab95d384d569729d56b85bb6796bb7a569136861186c7cb974e43ecc58",
+    "first_seen_at": "2026-12-10T08:46:38.411027+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4544
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:38.917960+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:39.001472+03:30",
+    "telegram_message_id": 4544,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186380565
+    ],
+    "eitaa_last_success_at": "2026-12-10T08:46:40.531360+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-10T08:46:40.619191+03:30",
+    "eitaa_message_id": 186380565,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4308
+    ],
+    "group_last_success_at": "2026-12-10T08:46:41.202164+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:41.289800+03:30",
+    "group_message_id": 4308,
+    "published_at": "2026-12-10T08:46:41.379238+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26785": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "بیت کوین در آستانه ۵۱ هزار دلاره یه آمار جالب بدم خدمتتون",
+      "summary": "بیت کوین در آستانه ۵۱ هزار دلاره یه آمار جالب بدم خدمتتون \nبیت‌کوین بعد از ریزش‌های سنگین، سه بار تو چرخه‌های قبلی برگشت قدرتمندی داشته:\n۲۰۱۴: ریزش ۵۸٪ ← رشد ۳۴٪ در سال بعد\n۲۰۱۸: ریزش ۷۴٪ ← رشد ۹۲٪ در سال بعد\n۲۰۲۲: ریزش ۶۴٪ ← رشد ۱۵۵٪ در سال بعد\n۲۰۲۶: ریزش بیش از ۵۰٪ ← ۲۰۲۷؟\n تاریخ سه بار تکرار شده؛ باید دید این بار هم بیت‌کوین همین مسیر رو می‌ره یا نه \n @payamelyaskordi ✅",
+      "full_text": "بیت کوین در آستانه ۵۱ هزار دلاره یه آمار جالب بدم خدمتتون \nبیت‌کوین بعد از ریزش‌های سنگین، سه بار تو چرخه‌های قبلی برگشت قدرتمندی داشته:\n۲۰۱۴: ریزش ۵۸٪ ← رشد ۳۴٪ در سال بعد\n۲۰۱۸: ریزش ۷۴٪ ← رشد ۹۲٪ در سال بعد\n۲۰۲۲: ریزش ۶۴٪ ← رشد ۱۵۵٪ در سال بعد\n۲۰۲۶: ریزش بیش از ۵۰٪ ← ۲۰۲۷؟\n تاریخ سه بار تکرار شده؛ باید دید این بار هم بیت‌کوین همین مسیر رو می‌ره یا نه \n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26785",
+      "analysis_score": 15,
+      "market_matches": [
+        "دلار",
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "مسیر",
+        "رشد",
+        "ریزش"
+      ],
+      "market_groups": [
+        "currency"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی"
+      ],
+      "priority": "high",
+      "content_length": 375,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-10T08:45:28.045532+03:30"
+    },
+    "content_signature": "9ee2241de936f38e72917806d4db25bfccdf957d949c671f47615c87f82363c1",
+    "first_seen_at": "2026-12-10T08:46:42.371328+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4545
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:42.879830+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:42.965128+03:30",
+    "telegram_message_id": 4545,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186380571
+    ],
+    "eitaa_last_success_at": "2026-12-10T08:46:43.751669+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-10T08:46:43.834136+03:30",
+    "eitaa_message_id": 186380571,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4310
+    ],
+    "group_last_success_at": "2026-12-10T08:46:44.392924+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:44.475440+03:30",
+    "group_message_id": 4310,
+    "published_at": "2026-12-10T08:46:44.557091+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26790": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "امشب داستان فقط نرخ بهره آمریکا نیست ساعت ۲۲:۳۰ نرخ بهره اعلام می‌شه و بازار با احتمال ۹۶ درصد انتظار داره نرخ بهره ی...",
+      "summary": "امشب داستان فقط نرخ بهره آمریکا نیست ساعت ۲۲:۳۰ نرخ بهره اعلام می‌شه و بازار با احتمال ۹۶ درصد انتظار داره نرخ بهره یه پله بره بالا؛ اما مهم‌تر از اون، صحبت‌های کوین وارش ساعت ۲۳ امشب هست. چرا؟ چون ترامپ سه شب پیش گفت نرخ بهره باید بیاد پایین، ولی شرایط تورم…",
+      "full_text": "امشب داستان فقط نرخ بهره آمریکا نیست ساعت ۲۲:۳۰ نرخ بهره اعلام می‌شه و بازار با احتمال ۹۶ درصد انتظار داره نرخ بهره یه پله بره بالا؛ اما مهم‌تر از اون، صحبت‌های کوین وارش ساعت ۲۳ امشب هست. چرا؟ چون ترامپ سه شب پیش گفت نرخ بهره باید بیاد پایین، ولی شرایط تورم…",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26790",
+      "analysis_score": 15,
+      "market_matches": [
+        "نرخ بهره",
+        "تورم",
+        "نرخ بهره آمریکا"
+      ],
+      "analysis_matches": [
+        "احتمال",
+        "انتظار",
+        "نرخ"
+      ],
+      "market_groups": [
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی"
+      ],
+      "priority": "high",
+      "content_length": 259,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-10T08:45:28.056393+03:30"
+    },
+    "content_signature": "c7d2bd5614d27684848f6b29bf276014df75b0bce23dcf1c1fd8a8159814836c",
+    "first_seen_at": "2026-12-10T08:46:44.641474+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4546
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:45.113944+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:45.196278+03:30",
+    "telegram_message_id": 4546,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186380582
+    ],
+    "eitaa_last_success_at": "2026-12-10T08:46:45.971553+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-10T08:46:46.056002+03:30",
+    "eitaa_message_id": 186380582,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4311
+    ],
+    "group_last_success_at": "2026-12-10T08:46:46.599749+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:46.684923+03:30",
+    "group_message_id": 4311,
+    "published_at": "2026-12-10T08:46:46.766729+03:30"
+  },
+  "https://t.me/drarashamini/7676": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "8 دقیقه تا انتشار نتایج نرخ بهره امریکا…..",
+      "summary": "8 دقیقه تا انتشار نتایج نرخ بهره امریکا…..\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "8 دقیقه تا انتشار نتایج نرخ بهره امریکا…..\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7676",
+      "analysis_score": 14,
+      "market_matches": [
+        "طلا",
+        "نرخ بهره"
+      ],
+      "analysis_matches": [
+        "نرخ"
+      ],
+      "market_groups": [
+        "gold",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی",
+        "دارای استدلال",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 167,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-10T08:45:28.611523+03:30"
+    },
+    "content_signature": "e8a7d539bcaff48b0922458b48cd346ed287f61be71c48a0dc924f24722e2897",
+    "first_seen_at": "2026-12-10T08:46:49.369305+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4549
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:50.325889+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:50.408425+03:30",
+    "telegram_message_id": 4549,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186380589
+    ],
+    "eitaa_last_success_at": "2026-12-10T08:46:51.706228+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-10T08:46:51.800974+03:30",
+    "eitaa_message_id": 186380589,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4313
+    ],
+    "group_last_success_at": "2026-12-10T08:46:52.410422+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:52.492663+03:30",
+    "group_message_id": 4313,
+    "published_at": "2026-12-10T08:46:52.574539+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26791": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "⭕️ بانک مرکزی آمریکا (فدرال رزرو) نرخ بهره را به میزان 25 واحد پایه افزایش داد. @payamelyaskordi ✅",
+      "summary": "⭕️ بانک مرکزی آمریکا (فدرال رزرو) نرخ بهره را به میزان 25 واحد پایه افزایش داد. @payamelyaskordi ✅",
+      "full_text": "⭕️ بانک مرکزی آمریکا (فدرال رزرو) نرخ بهره را به میزان 25 واحد پایه افزایش داد. @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26791",
+      "analysis_score": 12,
+      "market_matches": [
+        "نرخ بهره",
+        "فدرال رزرو",
+        "بانک مرکزی"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "نرخ"
+      ],
+      "market_groups": [
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "high",
+      "content_length": 98,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-10T08:45:28.058290+03:30"
+    },
+    "content_signature": "df3f41fc69b127f9524e5fabab654566d8619d6b95313584f7b2e95b57ab727a",
+    "first_seen_at": "2026-12-10T08:46:55.688963+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4552
+    ],
+    "telegram_last_success_at": "2026-12-10T08:46:56.192103+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:46:56.274698+03:30",
+    "telegram_message_id": 4552,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186380594
+    ],
+    "eitaa_last_success_at": "2026-12-10T08:46:57.054226+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-10T08:46:57.139796+03:30",
+    "eitaa_message_id": 186380594,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4316
+    ],
+    "group_last_success_at": "2026-12-10T08:46:57.718553+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:46:57.801912+03:30",
+    "group_message_id": 4316,
+    "published_at": "2026-12-10T08:46:57.883245+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9347": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "امشب ساعت ۲۲:۳۰ نرخ بهره آمریکا اعلام می‌شه؛",
+      "summary": "امشب ساعت ۲۲:۳۰ نرخ بهره آمریکا اعلام می‌شه؛ بازار تقریبا مطمئنه که نرخ بهره ۰.۲۵ واحد درصد بالا می‌ره و این افزایش رو تا حد زیادی پیش‌خور کرده ‼️ \n\nچیزی که بازار بیشتر منتظرشه، حرف‌های کوین وارش ساعت ۲۳:۰۰ \n\n ⚡️ @Alirezamehrabi_ir",
+      "full_text": "امشب ساعت ۲۲:۳۰ نرخ بهره آمریکا اعلام می‌شه؛ بازار تقریبا مطمئنه که نرخ بهره ۰.۲۵ واحد درصد بالا می‌ره و این افزایش رو تا حد زیادی پیش‌خور کرده ‼️ \n\nچیزی که بازار بیشتر منتظرشه، حرف‌های کوین وارش ساعت ۲۳:۰۰ \n\n ⚡️ @Alirezamehrabi_ir",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9347",
+      "analysis_score": 10,
+      "market_matches": [
+        "نرخ بهره",
+        "نرخ بهره آمریکا"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "نرخ"
+      ],
+      "market_groups": [
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 231,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-10T08:45:29.668682+03:30"
+    },
+    "content_signature": "3e7930dd06d902d5b9f4bbc70048c974a4ef2caf4605c4051fcf74a47e0ebb43",
+    "first_seen_at": "2026-12-10T08:47:00.958770+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4555
+    ],
+    "telegram_last_success_at": "2026-12-10T08:47:01.476225+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:47:01.560499+03:30",
+    "telegram_message_id": 4555,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186380605
+    ],
+    "eitaa_last_success_at": "2026-12-10T08:47:02.341971+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-10T08:47:02.428695+03:30",
+    "eitaa_message_id": 186380605,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4319
+    ],
+    "group_last_success_at": "2026-12-10T08:47:02.998256+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:47:03.082538+03:30",
+    "group_message_id": 4319,
+    "published_at": "2026-12-10T08:47:03.164490+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9349": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "امشب ساعت ۲۲:۳۰ نرخ بهره آمریکا اعلام می‌شه؛",
+      "summary": "امشب ساعت ۲۲:۳۰ نرخ بهره آمریکا اعلام می‌شه؛ بازار تقریبا مطمئنه که نرخ بهره ۰.۲۵ واحد درصد بالا می‌ره و این افزایش رو تا حد زیادی پیش‌خور کرده ‼️ چیزی که بازار بیشتر منتظرشه، حرف‌های کوین وارش ساعت ۲۳:۰۰ ⚡️ @Alirezamehrabi_ir",
+      "full_text": "امشب ساعت ۲۲:۳۰ نرخ بهره آمریکا اعلام می‌شه؛ بازار تقریبا مطمئنه که نرخ بهره ۰.۲۵ واحد درصد بالا می‌ره و این افزایش رو تا حد زیادی پیش‌خور کرده ‼️ چیزی که بازار بیشتر منتظرشه، حرف‌های کوین وارش ساعت ۲۳:۰۰ ⚡️ @Alirezamehrabi_ir",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9349",
+      "analysis_score": 10,
+      "market_matches": [
+        "نرخ بهره",
+        "نرخ بهره آمریکا"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "نرخ"
+      ],
+      "market_groups": [
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 226,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-10T08:45:29.672393+03:30"
+    },
+    "content_signature": "33a382131b827869cad014162a582b2a132b2f9d6f93698e18c0ed2958e90362",
+    "first_seen_at": "2026-12-10T08:47:03.247914+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4556
+    ],
+    "telegram_last_success_at": "2026-12-10T08:47:03.737134+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-10T08:47:03.832979+03:30",
+    "telegram_message_id": 4556,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186380614
+    ],
+    "eitaa_last_success_at": "2026-12-10T08:47:04.612217+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-10T08:47:04.697899+03:30",
+    "eitaa_message_id": 186380614,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4320
+    ],
+    "group_last_success_at": "2026-12-10T08:47:05.253532+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-10T08:47:05.340137+03:30",
+    "group_message_id": 4320,
+    "published_at": "2026-12-10T08:47:05.438895+03:30"
   }
 }
