@@ -93115,7 +93115,7 @@
     ],
     "telegram_last_success_at": "2026-12-11T14:36:01.920405+03:30",
     "telegram_sent": true,
-    "telegram_sent_at": "2026-12-11T14:36:02.006583+03:30",
+    "telegram_sent_at": "2026-12-12T07:34:29.554972+03:30",
     "telegram_message_id": 4599,
     "eitaa_parts_sent": [
       true
@@ -93125,13 +93125,13 @@
     ],
     "eitaa_last_success_at": "2026-12-11T14:36:02.615308+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-11T14:36:02.698658+03:30",
+    "eitaa_sent_at": "2026-12-12T07:34:29.637127+03:30",
     "eitaa_message_id": 186609446,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
+      4378
     ],
     "errors": [
       {
@@ -93140,6 +93140,211 @@
         "time": "2026-12-11T14:36:08.397960+03:30",
         "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       }
-    ]
+    ],
+    "group_last_success_at": "2026-12-12T07:34:30.125285+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-12T07:34:30.206735+03:30",
+    "group_message_id": 4378,
+    "published_at": "2026-12-12T07:34:30.286870+03:30"
+  },
+  "https://t.me/drarashamini/7683": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "وضعیت خرید و فروش طلای بانک های مرکزی و کشورهایی که بزرگترین خریداران و فروشندگان طلا در سال 2026 بودن.",
+      "summary": "وضعیت خرید و فروش طلای بانک های مرکزی و کشورهایی که بزرگترین خریداران و فروشندگان طلا در سال 2026 بودن. \n\nچین در ما اکتبر 26 تن خرید داشته و لهستان هم 17 تن که جایگاه اول و دوم خرید رو داشتن. \n\nنکته مهم افزایش فروش طلا توسط روسیه و ترکیه هست که نشون میده وضعیت اقتصادی این دوتا کشور چندان مناسب نیست و نیاز دارن طلا بفروشن. \n\nبانک مرکزی لهستان همچنان گفته که در سال 2027 هم خرید خودش رو ادامه میده.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "وضعیت خرید و فروش طلای بانک های مرکزی و کشورهایی که بزرگترین خریداران و فروشندگان طلا در سال 2026 بودن. \n\nچین در ما اکتبر 26 تن خرید داشته و لهستان هم 17 تن که جایگاه اول و دوم خرید رو داشتن. \n\nنکته مهم افزایش فروش طلا توسط روسیه و ترکیه هست که نشون میده وضعیت اقتصادی این دوتا کشور چندان مناسب نیست و نیاز دارن طلا بفروشن. \n\nبانک مرکزی لهستان همچنان گفته که در سال 2027 هم خرید خودش رو ادامه میده.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7683",
+      "analysis_score": 19,
+      "market_matches": [
+        "طلا",
+        "بانک مرکزی"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "خرید",
+        "فروش"
+      ],
+      "market_groups": [
+        "gold",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "دارای استدلال",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 523,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-12T07:33:19.087116+03:30"
+    },
+    "content_signature": "8ec61e5d9034708a6b01348a0f9c1fd52283607446a87f343dc10227fa64b4fd",
+    "first_seen_at": "2026-12-12T07:34:24.642827+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4613
+    ],
+    "telegram_last_success_at": "2026-12-12T07:34:25.117117+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-12T07:34:25.205827+03:30",
+    "telegram_message_id": 4613,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186701436
+    ],
+    "eitaa_last_success_at": "2026-12-12T07:34:25.907031+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-12T07:34:25.989953+03:30",
+    "eitaa_message_id": 186701436,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4376
+    ],
+    "group_last_success_at": "2026-12-12T07:34:26.707265+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-12T07:34:26.793571+03:30",
+    "group_message_id": 4376,
+    "published_at": "2026-12-12T07:34:26.877705+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9366": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "با اصلاح قیمت دلار، ارزش ذاتی طلا پایین اومده 👆",
+      "summary": "با اصلاح قیمت دلار، ارزش ذاتی طلا پایین اومده 👆 \n\n ⚡️ @AlirezaMehrabi_ir",
+      "full_text": "با اصلاح قیمت دلار، ارزش ذاتی طلا پایین اومده 👆 \n\n ⚡️ @AlirezaMehrabi_ir",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9366",
+      "analysis_score": 17,
+      "market_matches": [
+        "طلا",
+        "دلار",
+        "ارز",
+        "ارزش ذاتی"
+      ],
+      "analysis_matches": [
+        "اصلاح",
+        "قیمت",
+        "ارزش ذاتی"
+      ],
+      "market_groups": [
+        "gold",
+        "currency"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 72,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-12T07:33:19.969475+03:30"
+    },
+    "content_signature": "4c635ed5421500e385e9a80e9fe4d437cca8ff07dfb12254948d41c04775a39b",
+    "first_seen_at": "2026-12-12T07:34:26.969829+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4614
+    ],
+    "telegram_last_success_at": "2026-12-12T07:34:27.392275+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-12T07:34:27.484090+03:30",
+    "telegram_message_id": 4614,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186701439
+    ],
+    "eitaa_last_success_at": "2026-12-12T07:34:28.723389+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-12T07:34:28.805213+03:30",
+    "eitaa_message_id": 186701439,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4377
+    ],
+    "group_last_success_at": "2026-12-12T07:34:29.302358+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-12T07:34:29.383852+03:30",
+    "group_message_id": 4377,
+    "published_at": "2026-12-12T07:34:29.474421+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26829": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "نفت ریزش ۶ درصدی کرده",
+      "summary": "نفت ریزش ۶ درصدی کرده \nچین امروز گزارش داده که واردات نفت رو ۱۴ درصد کاهش داده و رفتن نتانیاهو از قدرت و رای نماینده‌های مجلس به محدودیت‌های جنگی ترامپ باعث ریزش امروز نفت شده چون سایه تنش‌ها کمتر شده.\n\n @payamelyaskordi ✅",
+      "full_text": "نفت ریزش ۶ درصدی کرده \nچین امروز گزارش داده که واردات نفت رو ۱۴ درصد کاهش داده و رفتن نتانیاهو از قدرت و رای نماینده‌های مجلس به محدودیت‌های جنگی ترامپ باعث ریزش امروز نفت شده چون سایه تنش‌ها کمتر شده.\n\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26829",
+      "analysis_score": 8,
+      "market_matches": [
+        "نفت"
+      ],
+      "analysis_matches": [
+        "کاهش",
+        "ریزش"
+      ],
+      "market_groups": [
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 222,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-12T07:33:18.634982+03:30"
+    },
+    "content_signature": "284efd60a6097a73d23bf190d286683ae9def0a4049454cfdba647bea2d0e665",
+    "first_seen_at": "2026-12-12T07:34:30.370067+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4615
+    ],
+    "telegram_last_success_at": "2026-12-12T07:34:30.781374+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-12T07:34:30.857290+03:30",
+    "telegram_message_id": 4615,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      186701442
+    ],
+    "eitaa_last_success_at": "2026-12-12T07:34:31.524250+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-12T07:34:31.614021+03:30",
+    "eitaa_message_id": 186701442,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4379
+    ],
+    "group_last_success_at": "2026-12-12T07:34:32.096510+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-12T07:34:32.183975+03:30",
+    "group_message_id": 4379,
+    "published_at": "2026-12-12T07:34:32.256498+03:30"
   }
 }
