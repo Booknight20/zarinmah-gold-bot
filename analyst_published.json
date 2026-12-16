@@ -102710,5 +102710,72 @@
     "group_sent_at": "2026-12-16T19:11:31.574129+03:30",
     "group_message_id": 4622,
     "published_at": "2026-12-16T19:11:31.686198+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26910": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "امشب دو تا نفتکش دیگه تو تنگه هرمز با مین برخورد کردن و ایران یک شهپاد بدون سرنشین آمریکایی گرفت که سومیش هست ، اما ب...",
+      "summary": "امشب دو تا نفتکش دیگه تو تنگه هرمز با مین برخورد کردن و ایران یک شهپاد بدون سرنشین آمریکایی گرفت که سومیش هست ، اما با این اتفاقات نفت قیمتش امروز هم پایین اومد و به ۸۴ دلار رسید ، قیمت نفت ۱۰ درصد دیگه بیاد پایین به زمانی میرسه که ایران و آمریکا تفاهم نامه…",
+      "full_text": "امشب دو تا نفتکش دیگه تو تنگه هرمز با مین برخورد کردن و ایران یک شهپاد بدون سرنشین آمریکایی گرفت که سومیش هست ، اما با این اتفاقات نفت قیمتش امروز هم پایین اومد و به ۸۴ دلار رسید ، قیمت نفت ۱۰ درصد دیگه بیاد پایین به زمانی میرسه که ایران و آمریکا تفاهم نامه…",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26910",
+      "analysis_score": 14,
+      "market_matches": [
+        "دلار",
+        "قیمت نفت",
+        "نفت"
+      ],
+      "analysis_matches": [
+        "قیمت"
+      ],
+      "market_groups": [
+        "currency",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 258,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-17T02:24:07.758764+03:30"
+    },
+    "content_signature": "e406acdf758a808a64201ea947a2b8bc2a9ed55dc2587939b76b78f98f1ec1e0",
+    "first_seen_at": "2026-12-17T02:24:24.661203+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      4862
+    ],
+    "telegram_last_success_at": "2026-12-17T02:24:25.099216+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-17T02:24:25.177271+03:30",
+    "telegram_message_id": 4862,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      187623508
+    ],
+    "eitaa_last_success_at": "2026-12-17T02:24:26.662773+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-17T02:24:26.737779+03:30",
+    "eitaa_message_id": 187623508,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4626
+    ],
+    "group_last_success_at": "2026-12-17T02:24:27.285419+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-17T02:24:27.358658+03:30",
+    "group_message_id": 4626,
+    "published_at": "2026-12-17T02:24:27.436548+03:30"
   }
 }

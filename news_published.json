@@ -59486,5 +59486,77 @@
     "group_message_id": 4598,
     "fully_published": true,
     "last_checked_at": "2026-12-16T15:40:13.134293+00:00"
+  },
+  "136a0764b9cfde47ae5d967e9e6dba46283100c109c3a64d846ce5fc4cf8d9bc": {
+    "title": "ارزش دلاری بورس در قله 17 ماهه",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4315078-%D8%A7%D8%B1%D8%B2%D8%B4-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D9%82%D9%84%D9%87-%D9%85%D8%A7%D9%87%D9%87",
+    "telegram_message_ids": [
+      4859
+    ],
+    "eitaa_message_ids": [
+      187623484
+    ],
+    "group_message_ids": [
+      4623
+    ],
+    "content_hash": "f89b822d55f5a37efb646aab9aa31f6efe045c6e8717e1b7217b6d2f08ffa8ff",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-16T22:54:11.675143+00:00",
+    "telegram_message_id": 4859,
+    "eitaa_last_sent_at": "2026-12-16T22:54:13.016241+00:00",
+    "eitaa_message_id": 187623484,
+    "group_last_sent_at": "2026-12-16T22:54:14.736951+00:00",
+    "group_message_id": 4623,
+    "fully_published": true,
+    "last_checked_at": "2026-12-16T22:54:14.791471+00:00"
+  },
+  "b12ae26cab5da548316a175b623c132cacf21507e5614b6c2d19adba08e005ff": {
+    "title": "قیمت طلا امروز ۲۵ آذر ۱۴۰۵ در زمان بسته شدن بازار/ طلای ۱۸عیار ۲۵ میلیون و ۱۰۵ هزار تومان قیمت خورد + جدول",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2315685/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B5-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8%D8%B9%DB%8C%D8%A7%D8%B1",
+    "telegram_message_ids": [
+      4860
+    ],
+    "eitaa_message_ids": [
+      187623500
+    ],
+    "group_message_ids": [
+      4624
+    ],
+    "content_hash": "0565cc4401f8c98bf34f14c365bd307bc44b2ffe487519aaa35a5dad08e3a2b2",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-16T22:54:16.508278+00:00",
+    "telegram_message_id": 4860,
+    "eitaa_last_sent_at": "2026-12-16T22:54:17.897573+00:00",
+    "eitaa_message_id": 187623500,
+    "group_last_sent_at": "2026-12-16T22:54:19.582047+00:00",
+    "group_message_id": 4624,
+    "fully_published": true,
+    "last_checked_at": "2026-12-16T22:54:19.634994+00:00"
+  },
+  "6411f407c5893b7c278e0bb702222c248186ee0bfc6797d262141586769db5d9": {
+    "title": "سئوال مهم مخاطبان از همتی: همه گفتند ارزپاشی بی فایده است، چرا این کار را کردید",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2315121/%D8%B3%D8%A6%D9%88%D8%A7%D9%84-%D9%85%D9%87%D9%85-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8%D8%A7%D9%86-%D8%A7%D8%B2-%D9%87%D9%85%D8%AA%DB%8C-%D9%87%D9%85%D9%87-%DA%AF%D9%81%D8%AA%D9%86%D8%AF-%D8%A7%D8%B1%D8%B2%D9%BE%D8%A7%D8%B4%DB%8C-%D8%A8%DB%8C-%D9%81%D8%A7%DB%8C%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA-%DA%86%D8%B1%D8%A7",
+    "telegram_message_ids": [
+      4861
+    ],
+    "eitaa_message_ids": [
+      187623506
+    ],
+    "group_message_ids": [
+      4625
+    ],
+    "content_hash": "c1770c0c3142d029f04f47a951d14a1b274499e0e2d2ab7761f04760e153b7c5",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-16T22:54:21.352781+00:00",
+    "telegram_message_id": 4861,
+    "eitaa_last_sent_at": "2026-12-16T22:54:22.622257+00:00",
+    "eitaa_message_id": 187623506,
+    "group_last_sent_at": "2026-12-16T22:54:24.382054+00:00",
+    "group_message_id": 4625,
+    "fully_published": true,
+    "last_checked_at": "2026-12-16T22:54:24.434275+00:00"
   }
 }
