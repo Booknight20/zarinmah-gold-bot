@@ -60071,13 +60071,21 @@
       4890
     ],
     "eitaa_message_ids": [
-      null
+      187779589
     ],
-    "group_message_ids": [],
+    "group_message_ids": [
+      4657
+    ],
     "content_hash": "06fdbbcc08416b77c564cf6c787f617ea8e8155bbf5e920f49f33ee054e68163",
     "expected_parts": 1,
     "telegram_last_sent_at": "2026-12-17T15:46:12.074838+00:00",
-    "telegram_message_id": 4890
+    "telegram_message_id": 4890,
+    "eitaa_last_sent_at": "2026-12-17T20:12:36.119873+00:00",
+    "eitaa_message_id": 187779589,
+    "group_last_sent_at": "2026-12-17T20:12:37.869900+00:00",
+    "group_message_id": 4657,
+    "fully_published": true,
+    "last_checked_at": "2026-12-17T20:12:37.945069+00:00"
   },
   "3888a11db2951dd25c977828973df7d2d16bfc4647625fa59734b4e139b72522": {
     "title": "شوک ۲۳ هزار دلاری به واردات قطعات خودرو / کرایه حمل کانتینر ۱۰ برابر شد",
@@ -60150,5 +60158,53 @@
     "group_message_id": 4656,
     "fully_published": true,
     "last_checked_at": "2026-12-17T15:46:55.667327+00:00"
+  },
+  "ecd605aa731b6f79c69a9087b60faffbaede97c9e0278daf21152ed830f51223": {
+    "title": "قیمت دلار، یورو و انواع ارزها امروز ۲۶ آذر ۱۴۰۵ در زمان بسته شدن بازار/ دلار به قیمت ۲۸۶ هزار و ۵۰۰ تومان رسید + جدول",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2316071/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B6-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87",
+    "telegram_message_ids": [
+      4894
+    ],
+    "eitaa_message_ids": [
+      187779599
+    ],
+    "group_message_ids": [
+      4658
+    ],
+    "content_hash": "44ce4b14101735fe33f3beb2de19e9365abcc105335ae3dd806c8f7d5a480708",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-17T20:12:39.677568+00:00",
+    "telegram_message_id": 4894,
+    "eitaa_last_sent_at": "2026-12-17T20:12:40.454284+00:00",
+    "eitaa_message_id": 187779599,
+    "group_last_sent_at": "2026-12-17T20:12:42.067882+00:00",
+    "group_message_id": 4658,
+    "fully_published": true,
+    "last_checked_at": "2026-12-17T20:12:42.139756+00:00"
+  },
+  "97bf9766dc9afc7d3149bc0306ffcad0bb9570e369a1f1ff2801be48ba15da00": {
+    "title": "عکس: بازار انجیر خشک در قندهار",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4208961/%D8%B9%DA%A9%D8%B3-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D9%86%D8%AC%DB%8C%D8%B1-%D8%AE%D8%B4%DA%A9-%D8%AF%D8%B1-%D9%82%D9%86%D8%AF%D9%87%D8%A7%D8%B1",
+    "telegram_message_ids": [
+      4895
+    ],
+    "eitaa_message_ids": [
+      187779617
+    ],
+    "group_message_ids": [
+      4659
+    ],
+    "content_hash": "9943137e36bb07edc6431f805d7315f3208defdbcb6287a9571e56844de8484b",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-17T20:12:43.844424+00:00",
+    "telegram_message_id": 4895,
+    "eitaa_last_sent_at": "2026-12-17T20:12:45.204166+00:00",
+    "eitaa_message_id": 187779617,
+    "group_last_sent_at": "2026-12-17T20:12:46.881798+00:00",
+    "group_message_id": 4659,
+    "fully_published": true,
+    "last_checked_at": "2026-12-17T20:12:46.951599+00:00"
   }
 }
