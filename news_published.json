@@ -60206,5 +60206,29 @@
     "group_message_id": 4659,
     "fully_published": true,
     "last_checked_at": "2026-12-17T20:12:46.951599+00:00"
+  },
+  "fa314a2551fcac2ee172e0cd72963de452ec27d84c16e43e75708594cc3b13a9": {
+    "title": "استخراج طلا از زباله های الکترونیکی با روشی کم خطر",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405092718452/%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B7%D9%84%D8%A7-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%84%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7-%D8%B1%D9%88%D8%B4%DB%8C-%DA%A9%D9%85-%D8%AE%D8%B7%D8%B1",
+    "telegram_message_ids": [
+      4906
+    ],
+    "eitaa_message_ids": [
+      187795023
+    ],
+    "group_message_ids": [
+      4670
+    ],
+    "content_hash": "34bdbfcb953211ba61eabacd8c892aeb8c13e264954f66169b5c5051ce44a217",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-17T23:50:35.802426+00:00",
+    "telegram_message_id": 4906,
+    "eitaa_last_sent_at": "2026-12-17T23:50:39.044094+00:00",
+    "eitaa_message_id": 187795023,
+    "group_last_sent_at": "2026-12-17T23:50:40.925545+00:00",
+    "group_message_id": 4670,
+    "fully_published": true,
+    "last_checked_at": "2026-12-17T23:50:41.017962+00:00"
   }
 }

@@ -6635,58 +6635,6 @@
     "ranking_applied": true
   },
   {
-    "source": "ایسنا",
-    "title": "با ۱۵ دلار یک قبر در کیش به نام شما می شود!",
-    "link": "https://www.isna.ir/news/1405092014037/%D8%A8%D8%A7-%DB%B1%DB%B5-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%DA%A9-%D9%82%D8%A8%D8%B1-%D8%AF%D8%B1-%DA%A9%DB%8C%D8%B4-%D8%A8%D9%87-%D9%86%D8%A7%D9%85-%D8%B4%D9%85%D8%A7-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-    "summary": "بازی سازی در ایران گاهی به ایده های غافلگیرکننده ای می رسد؛ از ساخت یک بازیِ بقا در جزیره کیش با نشانه های ایرانی تا پیشنهاد ثبتِ نام خریداران روی قبرهای داخل بازی! مدیر پروژه بازی XGUN از پروژه ای می گوید که با تلاش یک گروه ۱۵ نفره ساخته شده و قرار است با قیمت ۱۵ دلار به بازار جهانی راه پیدا کند؛ بازی ای که در آن، خرید محصول می تواند شما را به صاحب قبری در کیشِ زامبی زده تبدیل کند!",
-    "published": "Sat, 12 Dec 2026 03:08:00 GMT",
-    "collected_at": "2026-12-12T07:31:58.454838+03:30",
-    "filter_market_score": 11,
-    "market_score": 17,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "مشرق",
     "title": "دلار حواله ۲۰۲ هزار و ۳۳۴ تومان شد",
     "link": "https://www.mashreghnews.ir/news/1859640/%D8%AF%D9%84%D8%A7%D8%B1-%D8%AD%D9%88%D8%A7%D9%84%D9%87-%DB%B2%DB%B0%DB%B2-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88-%DB%B3%DB%B3%DB%B4-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B4%D8%AF",
@@ -7417,61 +7365,6 @@
     "ranking_applied": true
   },
   {
-    "source": "ایسنا",
-    "title": "با افزایش تعرفه، کیفیت اینترنت بهتر شد؟",
-    "link": "https://www.isna.ir/news/1405091711892/%D8%A8%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AA%D8%B9%D8%B1%D9%81%D9%87-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A8%D9%87%D8%AA%D8%B1-%D8%B4%D8%AF",
-    "summary": "افزایش تعرفه اینترنت همراه اپراتورها و بازنگری قیمت بسته های اینترنت ثابت مخابرات، بار دیگر هزینه دسترسی خانوارها به اینترنت را افزایش داده است؛ تصمیمی که اگرچه با استناد به رشد هزینه های ارزی، تورم و ضرورت سرمایه گذاری در زیرساخت های ارتباطی اتخاذ شده، اما این پرسش را پیش روی کاربران قرار می دهد که افزایش هزینه ها چه زمانی به بهبود ملموس سرعت، پایداری و کیفیت اینترنت منجر خواهد شد؟",
-    "published": "Sat, 12 Dec 2026 02:30:00 GMT",
-    "collected_at": "2026-12-12T07:31:58.454926+03:30",
-    "filter_market_score": 11,
-    "market_score": 16,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "تورم"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "رشد",
-      "قیمت",
-      "تصمیم",
-      "داده"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "تورم"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "آغاز واریز مرحله نخست سود سهام عدالت از امروز+فیلم",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315216-%D8%A2%D8%BA%D8%A7%D8%B2-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D9%86%D8%AE%D8%B3%D8%AA-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%A7%D8%B2-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%81%DB%8C%D9%84%D9%85",
@@ -7858,6 +7751,54 @@
       "سهام",
       "بورس"
     ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "ایسنا",
+    "title": "استخراج طلا از زباله های الکترونیکی با روشی کم خطر",
+    "link": "https://www.isna.ir/news/1405092718452/%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B7%D9%84%D8%A7-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%84%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7-%D8%B1%D9%88%D8%B4%DB%8C-%DA%A9%D9%85-%D8%AE%D8%B7%D8%B1",
+    "summary": "مهندسان روش جدیدی برای بازیابی طلا و سایر فلزات گرانبها از تجهیزات الکترونیکی دورریختنی با آب و نور ابداع کردند.",
+    "published": "Thu, 17 Dec 2026 22:30:00 GMT",
+    "collected_at": "2026-12-18T03:19:34.772739+03:30",
+    "filter_market_score": 10,
+    "market_score": 14,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": false,
@@ -8272,55 +8213,6 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "از وعده ارائه نخستین بودجه بدون نفت تا زلزله هوش مصنوعی در بورس ها",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4313922-%D8%A7%D8%B2-%D9%88%D8%B9%D8%AF%D9%87-%D8%A7%D8%B1%D8%A7%D8%A6%D9%87-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%D9%86%D9%81%D8%AA-%D8%AA%D8%A7-%D8%B2%D9%84%D8%B2%D9%84%D9%87-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D8%A8%D9%88%D8%B1%D8%B3-%D9%87%D8%A7",
-    "summary": "دنیای اقتصاد: دنیای اقتصاد هرصبح در پادکست«دشت اول» به بررسی مهم ترین اخبار اقتصادی و سیاسی ایران و جهان به صورت خلاصه می پردازد تا بتوانید در کوتاه ترین زمان از مهم ترین تحولات داخلی و بین المللی باخبر شوید.",
-    "published": "Sat, 12 Dec 2026 03:45:07 +0000",
-    "collected_at": "2026-12-12T07:32:18.662344+03:30",
-    "filter_market_score": 10,
-    "market_score": 12,
-    "market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {},
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "نفت",
-      "بودجه"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [
-      "بودجه"
-    ],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "عامل اقتصادی",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "مهر",
     "title": "کشف ۷ دستگاه استخراج ارز دیجیتال قاچاق در قروه",
     "link": "https://www.mehrnews.com/news/7045448/%DA%A9%D8%B4%D9%81-%DB%B7-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%A7%D8%B1%D8%B2-%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-%D9%82%D8%A7%DA%86%D8%A7%D9%82-%D8%AF%D8%B1-%D9%82%D8%B1%D9%88%D9%87",
@@ -8465,56 +8357,6 @@
     "summary": "روزنامه وال استریت ژورنال به نقل از یک مقام ارشد آمریکایی گزارش داد ایالات متحده، توافق چند میلیارد دلاری با عربستان سعودی در زمینه فناوری هسته ای غیرنظامی را نهایی نخواهد کرد، مگر آنکه ریاض به «پیمان های ابراهیم» بپیوندد.",
     "published": "Sat, 12 Dec 2026 03:45:21 +0000",
     "collected_at": "2026-12-12T07:32:43.173953+03:30",
-    "filter_market_score": 10,
-    "market_score": 10,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [
-      "توافق هسته‌ای",
-      "توافق هسته ای"
-    ],
-    "signal_matches": [
-      "توافق",
-      "گزارش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "ایسنا",
-    "title": "رسانه آمریکایی: پیش شرط ترامپ مانع اجرای توافق هسته ای با عربستان است",
-    "link": "https://www.isna.ir/news/1405092114063/%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%B4%D8%B1%D8%B7-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D9%85%D8%A7%D9%86%D8%B9-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%87%D8%B3%D8%AA%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86",
-    "summary": "روزنامه وال استریت ژورنال گزارش داد که رئیس جمهور آمریکا همچنان بر برقراری روابط دیپلماتیک میان عربستان و رژیم صهیونیستی به عنوان پیش شرط دسترسی ریاض به فناوری هسته ای غیرنظامی آمریکا پافشاری می کند؛ شرطی که آینده توافق هسته ای چند میلیارد دلاری دو کشور را با ابهام مواجه کرده است.",
-    "published": "Sat, 12 Dec 2026 03:13:09 GMT",
-    "collected_at": "2026-12-12T07:31:58.454817+03:30",
     "filter_market_score": 10,
     "market_score": 10,
     "market_matches": {
@@ -8721,6 +8563,50 @@
     "filter_applied": true,
     "priority": "medium",
     "filter_score_bonus": 5,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "ایسنا",
+    "title": "جریمه سنگین تیک تاک به دلیل طراحی اعتیادآور",
+    "link": "https://www.isna.ir/news/1405092618414/%D8%AC%D8%B1%DB%8C%D9%85%D9%87-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%AA%DB%8C%DA%A9-%D8%AA%D8%A7%DA%A9-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%A7%D8%B9%D8%AA%DB%8C%D8%A7%D8%AF%D8%A2%D9%88%D8%B1",
+    "summary": "کمیسیون اروپا، تیک تاک را به دلیل نقض قوانین محتوای دیجیتال و «نادیده گرفتن آثار مخرب طراحی اعتیادآور این اپلیکیشن بر سلامت و رفاه کاربران»، به پرداخت ۲.۰۴ میلیارد دلار جریمه محکوم کرد.",
+    "published": "Thu, 17 Dec 2026 20:40:00 GMT",
+    "collected_at": "2026-12-18T03:19:34.772935+03:30",
+    "filter_market_score": 4,
+    "market_score": 8,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "low",
+    "filter_score_bonus": 4,
     "gold_matches": [],
     "currency_matches": [
       "دلار"
