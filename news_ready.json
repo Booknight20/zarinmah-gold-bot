@@ -682,79 +682,6 @@
     "telegram_preview": "📰 قیمت طلا و سکه امروز دوشنبه ۲۳ آذر ۱۴۰۵ / کاهش قیمت طلای ۱۸ عیار\n\nطلای 18 عیار افت کرد و قیمت سکه امامی امروز با کاهش، در نرخ 250 میلیون و 100 هزار تومان در معامله بود.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314539-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1"
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت طلا و سکه امروز یکشنبه ۲۲ آذر ۱۴۰۵ / افزایش قیمت طلای ۱۸ عیار",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314308-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1",
-    "summary": "طلای 18 عیار رشد کرد و قیمت سکه امامی امروز با افزایش، در نرخ 258 میلیون و 900 هزار تومان در معامله بود.",
-    "published": "Sun, 13 Dec 2026 07:47:26 +0000",
-    "collected_at": "2026-12-13T11:35:35.000568+03:30",
-    "filter_market_score": 32,
-    "market_score": 40,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار",
-        "سکه امامی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "رشد",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "سکه",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار",
-      "سکه امامی"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "طلای 18 عیار رشد کرد و قیمت سکه امامی امروز با افزایش، در نرخ 258 میلیون و 900 هزار تومان در معامله بود.",
-    "telegram_preview": "📰 قیمت طلا و سکه امروز یکشنبه ۲۲ آذر ۱۴۰۵ / افزایش قیمت طلای ۱۸ عیار\n\nطلای 18 عیار رشد کرد و قیمت سکه امامی امروز با افزایش، در نرخ 258 میلیون و 900 هزار تومان در معامله بود.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314308-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1"
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "طلا اوج گرفت/ اونس طلا در معاملات آتی به ۳۶۹۵ دلار و ۴۰ سنت رسید/ قیمت جدید طلای جهانی امروز ۲۶ آذر ۱۴۰۵",
     "link": "https://www.khabaronline.ir/news/2315775/%D8%B7%D9%84%D8%A7-%D8%A7%D9%88%D8%AC-%DA%AF%D8%B1%D9%81%D8%AA-%D8%A7%D9%88%D9%86%D8%B3-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D8%AA%DB%8C-%D8%A8%D9%87-%DB%B3%DB%B6%DB%B9%DB%B5-%D8%AF%D9%84%D8%A7%D8%B1-%D9%88-%DB%B4%DB%B0-%D8%B3%D9%86%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF",
@@ -975,81 +902,6 @@
     "duplicate_count": 1,
     "full_text": "قیمت پوند، دلار، یورو و سایر ارزها ۲۴ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۵ هزار و ۲۰۰ تومان قیمت خورد. پوند نیز نزدیک به ۱۰ هزار تومان ریخت و به قیمت ۳۶۸ هزار و ۴۳۰ تومان فروخته شد.",
     "telegram_preview": "📰 قیمت پوند، دلار، یورو و انواع ارزها امروز ۲۴ آذر ۱۴۰۵ در زمان بازگشایی بازار/ پوند نزدیک به ۱۰ هزار تومان ریخت و ۳۶۸ هزار و ۴۳۰ تومان شد + جدول\n\nقیمت پوند، دلار، یورو و سایر ارزها ۲۴ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۵ هزار و ۲۰۰ تومان قیمت خورد. پوند نیز نزدیک به ۱۰ هزار تومان ریخت و به قیمت ۳۶۸ هزار و ۴۳۰ تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2314864/%D9%82%DB%8C%D9%85%D8%AA-%D9%BE%D9%88%D9%86%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B4-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86"
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "ثبت زیان هفتگی برای طلای جهانی رقم خورد؛ طلا ۳۷۲۶ دلار شد/ قیمت جدید طلای جهانی ۲۱ آذر ۱۴۰۵",
-    "link": "https://www.khabaronline.ir/news/2313527/%D8%AB%D8%A8%D8%AA-%D8%B2%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%DA%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%B1%D9%82%D9%85-%D8%AE%D9%88%D8%B1%D8%AF-%D8%B7%D9%84%D8%A7-%DB%B3%DB%B7%DB%B2%DB%B6-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B4%D8%AF-%D9%82%DB%8C%D9%85%D8%AA",
-    "summary": "ثبت زیان هفتگی برای طلای جهانی رقم خورد؛ قیمت هر اونس طلا برای تحویل فوری، با ۱.۲ درصد افزایش، به ۳۷۲۶ دلار و ۹۰ سنت رسید.",
-    "published": "Sat, 12 Dec 2026 06:56:53 GMT",
-    "collected_at": "2026-12-12T22:44:03.670541+03:30",
-    "filter_market_score": 33,
-    "market_score": 36,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی",
-        "اونس طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "اونس طلا",
-        "طلای جهانی"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "افزایش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "طلای جهانی",
-      "اونس طلا"
-    ],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "ثبت زیان هفتگی برای طلای جهانی رقم خورد؛ قیمت هر اونس طلا برای تحویل فوری، با ۱.۲ درصد افزایش، به ۳۷۲۶ دلار و ۹۰ سنت رسید.",
-    "telegram_preview": "📰 ثبت زیان هفتگی برای طلای جهانی رقم خورد؛ طلا ۳۷۲۶ دلار شد/ قیمت جدید طلای جهانی ۲۱ آذر ۱۴۰۵\n\nثبت زیان هفتگی برای طلای جهانی رقم خورد؛ قیمت هر اونس طلا برای تحویل فوری، با ۱.۲ درصد افزایش، به ۳۷۲۶ دلار و ۹۰ سنت رسید.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2313527/%D8%AB%D8%A8%D8%AA-%D8%B2%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%DA%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%B1%D9%82%D9%85-%D8%AE%D9%88%D8%B1%D8%AF-%D8%B7%D9%84%D8%A7-%DB%B3%DB%B7%DB%B2%DB%B6-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B4%D8%AF-%D9%82%DB%8C%D9%85%D8%AA"
   },
   {
     "source": "خبرآنلاین اقتصادی",
@@ -3559,133 +3411,6 @@
     "telegram_preview": "📰 قیمت دلار، یورو و درهم امروز دوشنبه ۲۳ آذر ۱۴۰۵/ کاهش قیمت دلار\n\nقیمت دلار در بازار آزاد امروز با کاهش نسبت به نرخ بسته شدن روز گذشته، 286,810 (دویست و هشتاد و شش هزار و هشتصد و ده) تومان نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314559-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1"
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت دلار، یورو و درهم امروز یکشنبه ۲۲ آذر ۱۴۰۵/ افزایش قیمت دلار",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314351-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
-    "summary": "قیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 292,500 (دویست و نود و دو هزار و پانصد) تومان نرخ گذاری شد.",
-    "published": "Sun, 13 Dec 2026 08:00:42 +0000",
-    "collected_at": "2026-12-13T11:35:35.000498+03:30",
-    "filter_market_score": 23,
-    "market_score": 27,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "یورو",
-      "درهم"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 292,500 (دویست و نود و دو هزار و پانصد) تومان نرخ گذاری شد.",
-    "telegram_preview": "📰 قیمت دلار، یورو و درهم امروز یکشنبه ۲۲ آذر ۱۴۰۵/ افزایش قیمت دلار\n\nقیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 292,500 (دویست و نود و دو هزار و پانصد) تومان نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314351-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1"
-  },
-  {
-    "source": "مهر",
-    "title": "نرخ حواله پنج ارز در مرکز مبادله ایران اعلام شد",
-    "link": "https://www.mehrnews.com/news/7040849/%D9%86%D8%B1%D8%AE-%D8%AD%D9%88%D8%A7%D9%84%D9%87-%D9%BE%D9%86%D8%AC-%D8%A7%D8%B1%D8%B2-%D8%AF%D8%B1-%D9%85%D8%B1%DA%A9%D8%B2-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
-    "summary": "نرخ حواله دلار در مرکز مبادله ایران روز یکشنبه ۲۲ آذر ۱۴۰۵ به ۲٬۰۱۵٬۲۷۲ ریال رسید؛ نرخ چهار ارز دیگر نیز نسبت به روز قبل افزایش یافت.",
-    "published": "Sun, 13 Dec 2026 07:22:44 GMT",
-    "collected_at": "2026-12-13T11:35:27.866284+03:30",
-    "filter_market_score": 23,
-    "market_score": 27,
-    "market_matches": {
-      "currency": [
-        "ارز",
-        "مرکز مبادله",
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "نرخ",
-      "اعلام شد",
-      "افزایش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز",
-      "مرکز مبادله",
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "نرخ حواله دلار در مرکز مبادله ایران روز یکشنبه ۲۲ آذر ۱۴۰۵ به ۲٬۰۱۵٬۲۷۲ ریال رسید؛ نرخ چهار ارز دیگر نیز نسبت به روز قبل افزایش یافت.",
-    "telegram_preview": "📰 نرخ حواله پنج ارز در مرکز مبادله ایران اعلام شد\n\nنرخ حواله دلار در مرکز مبادله ایران روز یکشنبه ۲۲ آذر ۱۴۰۵ به ۲٬۰۱۵٬۲۷۲ ریال رسید؛ نرخ چهار ارز دیگر نیز نسبت به روز قبل افزایش یافت.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7040849/%D9%86%D8%B1%D8%AE-%D8%AD%D9%88%D8%A7%D9%84%D9%87-%D9%BE%D9%86%D8%AC-%D8%A7%D8%B1%D8%B2-%D8%AF%D8%B1-%D9%85%D8%B1%DA%A9%D8%B2-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF"
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "قیمت سکه امروز ۲۵ آذر ۱۴۰۵ در زمان بازگشایی بازار/ ربع سکه به قیمت ۷۱ میلیون و ۳۰۰ هزار تومان رسید + جدول",
     "link": "https://www.khabaronline.ir/news/2315308/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B5-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87",
@@ -4071,72 +3796,6 @@
     "telegram_preview": "📰 قیمت سکه امروز ۲۷ آذر ۱۴۰۵ در بازار/ ربع سکه به قیمت ۷۱ میلیون و ۷۰۰ هزار تومان رسید + جدول\n\nقیمت سکه در بازار تهران ۲۷ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۳ میلیون و ۶۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۱ میلیون و ۷۰۰ هزار تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2316106/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DB%B7%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86"
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "بورس شاخص ۱۰ میلیون واحدی را فقط لحظه ای لمس کرد/ شاخص بورس به محدوده منفی بازگشت",
-    "link": "https://www.khabaronline.ir/news/2313615/%D8%A8%D9%88%D8%B1%D8%B3-%D8%B4%D8%A7%D8%AE%D8%B5-%DB%B1%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF%DB%8C-%D8%B1%D8%A7-%D9%81%D9%82%D8%B7-%D9%84%D8%AD%D8%B8%D9%87-%D8%A7%DB%8C-%D9%84%D9%85%D8%B3-%DA%A9%D8%B1%D8%AF-%D8%B4%D8%A7%D8%AE%D8%B5-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D9%87",
-    "summary": "آخرین آمار معاملات بازار سهام حاکی از آن است که شاخص کل بورس با افت ۲۰ هزار و ۹۸۷ واحدی، به سطح ۹ میلیون و ۹۰۹ هزار و ۲۷۴ واحد رسیده است.",
-    "published": "Sat, 12 Dec 2026 08:04:41 GMT",
-    "collected_at": "2026-12-12T22:44:03.670532+03:30",
-    "filter_market_score": 30,
-    "market_score": 25,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افت",
-      "معاملات",
-      "آمار"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "شاخص کل",
-      "سهام",
-      "بازار سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "آخرین آمار معاملات بازار سهام حاکی از آن است که شاخص کل بورس با افت ۲۰ هزار و ۹۸۷ واحدی، به سطح ۹ میلیون و ۹۰۹ هزار و ۲۷۴ واحد رسیده است.",
-    "telegram_preview": "📰 بورس شاخص ۱۰ میلیون واحدی را فقط لحظه ای لمس کرد/ شاخص بورس به محدوده منفی بازگشت\n\nآخرین آمار معاملات بازار سهام حاکی از آن است که شاخص کل بورس با افت ۲۰ هزار و ۹۸۷ واحدی، به سطح ۹ میلیون و ۹۰۹ هزار و ۲۷۴ واحد رسیده است.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2313615/%D8%A8%D9%88%D8%B1%D8%B3-%D8%B4%D8%A7%D8%AE%D8%B5-%DB%B1%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF%DB%8C-%D8%B1%D8%A7-%D9%81%D9%82%D8%B7-%D9%84%D8%AD%D8%B8%D9%87-%D8%A7%DB%8C-%D9%84%D9%85%D8%B3-%DA%A9%D8%B1%D8%AF-%D8%B4%D8%A7%D8%AE%D8%B5-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D9%87"
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "قیمت طلا امروز پنجشنبه ۲۶ آذر ۱۴۰۵/ افزایش قیمت طلا",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315194-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
@@ -4267,72 +3926,6 @@
     "duplicate_count": 1,
     "full_text": "قیمت طلا امروز با کاهش 11 دلاری نسبت به روز گذشته، 3,679 (سه هزار و ششصد و هفتاد و نه) دلار نرخ گذاری شد.",
     "telegram_preview": "📰 قیمت طلا امروز سه شنبه ۲۴ آذر ۱۴۰۵/ کاهش قیمت طلا\n\nقیمت طلا امروز با کاهش 11 دلاری نسبت به روز گذشته، 3,679 (سه هزار و ششصد و هفتاد و نه) دلار نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314759-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت طلا امروز یکشنبه ۲۲ آذر ۱۴۰۵",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314309-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1",
-    "summary": "قیمت طلا امروز بدون تغییر نسبت به روز گذشته، 3,731 (سه هزار و هفتصد و سی و یک) دلار نرخ گذاری شد.",
-    "published": "Sun, 13 Dec 2026 07:49:23 +0000",
-    "collected_at": "2026-12-13T11:35:35.000551+03:30",
-    "filter_market_score": 18,
-    "market_score": 25,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "نرخ",
-      "تغییر"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت طلا امروز بدون تغییر نسبت به روز گذشته، 3,731 (سه هزار و هفتصد و سی و یک) دلار نرخ گذاری شد.",
-    "telegram_preview": "📰 قیمت طلا امروز یکشنبه ۲۲ آذر ۱۴۰۵\n\nقیمت طلا امروز بدون تغییر نسبت به روز گذشته، 3,731 (سه هزار و هفتصد و سی و یک) دلار نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314309-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1"
   },
   {
     "source": "مشرق",
@@ -4777,6 +4370,70 @@
     "duplicate_count": 1,
     "full_text": "قیمت سکه در بازار تهران ۲۳ آذر ۱۴۰۵ اعلام شد و سکه امامی با کاهش ۱۰ میلیون تومانی، به قیمت ۲۴۵ میلیون و ۲۰۰ هزار تومان فروش رفت. نیم سکه هم به قیمت ۱۳۰ میلیون و ۳۰۰ هزار تومان فروخته شد.",
     "telegram_preview": "📰 قیمت سکه امروز ۲۳ آذر ۱۴۰۵ در زمان بسته شدن بازار/ سکه ۱۰ میلیون تومان ارزان شد و به قیمت ۲۴۵ میلیون و ۲۰۰ هزار تومان رسید + جدول\n\nقیمت سکه در بازار تهران ۲۳ آذر ۱۴۰۵ اعلام شد و سکه امامی با کاهش ۱۰ میلیون تومانی، به قیمت ۲۴۵ میلیون و ۲۰۰ هزار تومان فروش رفت. نیم سکه هم به قیمت ۱۳۰ میلیون و ۳۰۰ هزار تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2314794/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B3-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%DB%B1%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86"
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "رکوردشکنی پاییزی بورس",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4315381-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3",
+    "summary": "دنیای اقتصاد: معاملات بورس تهران در هفته گذشته با افزایش تحرک معامله گران و تداوم ورود پول همراه شد. رکوردشکنی ارزش معاملات خرد، ورود قابل توجه پول سرمایه گذاران حقیقی و رشد متوالی نماگرهای سهامی، از تقویت تقاضا در بازار حکایت داشت.",
+    "published": "Fri, 18 Dec 2026 14:03:54 +0000",
+    "collected_at": "2026-12-18T19:26:25.821040+03:30",
+    "filter_market_score": 21,
+    "market_score": 22,
+    "market_matches": {
+      "stock": [
+        "بورس",
+        "ارزش معاملات",
+        "سهام"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس",
+        "ارزش معاملات",
+        "سهام"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش",
+      "رشد",
+      "معاملات",
+      "تقاضا",
+      "ورود پول"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس",
+      "ارزش معاملات",
+      "سهام"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "دنیای اقتصاد: معاملات بورس تهران در هفته گذشته با افزایش تحرک معامله گران و تداوم ورود پول همراه شد. رکوردشکنی ارزش معاملات خرد، ورود قابل توجه پول سرمایه گذاران حقیقی و رشد متوالی نماگرهای سهامی، از تقویت تقاضا در بازار حکایت داشت.",
+    "telegram_preview": "📰 رکوردشکنی پاییزی بورس\n\nدنیای اقتصاد: معاملات بورس تهران در هفته گذشته با افزایش تحرک معامله گران و تداوم ورود پول همراه شد. رکوردشکنی ارزش معاملات خرد، ورود قابل توجه پول سرمایه گذاران حقیقی و رشد متوالی نماگرهای سهامی، از تقویت تقاضا در بازار حکایت داشت.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4315381-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3"
   },
   {
     "source": "دنیای اقتصاد",
@@ -5338,66 +4995,6 @@
     "telegram_preview": "📰 صعود محتاطانه بورس\n\nدنیای اقتصاد: بورس تهران در میانه معاملات امروز بار دیگر به کانال ۱۰ میلیون و100هزار واحد بازگشت و شاخص کل با رشد ۰.۷۲ درصدی، معادل ۴۸ هزار واحد، به محدوده ۱۰ میلیون و ۱۷۵ هزار واحد رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4314794-%D8%B5%D8%B9%D9%88%D8%AF-%D9%85%D8%AD%D8%AA%D8%A7%D8%B7%D8%A7%D9%86%D9%87-%D8%A8%D9%88%D8%B1%D8%B3"
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "پرواز بورس به ابرکانال 10میلیونی",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4314337-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D9%87-%D8%A7%D8%A8%D8%B1%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C",
-    "summary": "دنیای اقتصاد: بورس تهران در میانه معاملات امروز لحظه ای تاریخی را ثبت کرد و شاخص کل برای نخستین بار از مرز ۱۰ میلیون واحد عبور کرد. نماگر اصلی بازار با رشد ۲.۱ درصدی و افزایش ۲۰۷ هزار واحدی، به سطح ۱۰ میلیون و ۱۲۸ هزار واحد رسیده است.",
-    "published": "Sun, 13 Dec 2026 07:00:19 +0000",
-    "collected_at": "2026-12-13T11:35:35.000639+03:30",
-    "filter_market_score": 16,
-    "market_score": 21,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "رشد",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "شاخص کل"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "دنیای اقتصاد: بورس تهران در میانه معاملات امروز لحظه ای تاریخی را ثبت کرد و شاخص کل برای نخستین بار از مرز ۱۰ میلیون واحد عبور کرد. نماگر اصلی بازار با رشد ۲.۱ درصدی و افزایش ۲۰۷ هزار واحدی، به سطح ۱۰ میلیون و ۱۲۸ هزار واحد رسیده است.",
-    "telegram_preview": "📰 پرواز بورس به ابرکانال 10میلیونی\n\nدنیای اقتصاد: بورس تهران در میانه معاملات امروز لحظه ای تاریخی را ثبت کرد و شاخص کل برای نخستین بار از مرز ۱۰ میلیون واحد عبور کرد. نماگر اصلی بازار با رشد ۲.۱ درصدی و افزایش ۲۰۷ هزار واحدی، به سطح ۱۰ میلیون و ۱۲۸ هزار واحد رسیده است.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4314337-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D9%87-%D8%A7%D8%A8%D8%B1%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C"
-  },
-  {
     "source": "تابناک",
     "title": "قیمت نفت برنت از ۸۸ دلار گذشت + نمودار",
     "link": "https://tabnak.ir/fa/news/4208912/%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B1%D9%86%D8%AA-%D8%A7%D8%B2-%DB%B8%DB%B8-%D8%AF%D9%84%D8%A7%D8%B1-%DA%AF%D8%B0%D8%B4%D8%AA-%D9%86%D9%85%D9%88%D8%AF%D8%A7%D8%B1",
@@ -5583,6 +5180,65 @@
     "telegram_preview": "📰 بازاری که در دست خریداران است/ خروج سنگین پول از بانک های بورسی\n\nشاخص کل بورس امروز بیش از ۲۷ هزار واحد افت کرد؛ با این حال، ۶۱ درصد نمادها سبزپوش شدند و ۴۷۰۰ میلیارد تومان پول حقیقی وارد معاملات خرد شد.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4208267/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%87-%D8%AF%D8%B1-%D8%AF%D8%B3%D8%AA-%D8%AE%D8%B1%DB%8C%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA-%D8%AE%D8%B1%D9%88%D8%AC-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%BE%D9%88%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3%DB%8C"
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "پیش بینی قیمت طلا و نقره در سال ۲۰۲۷/ نقره از طلا سبقت می گیرد؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315359-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%86%D9%82%D8%B1%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%D9%86%D9%82%D8%B1%D9%87-%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7-%D8%B3%D8%A8%D9%82%D8%AA-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF",
+    "summary": "آیا طلا بار دیگر جایگاه خود را به عنوان پناهگاه سرمایه تثبیت می کند یا نقره با تکیه بر تقاضای صنعتی و محدودیت عرضه، عملکرد بهتری در بازار فلزات گران بها به ثبت خواهد رساند؟",
+    "published": "Fri, 18 Dec 2026 12:37:09 +0000",
+    "collected_at": "2026-12-18T19:26:25.821159+03:30",
+    "filter_market_score": 15,
+    "market_score": 20,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "پیش‌بینی",
+      "پیش بینی",
+      "قیمت",
+      "عرضه",
+      "تقاضا"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "آیا طلا بار دیگر جایگاه خود را به عنوان پناهگاه سرمایه تثبیت می کند یا نقره با تکیه بر تقاضای صنعتی و محدودیت عرضه، عملکرد بهتری در بازار فلزات گران بها به ثبت خواهد رساند؟",
+    "telegram_preview": "📰 پیش بینی قیمت طلا و نقره در سال ۲۰۲۷/ نقره از طلا سبقت می گیرد؟\n\nآیا طلا بار دیگر جایگاه خود را به عنوان پناهگاه سرمایه تثبیت می کند یا نقره با تکیه بر تقاضای صنعتی و محدودیت عرضه، عملکرد بهتری در بازار فلزات گران بها به ثبت خواهد رساند؟\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315359-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%86%D9%82%D8%B1%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%D9%86%D9%82%D8%B1%D9%87-%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7-%D8%B3%D8%A8%D9%82%D8%AA-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF"
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "سئوال مهم مخاطبان از همتی: همه گفتند ارزپاشی بی فایده است، چرا این کار را کردید",
     "link": "https://www.khabaronline.ir/news/2315121/%D8%B3%D8%A6%D9%88%D8%A7%D9%84-%D9%85%D9%87%D9%85-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8%D8%A7%D9%86-%D8%A7%D8%B2-%D9%87%D9%85%D8%AA%DB%8C-%D9%87%D9%85%D9%87-%DA%AF%D9%81%D8%AA%D9%86%D8%AF-%D8%A7%D8%B1%D8%B2%D9%BE%D8%A7%D8%B4%DB%8C-%D8%A8%DB%8C-%D9%81%D8%A7%DB%8C%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA-%DA%86%D8%B1%D8%A7",
@@ -5765,63 +5421,6 @@
     "telegram_preview": "📰 پیش بینی بانک بی ان او کپیتال مارکتس کانادا از قیمت طلا در سال 2027\n\nبانک سرمایه گذاری بی ان او کپیتال مارکتس کانادا پیش بینی خود از قیمت طلا در سال ۲۰۲۷ را کاهش داد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315062-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%A8%DB%8C-%D8%A7%D9%86-%D8%A7%D9%88-%DA%A9%D9%BE%DB%8C%D8%AA%D8%A7%D9%84-%D9%85%D8%A7%D8%B1%DA%A9%D8%AA%D8%B3-%DA%A9%D8%A7%D9%86%D8%A7%D8%AF%D8%A7-%D8%A7%D8%B2-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84"
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت طلا ۱۸ عیار امروز یکشنبه ۲۲ آذر ۱۴۰۵ / رشد قیمت طلا",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314307-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%B1%D8%B4%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
-    "summary": "به 25 میلیون و 700 هزار و 300 تومان رسید.",
-    "published": "Sun, 13 Dec 2026 07:48:51 +0000",
-    "collected_at": "2026-12-13T11:35:35.000559+03:30",
-    "filter_market_score": 16,
-    "market_score": 19,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد",
-      "قیمت",
-      "افزایش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "به 25 میلیون و 700 هزار و 300 تومان رسید.",
-    "telegram_preview": "📰 قیمت طلا ۱۸ عیار امروز یکشنبه ۲۲ آذر ۱۴۰۵ / رشد قیمت طلا\n\nبه 25 میلیون و 700 هزار و 300 تومان رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314307-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%B1%D8%B4%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7"
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "شوک ۲۳ هزار دلاری به واردات قطعات خودرو / کرایه حمل کانتینر ۱۰ برابر شد",
     "link": "https://www.khabaronline.ir/news/2315861/%D8%B4%D9%88%DA%A9-%DB%B2%DB%B3-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D9%82%D8%B7%D8%B9%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B1%D8%A7%DB%8C%D9%87-%D8%AD%D9%85%D9%84-%DA%A9%D8%A7%D9%86%D8%AA%DB%8C%D9%86%D8%B1-%DB%B1%DB%B0",
@@ -6000,122 +5599,6 @@
     "duplicate_count": 1,
     "full_text": "سه انجمن برنج کشور با هشدار درباره کاهش توان واردکنندگان، خواستار تسویه فوری مطالبات ارزی معوق ۲۲ ماهه خودشان شدند.",
     "telegram_preview": "📰 واردات برنج ۲۰ درصد کاهش یافت/ مطالبات ارزی واردکنندگان ۲۲ ماه بلاتکلیف ماند\n\nسه انجمن برنج کشور با هشدار درباره کاهش توان واردکنندگان، خواستار تسویه فوری مطالبات ارزی معوق ۲۲ ماهه خودشان شدند.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2314721/%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A8%D8%B1%D9%86%D8%AC-%DB%B2%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%DA%A9%D8%A7%D9%87%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%DA%A9%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%DB%B2%DB%B2-%D9%85%D8%A7%D9%87"
-  },
-  {
-    "source": "مهر",
-    "title": "از طلای جهان تا شکست های سریالی؛ کامران قاسم پور به کجا می رود؟",
-    "link": "https://www.mehrnews.com/news/7040760/%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84%DB%8C-%DA%A9%D8%A7%D9%85%D8%B1%D8%A7%D9%86-%D9%82%D8%A7%D8%B3%D9%85-%D9%BE%D9%88%D8%B1-%D8%A8%D9%87-%DA%A9%D8%AC%D8%A7-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF",
-    "summary": "کامران قاسم پور پس از دو طلای جهانی، در وزن ۸۶ کیلوگرم با چالش مواجه شده و حالا با ناکامی در مسابقات جهانی و شکست در لیگ، باید برای ادامه مسیر المپیکی خود تصمیمی جدی بگیرد.",
-    "published": "Sun, 13 Dec 2026 07:47:36 GMT",
-    "collected_at": "2026-12-13T11:35:27.866167+03:30",
-    "filter_market_score": 14,
-    "market_score": 19,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "تصمیم"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "طلای جهانی"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "کامران قاسم پور پس از دو طلای جهانی، در وزن ۸۶ کیلوگرم با چالش مواجه شده و حالا با ناکامی در مسابقات جهانی و شکست در لیگ، باید برای ادامه مسیر المپیکی خود تصمیمی جدی بگیرد.",
-    "telegram_preview": "📰 از طلای جهان تا شکست های سریالی؛ کامران قاسم پور به کجا می رود؟\n\nکامران قاسم پور پس از دو طلای جهانی، در وزن ۸۶ کیلوگرم با چالش مواجه شده و حالا با ناکامی در مسابقات جهانی و شکست در لیگ، باید برای ادامه مسیر المپیکی خود تصمیمی جدی بگیرد.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7040760/%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84%DB%8C-%DA%A9%D8%A7%D9%85%D8%B1%D8%A7%D9%86-%D9%82%D8%A7%D8%B3%D9%85-%D9%BE%D9%88%D8%B1-%D8%A8%D9%87-%DA%A9%D8%AC%D8%A7-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF"
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "افقه: رکورد ۸۰ ساله تورم به زودی شکسته خواهد شد / سیاست گذار از شکست شوک درمانی عبرت نمی گیرد / سیاست های غلط تورم را ساخت، جنگ آن را تشدید کرد",
-    "link": "https://www.khabaronline.ir/news/2312316/%D8%A7%D9%81%D9%82%D9%87-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%DB%B8%DB%B0-%D8%B3%D8%A7%D9%84%D9%87-%D8%AA%D9%88%D8%B1%D9%85-%D8%A8%D9%87-%D8%B2%D9%88%D8%AF%DB%8C-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%DA%AF%D8%B0%D8%A7%D8%B1",
-    "summary": "یک کارشناس اقتصادی با انتقاد از تداوم سیاست شوک درمانی ارزی هشدار می دهد که تورم ایران در ماه های آینده می تواند از رکورد تاریخی سال های اشغال کشور در جنگ جهانی دوم عبور کند. او معتقد است بی اعتمادی عمومی به سیاست گذار، جمع آوری ارزهای خانگی را دشوار کرده و بدون اصلاح سیاست های اقتصادی و رفع فشارهای خارجی، بحران تورمی در سال ۱۴۰۶ نیز ادامه خواهد یافت.",
-    "published": "Sat, 12 Dec 2026 10:31:00 GMT",
-    "collected_at": "2026-12-12T22:44:03.670404+03:30",
-    "filter_market_score": 9,
-    "market_score": 19,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "تورم"
-    ],
-    "major_event_matches": [
-      "جنگ"
-    ],
-    "signal_matches": [
-      "رکورد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "جنگ",
-      "تورم"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "یک کارشناس اقتصادی با انتقاد از تداوم سیاست شوک درمانی ارزی هشدار می دهد که تورم ایران در ماه های آینده می تواند از رکورد تاریخی سال های اشغال کشور در جنگ جهانی دوم عبور کند. او معتقد است بی اعتمادی عمومی به سیاست گذار، جمع آوری ارزهای خانگی را دشوار کرده و بدون اصلاح سیاست های اقتصادی و رفع فشارهای خارجی، بحران تورمی در سال ۱۴۰۶ نیز ادامه خواهد یافت.",
-    "telegram_preview": "📰 افقه: رکورد ۸۰ ساله تورم به زودی شکسته خواهد شد / سیاست گذار از شکست شوک درمانی عبرت نمی گیرد / سیاست های غلط تورم را ساخت، جنگ آن را تشدید کرد\n\nیک کارشناس اقتصادی با انتقاد از تداوم سیاست شوک درمانی ارزی هشدار می دهد که تورم ایران در ماه های آینده می تواند از رکورد تاریخی سال های اشغال کشور در جنگ جهانی دوم عبور کند. او معتقد است بی اعتمادی عمومی به سیاست گذار، جمع آوری ارزهای خانگی را دشوار کرده و بدون اصلاح سیاست های اقتصادی و رفع فشارهای خارجی، بحران تورمی در سال ۱۴۰۶ نیز ادامه خواهد یافت.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2312316/%D8%A7%D9%81%D9%82%D9%87-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%DB%B8%DB%B0-%D8%B3%D8%A7%D9%84%D9%87-%D8%AA%D9%88%D8%B1%D9%85-%D8%A8%D9%87-%D8%B2%D9%88%D8%AF%DB%8C-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%DA%AF%D8%B0%D8%A7%D8%B1"
   },
   {
     "source": "مشرق",
@@ -6347,123 +5830,6 @@
     "telegram_preview": "📰 رکوردشکنی صادرات نفت عراق از تنگه هرمز؟!\n\nعلیرضا مجیدی کارشناس برنامه های صداوسیما با اشاره به درآمد بیش از هشت میلیارد دلاری نفت عراق در دوران بستن تنگه هرمز، مدعی صادرات حدود پنج میلیون بشکه صادرات نفت عراق شد که به گفته او پانصد هزار بشکه از طریق مسیر سوریه و بیش از چهار میلیون بشکه از طریق تنگه هرمز انجام می شود! مجیدی مدعی شد این نوع مواجهه با عراق متاثر از الیگارشی حامی عراق در ایران است که حافظ منافع تیم علی الزیدی شده اند. جزئیات ادعایی را می بینید و می شنوید.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4208739/%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%86%D9%81%D8%AA-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D8%B2-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2"
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "بورس کانال 10 میلیون واحد را فتح کرد",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314346-%D8%A8%D9%88%D8%B1%D8%B3-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B1%D8%A7-%D9%81%D8%AA%D8%AD-%DA%A9%D8%B1%D8%AF",
-    "summary": "در ساعات اول معاملات امروز شاخص کل با افزایش ۲۰۰ هزار و ۹۷۲ واحدی معادل ۲.۰۳ درصد، به سطح ۱۰ میلیون و ۱۲۲ هزار و ۸۸ واحد رسیده است.",
-    "published": "Sun, 13 Dec 2026 07:32:37 +0000",
-    "collected_at": "2026-12-13T11:35:35.000582+03:30",
-    "filter_market_score": 13,
-    "market_score": 18,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "شاخص کل"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "شاخص کل"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "در ساعات اول معاملات امروز شاخص کل با افزایش ۲۰۰ هزار و ۹۷۲ واحدی معادل ۲.۰۳ درصد، به سطح ۱۰ میلیون و ۱۲۲ هزار و ۸۸ واحد رسیده است.",
-    "telegram_preview": "📰 بورس کانال 10 میلیون واحد را فتح کرد\n\nدر ساعات اول معاملات امروز شاخص کل با افزایش ۲۰۰ هزار و ۹۷۲ واحدی معادل ۲.۰۳ درصد، به سطح ۱۰ میلیون و ۱۲۲ هزار و ۸۸ واحد رسیده است.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314346-%D8%A8%D9%88%D8%B1%D8%B3-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B1%D8%A7-%D9%81%D8%AA%D8%AD-%DA%A9%D8%B1%D8%AF"
-  },
-  {
-    "source": "مهر",
-    "title": "همتی: اضافه برداشت بانک ها صفر می شود",
-    "link": "https://www.mehrnews.com/news/7040872/%D9%87%D9%85%D8%AA%DB%8C-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B4%D8%AA-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7-%D8%B5%D9%81%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-    "summary": "رئیس کل بانک مرکزی اعلام کرد: تاکنون بیش از ۳۴ میلیارد دلار ارز برای واردات تأمین شده که حدود ۱۵ میلیارد دلار آن به کالاهای اساسی و دارو اختصاص یافته است.",
-    "published": "Sun, 13 Dec 2026 07:56:28 GMT",
-    "collected_at": "2026-12-13T11:35:27.866118+03:30",
-    "filter_market_score": 13,
-    "market_score": 18,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "بانک مرکزی",
-      "واردات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "بانک مرکزی"
-    ],
-    "medium_impact_matches": [
-      "واردات"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "عامل اقتصادی",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "رئیس کل بانک مرکزی اعلام کرد: تاکنون بیش از ۳۴ میلیارد دلار ارز برای واردات تأمین شده که حدود ۱۵ میلیارد دلار آن به کالاهای اساسی و دارو اختصاص یافته است.",
-    "telegram_preview": "📰 همتی: اضافه برداشت بانک ها صفر می شود\n\nرئیس کل بانک مرکزی اعلام کرد: تاکنون بیش از ۳۴ میلیارد دلار ارز برای واردات تأمین شده که حدود ۱۵ میلیارد دلار آن به کالاهای اساسی و دارو اختصاص یافته است.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7040872/%D9%87%D9%85%D8%AA%DB%8C-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B4%D8%AA-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7-%D8%B5%D9%81%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF"
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "تعطیلی های اجباری؛ صرفه جویی ۵ درصدی گاز در برابر خسارت ۱۰۰ میلیون دلاری",
     "link": "https://www.khabaronline.ir/news/2315114/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C-%D8%B5%D8%B1%D9%81%D9%87-%D8%AC%D9%88%DB%8C%DB%8C-%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%DA%AF%D8%A7%D8%B2-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AE%D8%B3%D8%A7%D8%B1%D8%AA-%DB%B1%DB%B0%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
@@ -6576,62 +5942,6 @@
     "duplicate_count": 1,
     "full_text": "رجیستری، حلقه تعیین کننده اجرای طرح واردات ده ها میلیون دلاری موبایل از مناطق آزاد است.",
     "telegram_preview": "📰 واردات موبایل از مناطق آزاد کلید خورد/۱۵ میلیون دلار سهمیه واردات موبایل برای کیش/ رجیستری همچنان در ابهام\n\nرجیستری، حلقه تعیین کننده اجرای طرح واردات ده ها میلیون دلاری موبایل از مناطق آزاد است.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2314288/%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D8%A7%D8%B2-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A2%D8%B2%D8%A7%D8%AF-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF-%DB%B1%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B3%D9%87%D9%85%DB%8C%D9%87-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA"
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "امپراتوری املاک ترامپ در ویتنام/ سه پروژه ۳.۵ میلیارد دلاری در میانه مذاکرات تجاری با آمریکا",
-    "link": "https://www.khabaronline.ir/news/2313634/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C-%D8%A7%D9%85%D9%84%D8%A7%DA%A9-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AF%D8%B1-%D9%88%DB%8C%D8%AA%D9%86%D8%A7%D9%85-%D8%B3%D9%87-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%DB%B3-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1",
-    "summary": "رئیس جمهور آمریکا در حالی برای کاهش تعرفه های تجاری با ویتنام مذاکره می کند که شرکت خانوادگی او با همکاری شرکای محلی، سه پروژه بزرگ ساختمانی و گردشگری در این کشور را پیش می برد؛ پروژه هایی که ارزش مجموع آنها حدود ۳.۵ میلیارد دلار برآورد می شود.",
-    "published": "Sat, 12 Dec 2026 11:32:00 GMT",
-    "collected_at": "2026-12-12T22:44:03.670390+03:30",
-    "filter_market_score": 12,
-    "market_score": 18,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "مذاکرات",
-      "کاهش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "رئیس جمهور آمریکا در حالی برای کاهش تعرفه های تجاری با ویتنام مذاکره می کند که شرکت خانوادگی او با همکاری شرکای محلی، سه پروژه بزرگ ساختمانی و گردشگری در این کشور را پیش می برد؛ پروژه هایی که ارزش مجموع آنها حدود ۳.۵ میلیارد دلار برآورد می شود.",
-    "telegram_preview": "📰 امپراتوری املاک ترامپ در ویتنام/ سه پروژه ۳.۵ میلیارد دلاری در میانه مذاکرات تجاری با آمریکا\n\nرئیس جمهور آمریکا در حالی برای کاهش تعرفه های تجاری با ویتنام مذاکره می کند که شرکت خانوادگی او با همکاری شرکای محلی، سه پروژه بزرگ ساختمانی و گردشگری در این کشور را پیش می برد؛ پروژه هایی که ارزش مجموع آنها حدود ۳.۵ میلیارد دلار برآورد می شود.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2313634/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C-%D8%A7%D9%85%D9%84%D8%A7%DA%A9-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AF%D8%B1-%D9%88%DB%8C%D8%AA%D9%86%D8%A7%D9%85-%D8%B3%D9%87-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%DB%B3-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1"
   },
   {
     "source": "ایسنا",
@@ -6801,6 +6111,61 @@
     "duplicate_count": 1,
     "full_text": "اسکناس های جدید یورو با طراحی تازه، تصاویری از پرندگان مناطق مختلف اروپا را به نمایش خواهند گذاشت، اما هیچ چهره انسانی روی آن ها نقش نخواهد بست. این تصمیم پس از آن گرفته شد که مقام های بانکی، گزینۀ دیگری را که شامل تصاویر شخصیت های فرهنگی مانند لودویگ فان بتهوون، آهنگساز، و لئوناردو داوینچی، هنرمند، بود، رد کردند. این تصمیم در ادامۀ رویه ای اتخاذ شده است که هدف آن پرهیز از استفاده از تصاویر اشخاص یا نمادهایی است که ممکن است شائبۀ جانبداری از یک کشور خاص را ایجاد کنند. انتظار می رود اسکناس های جدید در سال ۲۰۳۰ یا ۲۰۳۱ وارد گردش شوند.",
     "telegram_preview": "📰 تصاویر اسکناس های جدید یورو\n\nاسکناس های جدید یورو با طراحی تازه، تصاویری از پرندگان مناطق مختلف اروپا را به نمایش خواهند گذاشت، اما هیچ چهره انسانی روی آن ها نقش نخواهد بست. این تصمیم پس از آن گرفته شد که مقام های بانکی، گزینۀ دیگری را که شامل تصاویر شخصیت های فرهنگی مانند لودویگ فان بتهوون، آهنگساز، و لئوناردو داوینچی، هنرمند، بود، رد کردند. این تصمیم در ادامۀ رویه ای اتخاذ شده است که هدف آن پرهیز از استفاده از تصاویر اشخاص یا نمادهایی است که ممکن است شائبۀ جانبداری از یک کشور خاص را ایجاد کنند. انتظار می رود اسکناس های جدید در سال ۲۰۳۰ یا ۲۰۳۱ وارد گردش شوند.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4208601/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%A7%D8%B3%DA%A9%D9%86%D8%A7%D8%B3%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%DB%8C%D9%88%D8%B1%D9%88"
+  },
+  {
+    "source": "تابناک",
+    "title": "پرونده ۸۹۰ هزار دلاری اندونگ؛ میراث تازه تاجرنیا برای استقلال/ قرارداد پس از فسخ، دردسر پس از جدایی!",
+    "link": "https://tabnak.ir/fa/news/4209054/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%DB%B8%DB%B9%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D9%86%D8%AF%D9%88%D9%86%DA%AF-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AA%D8%A7%D8%AC%D8%B1%D9%86%DB%8C%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%81%D8%B3%D8%AE-%D8%AF%D8%B1%D8%AF%D8%B3%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AC%D8%AF%D8%A7%DB%8C%DB%8C",
+    "summary": "شکایت دیدیه اندونگ از استقلال، بار دیگر پای قراردادهای خارجی و تصمیم های مدیریتی دوره علی تاجرنیا را به میان کشیده است؛ پرونده ای که علاوه بر مطالبه ۸۹۰ هزار دلاری در فیفا، می تواند در فرآیند صدور مجوز حرفه ای آبی پوشان نیز اهمیت پیدا کند.",
+    "published": "Fri, 18 Dec 2026 12:16:36 +0000",
+    "collected_at": "2026-12-18T19:26:38.199563+03:30",
+    "filter_market_score": 11,
+    "market_score": 17,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "تصمیم"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "شکایت دیدیه اندونگ از استقلال، بار دیگر پای قراردادهای خارجی و تصمیم های مدیریتی دوره علی تاجرنیا را به میان کشیده است؛ پرونده ای که علاوه بر مطالبه ۸۹۰ هزار دلاری در فیفا، می تواند در فرآیند صدور مجوز حرفه ای آبی پوشان نیز اهمیت پیدا کند.",
+    "telegram_preview": "📰 پرونده ۸۹۰ هزار دلاری اندونگ؛ میراث تازه تاجرنیا برای استقلال/ قرارداد پس از فسخ، دردسر پس از جدایی!\n\nشکایت دیدیه اندونگ از استقلال، بار دیگر پای قراردادهای خارجی و تصمیم های مدیریتی دوره علی تاجرنیا را به میان کشیده است؛ پرونده ای که علاوه بر مطالبه ۸۹۰ هزار دلاری در فیفا، می تواند در فرآیند صدور مجوز حرفه ای آبی پوشان نیز اهمیت پیدا کند.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209054/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%DB%B8%DB%B9%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D9%86%D8%AF%D9%88%D9%86%DA%AF-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AA%D8%A7%D8%AC%D8%B1%D9%86%DB%8C%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%81%D8%B3%D8%AE-%D8%AF%D8%B1%D8%AF%D8%B3%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AC%D8%AF%D8%A7%DB%8C%DB%8C"
   },
   {
     "source": "دنیای اقتصاد",
@@ -7195,61 +6560,6 @@
     "telegram_preview": "📰 راهنمای انتخاب صندوق سرمایه گذاری؛ از صندوق درآمد ثابت کم ریسک تا صندوق بخشی پربازده\n\nبرای سرمایه گذاری در بازارهای مالی، همیشه لازم نیست دانش تخصصی داشته باشید یا زمان زیادی را صرف تحلیل قیمت ها کنید. صندوق های سرمایه گذاری این امکان را فراهم کرده اند که افراد با میزان سرمایه، اهداف مالی و سطح ریسک پذیری متفاوت بتوانند در بازار سرمایه حضور داشته باشند. بااین حال، تنوع صندوق ها باعث شده است انتخاب گزینه مناسب برای بسیاری از سرمایه گذاران به یک چالش تبدیل شود.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4315250-%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%AB%D8%A7%D8%A8%D8%AA-%DA%A9%D9%85-%D8%B1%DB%8C%D8%B3%DA%A9-%D8%AA%D8%A7-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A8%D8%AE%D8%B4%DB%8C-%D9%BE%D8%B1%D8%A8%D8%A7%D8%B2%D8%AF%D9%87"
   },
   {
-    "source": "مهر",
-    "title": "روش دریافت سود سهام عدالت واریز نشده اعلام شد",
-    "link": "https://www.mehrnews.com/news/7040886/%D8%B1%D9%88%D8%B4-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
-    "summary": "یک مقام مسئول با اشاره به تغییر اطلاعات بانکی برخی سهامداران عدالت، بر ضرورت ثبت شماره شبای معتبر در سامانه سجام برای دریافت سود سهام و مطالبات سنواتی تأکید کرد.",
-    "published": "Sun, 13 Dec 2026 07:56:48 GMT",
-    "collected_at": "2026-12-13T11:35:27.866110+03:30",
-    "filter_market_score": 13,
-    "market_score": 16,
-    "market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "اعلام شد",
-      "تغییر"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "یک مقام مسئول با اشاره به تغییر اطلاعات بانکی برخی سهامداران عدالت، بر ضرورت ثبت شماره شبای معتبر در سامانه سجام برای دریافت سود سهام و مطالبات سنواتی تأکید کرد.",
-    "telegram_preview": "📰 روش دریافت سود سهام عدالت واریز نشده اعلام شد\n\nیک مقام مسئول با اشاره به تغییر اطلاعات بانکی برخی سهامداران عدالت، بر ضرورت ثبت شماره شبای معتبر در سامانه سجام برای دریافت سود سهام و مطالبات سنواتی تأکید کرد.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7040886/%D8%B1%D9%88%D8%B4-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF"
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "لوازم یدکی ۷۰ درصد گران شد/ رحیمی: کمبود کالا عامل مهم افزایش قیمت ها در بازار قطعات یدکی است",
     "link": "https://www.khabaronline.ir/news/2315763/%D9%84%D9%88%D8%A7%D8%B2%D9%85-%DB%8C%D8%AF%DA%A9%DB%8C-%DB%B7%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%DA%AF%D8%B1%D8%A7%D9%86-%D8%B4%D8%AF-%D8%B1%D8%AD%DB%8C%D9%85%DB%8C-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%DA%A9%D8%A7%D9%84%D8%A7-%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4",
@@ -7631,6 +6941,162 @@
     "duplicate_count": 1,
     "full_text": "مرحله نخست سود سهام عدالت قرار است تا پیش از شب یلدا واریز شود؛ برآوردها از پرداخت حدود یک میلیون و ۵۰۰ هزار تومان به سهامداران عادی حکایت دارد.",
     "telegram_preview": "📰 خبر خوش از واریز سود سهام عدالت\n\nمرحله نخست سود سهام عدالت قرار است تا پیش از شب یلدا واریز شود؛ برآوردها از پرداخت حدود یک میلیون و ۵۰۰ هزار تومان به سهامداران عادی حکایت دارد.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4208426/%D8%AE%D8%A8%D8%B1-%D8%AE%D9%88%D8%B4-%D8%A7%D8%B2-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA"
+  },
+  {
+    "source": "تابناک",
+    "title": "پایان عملیات واریز سود سهام عدالت ۱۴۰۴",
+    "link": "https://tabnak.ir/fa/news/4209087/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%DB%B1%DB%B4%DB%B0%DB%B4",
+    "summary": "عملیات واریز مرحله نخست سود سهام عدالت سال ۱۴۰۴ با مشارکت ۱۸ بانک به پایان رسید.",
+    "published": "Fri, 18 Dec 2026 15:40:06 +0000",
+    "collected_at": "2026-12-18T19:26:38.199351+03:30",
+    "filter_market_score": 10,
+    "market_score": 16,
+    "market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "سهام"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "عملیات واریز مرحله نخست سود سهام عدالت سال ۱۴۰۴ با مشارکت ۱۸ بانک به پایان رسید.",
+    "telegram_preview": "📰 پایان عملیات واریز سود سهام عدالت ۱۴۰۴\n\nعملیات واریز مرحله نخست سود سهام عدالت سال ۱۴۰۴ با مشارکت ۱۸ بانک به پایان رسید.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209087/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%DB%B1%DB%B4%DB%B0%DB%B4"
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "پایان واریز سود سهام عدالت/ حساب این افراد شارژ شد + جزئیات",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315366-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%DB%8C%D9%86-%D8%A7%D9%81%D8%B1%D8%A7%D8%AF-%D8%B4%D8%A7%D8%B1%DA%98-%D8%B4%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA",
+    "summary": "واریز سود سهام عدالت در آذر 1405 به پایان رسید.",
+    "published": "Fri, 18 Dec 2026 13:40:59 +0000",
+    "collected_at": "2026-12-18T19:26:25.821093+03:30",
+    "filter_market_score": 10,
+    "market_score": 16,
+    "market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "سهام"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "واریز سود سهام عدالت در آذر 1405 به پایان رسید.",
+    "telegram_preview": "📰 پایان واریز سود سهام عدالت/ حساب این افراد شارژ شد + جزئیات\n\nواریز سود سهام عدالت در آذر 1405 به پایان رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315366-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%DB%8C%D9%86-%D8%A7%D9%81%D8%B1%D8%A7%D8%AF-%D8%B4%D8%A7%D8%B1%DA%98-%D8%B4%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA"
+  },
+  {
+    "source": "مهر",
+    "title": "امام: مأمور پلیس شیروان کیف ۲ کیلو طلا را بازگرداند",
+    "link": "https://www.mehrnews.com/news/7046802/%D8%A7%D9%85%D8%A7%D9%85-%D9%85%D8%A3%D9%85%D9%88%D8%B1-%D9%BE%D9%84%DB%8C%D8%B3-%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%DB%8C%D9%81-%DB%B2-%DA%A9%DB%8C%D9%84%D9%88-%D8%B7%D9%84%D8%A7-%D8%B1%D8%A7-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%D8%AF",
+    "summary": "بجنورد- رئیس بازرسی فرماندهی انتظامی خراسان شمالی گفت: مأمور انتظامی شیروان کیف حاوی بیش از ۲ کیلوگرم طلا را به صاحب آن بازگرداند.",
+    "published": "Fri, 18 Dec 2026 15:38:35 GMT",
+    "collected_at": "2026-12-18T19:26:18.419784+03:30",
+    "filter_market_score": 10,
+    "market_score": 16,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "بجنورد- رئیس بازرسی فرماندهی انتظامی خراسان شمالی گفت: مأمور انتظامی شیروان کیف حاوی بیش از ۲ کیلوگرم طلا را به صاحب آن بازگرداند.",
+    "telegram_preview": "📰 امام: مأمور پلیس شیروان کیف ۲ کیلو طلا را بازگرداند\n\nبجنورد- رئیس بازرسی فرماندهی انتظامی خراسان شمالی گفت: مأمور انتظامی شیروان کیف حاوی بیش از ۲ کیلوگرم طلا را به صاحب آن بازگرداند.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7046802/%D8%A7%D9%85%D8%A7%D9%85-%D9%85%D8%A3%D9%85%D9%88%D8%B1-%D9%BE%D9%84%DB%8C%D8%B3-%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%DB%8C%D9%81-%DB%B2-%DA%A9%DB%8C%D9%84%D9%88-%D8%B7%D9%84%D8%A7-%D8%B1%D8%A7-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%D8%AF"
   },
   {
     "source": "مشرق",
@@ -8162,61 +7628,6 @@
     "duplicate_count": 1,
     "full_text": "همزمان با روز ملی صنعت مس، تولید کاتد با احتساب بخش خصوصی ۱۵۰ تا ۳۵۰هزار تن با اهداف برنامه هفتم فاصله دارد. در بازار جهانی، مس پس از رکورد سپتامبر ۲۰۲۶ در نوامبر حدود ۱۵درصد افت کرد. برای ۲۰۲۷، گلدمن ساکس میانگین ۱۵هزار و ۴۰۰دلار و بانک آمریکا هدف ۱۶هزار دلاری را پیش بینی کرده اند؛ ولی جی پی مورگان به دلیل آزادسازی ذخایر آمریکا پیش بینی خود را به ۱۱هزار و ۷۵۰دلار کاهش داد و برخی دیگر از نهادها، مازاد عرضه را محتمل می دانند.",
     "telegram_preview": "📰 چشم انداز مس در ایران و جهان\n\nهمزمان با روز ملی صنعت مس، تولید کاتد با احتساب بخش خصوصی ۱۵۰ تا ۳۵۰هزار تن با اهداف برنامه هفتم فاصله دارد. در بازار جهانی، مس پس از رکورد سپتامبر ۲۰۲۶ در نوامبر حدود ۱۵درصد افت کرد. برای ۲۰۲۷، گلدمن ساکس میانگین ۱۵هزار و ۴۰۰دلار و بانک آمریکا هدف ۱۶هزار دلاری را پیش بینی کرده اند؛ ولی جی پی مورگان به دلیل آزادسازی ذخایر آمریکا پیش بینی خود را به ۱۱هزار و ۷۵۰دلار کاهش داد و برخی دیگر از نهادها، مازاد عرضه را محتمل می دانند.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%85%D8%B9%D8%AF%D9%86-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%85%D8%B9%D8%AF%D9%86%DB%8C-4/4314480-%DA%86%D8%B4%D9%85-%D8%A7%D9%86%D8%AF%D8%A7%D8%B2-%D9%85%D8%B3-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AC%D9%87%D8%A7%D9%86"
-  },
-  {
-    "source": "مشرق",
-    "title": "فیلم/ مردم هم خریدار نفت می شوند",
-    "link": "https://www.mashreghnews.ir/news/1859041/%D9%81%DB%8C%D9%84%D9%85-%D9%85%D8%B1%D8%AF%D9%85-%D9%87%D9%85-%D8%AE%D8%B1%DB%8C%D8%AF%D8%A7%D8%B1-%D9%86%D9%81%D8%AA-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
-    "summary": "معاون وزیر اقتصاد از عرضه اولیه ۵ درصد نفت خام در بورس انرژی خبر داد و اظهار داشت: مستندات فراخوان با همکاری وزارت نفت در حال تکمیل است و امکان خرید اوراق نفت برای عموم مردم فراهم خواهد شد.",
-    "published": "Sat, 12 Dec 2026 19:07:30 GMT",
-    "collected_at": "2026-12-12T22:44:25.731598+03:30",
-    "filter_market_score": 11,
-    "market_score": 13,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "عرضه اولیه"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "عرضه اولیه"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "نفت"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "عرضه"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "عرضه اولیه"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "معاون وزیر اقتصاد از عرضه اولیه ۵ درصد نفت خام در بورس انرژی خبر داد و اظهار داشت: مستندات فراخوان با همکاری وزارت نفت در حال تکمیل است و امکان خرید اوراق نفت برای عموم مردم فراهم خواهد شد.",
-    "telegram_preview": "📰 فیلم/ مردم هم خریدار نفت می شوند\n\nمعاون وزیر اقتصاد از عرضه اولیه ۵ درصد نفت خام در بورس انرژی خبر داد و اظهار داشت: مستندات فراخوان با همکاری وزارت نفت در حال تکمیل است و امکان خرید اوراق نفت برای عموم مردم فراهم خواهد شد.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1859041/%D9%81%DB%8C%D9%84%D9%85-%D9%85%D8%B1%D8%AF%D9%85-%D9%87%D9%85-%D8%AE%D8%B1%DB%8C%D8%AF%D8%A7%D8%B1-%D9%86%D9%81%D8%AA-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF"
   },
   {
     "source": "خبرآنلاین اقتصادی",
