@@ -105623,5 +105623,68 @@
     "group_sent_at": "2026-12-19T18:27:10.297775+03:30",
     "group_message_id": 4754,
     "published_at": "2026-12-19T18:27:10.399621+03:30"
+  },
+  "https://t.me/AlirezaMehrabi_ir/9447": {
+    "item": {
+      "analyst": "علیرضا محرابی",
+      "title": "تورم نقطه‌به‌نقطه خرید خودرو رفته بالای ۱۷۰ درصد ‼️",
+      "summary": "تورم نقطه‌به‌نقطه خرید خودرو رفته بالای ۱۷۰ درصد ‼️ \n\n جنگ و محاصره ، دو عامل اثرگذار روی این جهش قیمتن\n\n ⚡️ @Alirezamehrabi_ir",
+      "full_text": "تورم نقطه‌به‌نقطه خرید خودرو رفته بالای ۱۷۰ درصد ‼️ \n\n جنگ و محاصره ، دو عامل اثرگذار روی این جهش قیمتن\n\n ⚡️ @Alirezamehrabi_ir",
+      "source": "علیرضا محرابی",
+      "link": "https://t.me/AlirezaMehrabi_ir/9447",
+      "analysis_score": 8,
+      "market_matches": [
+        "تورم"
+      ],
+      "analysis_matches": [
+        "خرید",
+        "قیمت"
+      ],
+      "market_groups": [
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 127,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-19T22:34:51.412017+03:30"
+    },
+    "content_signature": "0cba78fda0f315b7510557dd19b7f3ea920a5d81dd75cff981f2075c26c7e8a3",
+    "first_seen_at": "2026-12-19T22:36:08.940393+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5001
+    ],
+    "telegram_last_success_at": "2026-12-19T22:36:09.515371+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-19T22:36:09.638625+03:30",
+    "telegram_message_id": 5001,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      188116437
+    ],
+    "eitaa_last_success_at": "2026-12-19T22:36:10.596272+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-19T22:36:10.718416+03:30",
+    "eitaa_message_id": 188116437,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4765
+    ],
+    "group_last_success_at": "2026-12-19T22:36:11.552474+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-19T22:36:11.664172+03:30",
+    "group_message_id": 4765,
+    "published_at": "2026-12-19T22:36:11.778067+03:30"
   }
 }

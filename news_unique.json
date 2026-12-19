@@ -1207,6 +1207,75 @@
   },
   {
     "source": "دنیای اقتصاد",
+    "title": "رکوردشکنیِ دوباره در بازار سهام؛ رونق بورس واقعی است؟ +فیلم",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315630-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%B1%D9%88%D9%86%D9%82-%D8%A8%D9%88%D8%B1%D8%B3-%D9%88%D8%A7%D9%82%D8%B9%DB%8C-%D8%A7%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85",
+    "summary": "بورس تهران در معاملات ۲۸ آذر با رشد بیش از ۲ درصدی شاخص ها و ورود ۸.۷ همت پول حقیقی، به روند صعودی خود ادامه داد؛ ارزش معاملات خرد نیز برای ششمین روز متوالی بالاتر از ۶۰ همت ماند و بازدهی شاخص کل و هم وزن از ابتدای سال به ترتیب از ۱۳۷ و ۱۶۴ درصد گذشت.",
+    "published": "Sat, 19 Dec 2026 15:40:50 +0000",
+    "collected_at": "2026-12-19T22:33:50.421818+03:30",
+    "filter_market_score": 31,
+    "market_score": 32,
+    "market_matches": {
+      "stock": [
+        "بورس",
+        "سهام",
+        "بازار سهام",
+        "شاخص کل",
+        "ارزش معاملات"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس",
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس",
+        "شاخص کل",
+        "ارزش معاملات"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "رشد",
+      "صعود",
+      "معاملات",
+      "بازدهی",
+      "روند"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس",
+      "سهام",
+      "بازار سهام",
+      "شاخص کل",
+      "ارزش معاملات"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "دنیای اقتصاد",
     "title": "ارزش دلاری بورس در قله 17 ماهه",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4315078-%D8%A7%D8%B1%D8%B2%D8%B4-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D9%82%D9%84%D9%87-%D9%85%D8%A7%D9%87%D9%87",
     "summary": "ارزش دلاری بازار سهام به 122 میلیارد دلار رسیده که بیشترین میزان این متغیر آماری از هفتم تیر 1404 است. بورس معاملات امسال را در کانال 69 میلیارد دلار آغاز کرد.",
@@ -1317,75 +1386,6 @@
       "افزایش",
       "قیمت",
       "کاهش",
-      "رشد",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "سکه",
-      "سکه امامی",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت طلا و سکه امروز چهارشنبه ۲۵ آذر ۱۴۰۵ / افزایش قیمت طلا و سکه",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314991-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
-    "summary": "طلای 18 عیار رشد کرد و قیمت سکه امامی امروز با افزایش، در نرخ 252 میلیون و 500 هزار تومان در معامله بود.",
-    "published": "Wed, 16 Dec 2026 04:16:03 +0000",
-    "collected_at": "2026-12-16T08:02:51.793310+03:30",
-    "filter_market_score": 24,
-    "market_score": 32,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
       "رشد",
       "نرخ"
     ],
@@ -2130,6 +2130,70 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت طلا امروز ۲۸ آذر ۱۴۰۵ در زمان بسته شدن بازار/ مثقال طلا به قیمت ۱۰۸ میلیون و ۵۰۰ هزار تومان فروش رفت + جدول",
+    "link": "https://www.khabaronline.ir/news/2316829/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%D8%AB%D9%82%D8%A7%D9%84-%D8%B7%D9%84%D8%A7",
+    "summary": "قیمت طلا در بازار تهران ۲۸ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۵۸ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۵۰۰ هزار تومان رسید.",
+    "published": "Sat, 19 Dec 2026 18:40:38 GMT",
+    "collected_at": "2026-12-19T22:34:01.901867+03:30",
+    "filter_market_score": 28,
+    "market_score": 28,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "مثقال طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "مثقال طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا",
+        "مثقال طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا",
+      "مثقال طلا",
+      "طلای ۱۸ عیار",
+      "طلای 18 عیار"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
     "title": "قیمت طلا ظهر امروز ۲۵ آذر ۱۴۰۵/ مثقال طلا به قیمت ۱۰۹ میلیون و ۶۶۰ هزار تومان رسید + جدول",
     "link": "https://www.khabaronline.ir/news/2315425/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B5-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%85%D8%AB%D9%82%D8%A7%D9%84-%D8%B7%D9%84%D8%A7-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DB%B1%DB%B0%DB%B9-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
     "summary": "قیمت طلا در بازار تهران ۲۴ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۳۱۵ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۹ میلیون و ۶۶۰ هزار تومان رسید.",
@@ -2300,6 +2364,69 @@
       "سکه امامی"
     ],
     "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "دلار در ایستگاه دی ماه/ نگاهی به قیمت ارز در پنج زمستان اخیر",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315657-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D9%86%DA%AF%D8%A7%D9%87%DB%8C-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D8%B1%D8%B2-%D8%AF%D8%B1-%D9%BE%D9%86%D8%AC-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%AE%DB%8C%D8%B1",
+    "summary": "داده های پنج دی ماه اخیر نشان می دهد دلار آزاد جز در دی ۱۴۰۰، هر سال در این ماه رشد کرده؛ روندی که با تقاضای فصلی پایان سال میلادی و تحولات سیاسی هم زمان بوده است. اکنون، در شرایطی که دلار در سال ۱۴۰۵ به محدوده ۳۰۰ هزار تومان رسیده، بازار به استقبال دی ماه دیگری می رود؛ ماهی که در اقتصاد ایران اغلب با نوسان و فشار صعودی ارز همراه بوده است.",
+    "published": "Sat, 19 Dec 2026 16:33:10 +0000",
+    "collected_at": "2026-12-19T22:33:50.421702+03:30",
+    "filter_market_score": 25,
+    "market_score": 26,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "رشد",
+      "صعود",
+      "نوسان",
+      "تقاضا",
+      "داده",
+      "روند"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار",
+      "ارز"
+    ],
     "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
@@ -3062,69 +3189,6 @@
     "duplicate_count": 1
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "توصیه یک کارشناس: سیاست گذار نباید تنها به تزریق ارز و افزایش عرضه بسنده کند",
-    "link": "https://www.khabaronline.ir/news/2315110/%D8%AA%D9%88%D8%B5%DB%8C%D9%87-%DB%8C%DA%A9-%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%DA%AF%D8%B0%D8%A7%D8%B1-%D9%86%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AA%D9%86%D9%87%D8%A7-%D8%A8%D9%87-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D8%A7%D8%B1%D8%B2-%D9%88-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4",
-    "summary": "یک تحلیلگر اقتصاد سیاسی با اشاره به اینکه حجم عرضه ارز در بازار آزاد ایران حدود ۱۰ تا ۱۵ میلیارد دلار است، معتقد است دولت همچنان عرضه کننده اصلی ارز کشور است و بنابراین نمی توان تمام افزایش قیمت دلار را به کمبود منابع ارزی نسبت داد.",
-    "published": "Tue, 15 Dec 2026 17:56:00 GMT",
-    "collected_at": "2026-12-16T08:03:01.884502+03:30",
-    "filter_market_score": 18,
-    "market_score": 23,
-    "market_matches": {
-      "currency": [
-        "ارز",
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "عرضه ارز"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "عرضه",
-      "قیمت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز",
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [
-      "عرضه ارز"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
     "source": "تابناک",
     "title": "قیمت نفت بار دیگر ۹۰ دلار شد",
     "link": "https://tabnak.ir/fa/news/4209107/%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%A7%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%DB%B9%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B4%D8%AF",
@@ -3553,128 +3617,6 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
-    "title": "چرا مردم حاضر نیستند ارزهای خانگی را وارد بازار کنند؟/ افقه: مردم هنوز خاطره احمدی نژاد را به یاد دارند",
-    "link": "https://www.khabaronline.ir/news/2315107/%DA%86%D8%B1%D8%A7-%D9%85%D8%B1%D8%AF%D9%85-%D8%AD%D8%A7%D8%B6%D8%B1-%D9%86%DB%8C%D8%B3%D8%AA%D9%86%D8%AF-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AE%D8%A7%D9%86%DA%AF%DB%8C-%D8%B1%D8%A7-%D9%88%D8%A7%D8%B1%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%DA%A9%D9%86%D9%86%D8%AF-%D8%A7%D9%81%D9%82%D9%87",
-    "summary": "با وجود رفع محدودیت نگهداری ارز توسط بانک مرکزی، یک اقتصاددان معتقد است سیاست گذار نمی تواند صرفاً با تغییر مقررات، مردم را به عرضه ارزهای خانگی ترغیب کند؛ چراکه تجربه بازپرداخت ریالی سپرده های ارزی در دولت احمدی نژاد، همچنان بر اعتماد عمومی سایه انداخته است.",
-    "published": "Tue, 15 Dec 2026 14:00:00 GMT",
-    "collected_at": "2026-12-16T08:03:01.884576+03:30",
-    "filter_market_score": 16,
-    "market_score": 22,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "بانک مرکزی",
-      "عرضه ارز"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "عرضه",
-      "تغییر"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "بانک مرکزی"
-    ],
-    "medium_impact_matches": [
-      "عرضه ارز"
-    ],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "سقوط قیمت نفت، بنزین آمریکا را ارزان کرد / هر گالن به کف قیمتی از زمان آغاز جنگ ایران رسید",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314969-%D8%B3%D9%82%D9%88%D8%B7-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D9%86%D8%B2%DB%8C%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B1%D8%A7-%D8%A7%D8%B1%D8%B2%D8%A7%D9%86-%DA%A9%D8%B1%D8%AF-%D9%87%D8%B1-%DA%AF%D8%A7%D9%84%D9%86-%D8%A8%D9%87-%DA%A9%D9%81-%D9%82%DB%8C%D9%85%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%B2%D9%85%D8%A7%D9%86-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AC%D9%86%DA%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%B3%DB%8C%D8%AF",
-    "summary": "قیمت بنزین در آمریکا با افت ۲۵ درصدی نفت خام، به ۳.۳۹۷ دلار در هر گالن رسید؛ کمترین نرخ از روزهای آغاز جنگ ایران، هرچند سوخت همچنان گران تر از سال گذشته است.",
-    "published": "Tue, 15 Dec 2026 21:41:10 +0000",
-    "collected_at": "2026-12-16T08:02:51.793568+03:30",
-    "filter_market_score": 14,
-    "market_score": 22,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "قیمت نفت",
-      "نفت"
-    ],
-    "major_event_matches": [
-      "جنگ"
-    ],
-    "signal_matches": [
-      "سقوط",
-      "قیمت",
-      "افت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "جنگ",
-      "قیمت نفت"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
     "title": "قیمت سکه ظهر امروز ۲۶ آذر ۱۴۰۵/ سکه ۲۵۳ میلیون و ۸۰۰ هزار تومان قیمت خورد + جدول",
     "link": "https://www.khabaronline.ir/news/2315866/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B6-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B3%DA%A9%D9%87-%DB%B2%DB%B5%DB%B3-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88-%DB%B8%DB%B0%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86",
     "summary": "قیمت سکه در بازار تهران ۲۶ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۳ میلیون و ۸۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۱ میلیون و ۹۰۰ هزار تومان فروخته شد.",
@@ -3740,66 +3682,6 @@
     "summary": "قیمت سکه در بازار تهران ۲۵ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۵ میلیون و ۸۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۲ میلیون و ۳۰۰ هزار تومان فروخته شد.",
     "published": "Wed, 16 Dec 2026 09:10:00 GMT",
     "collected_at": "2026-12-16T19:08:11.574137+03:30",
-    "filter_market_score": 9,
-    "market_score": 22,
-    "market_matches": {
-      "gold": [
-        "سکه",
-        "سکه امامی",
-        "ربع سکه"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "سکه"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "سکه",
-        "سکه امامی",
-        "ربع سکه"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "سکه",
-      "سکه امامی",
-      "ربع سکه"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت سکه امروز ۲۴ آذر ۱۴۰۵ در زمان بسته شدن بازار/ سکه به قیمت ۲۵۲ میلیون و ۵۰۰ هزار تومان فروش رفت + جدول",
-    "link": "https://www.khabaronline.ir/news/2315245/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B4-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA",
-    "summary": "قیمت سکه در بازار تهران ۲۴ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۲ میلیون و ۵۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۱ میلیون و ۳۰۰ هزار تومان فروخته شد.",
-    "published": "Tue, 15 Dec 2026 19:18:00 GMT",
-    "collected_at": "2026-12-16T08:03:01.884482+03:30",
     "filter_market_score": 9,
     "market_score": 22,
     "market_matches": {
@@ -3963,6 +3845,65 @@
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
       "عامل پراثر اقتصادی یا سیاسی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "پیش بینی بورس فردا یکشنبه ۲۹ آذر ۱۴۰۵/ سیگنال های مثبت از تداوم روند صعودی",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315693-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84-%D9%87%D8%A7%DB%8C-%D9%85%D8%AB%D8%A8%D8%AA-%D8%A7%D8%B2-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%B1%D9%88%D9%86%D8%AF-%D8%B5%D8%B9%D9%88%D8%AF%DB%8C",
+    "summary": "پیش بینی بورس فردا 29 آذرماه همچنان مثبت است و احتمال افزایش شاخص ها بیشتر به نظر می رسد؛ با این تفاوت که نباید انتظار تکرار رشد بیش از ۲ درصدی امروز را به عنوان سناریوی اصلی در نظر گرفت.",
+    "published": "Sat, 19 Dec 2026 18:52:23 +0000",
+    "collected_at": "2026-12-19T22:33:50.421480+03:30",
+    "filter_market_score": 15,
+    "market_score": 20,
+    "market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "صعود",
+      "پیش‌بینی",
+      "پیش بینی",
+      "روند",
+      "سیگنال",
+      "افزایش",
+      "رشد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -4717,61 +4658,6 @@
     "duplicate_count": 1
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "تعطیلی های اجباری؛ صرفه جویی ۵ درصدی گاز در برابر خسارت ۱۰۰ میلیون دلاری",
-    "link": "https://www.khabaronline.ir/news/2315114/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C-%D8%B5%D8%B1%D9%81%D9%87-%D8%AC%D9%88%DB%8C%DB%8C-%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%DA%AF%D8%A7%D8%B2-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AE%D8%B3%D8%A7%D8%B1%D8%AA-%DB%B1%DB%B0%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
-    "summary": "تعطیلی های اجباری در ایران به یکی از راهکارهای تکراری دولت برای مدیریت ناترازی انرژی تبدیل شده اند؛ سیاستی که به گفته مدیرعامل شرکت ملی گاز، روزانه ۱۵ تا ۲۰ میلیون مترمکعب از مصرف گاز می کاهد، اما در برابر ناترازی ۴۰۰ میلیون مترمکعبی زمستان، تنها ۳.۷۵ تا ۵ درصد از کسری را پوشش می دهد. در سوی دیگر، برآوردهای بخش خصوصی از خسارت ۱۰۰ میلیون دلاری هر روز تعطیلی حکایت دارد؛ رقمی که در شرایط رکود اقتصادی، ضرورت بازنگری در این سیاست را پررنگ تر می کند.",
-    "published": "Wed, 16 Dec 2026 03:18:00 GMT",
-    "collected_at": "2026-12-16T08:03:01.884426+03:30",
-    "filter_market_score": 12,
-    "market_score": 18,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "رکود"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [
-      "رکود"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل اقتصادی",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "عملکرد چشمگیر بورس طی هفته های اخیر+ فیلم",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315555-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%DA%86%D8%B4%D9%85%DA%AF%DB%8C%D8%B1-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AE%DB%8C%D8%B1-%D9%81%DB%8C%D9%84%D9%85",
@@ -4810,114 +4696,6 @@
     "stock_matches": [
       "بورس"
     ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "مبلغ سود سهام عدالت ۱۴۰۵ مشخص شد؛ هر سهامدار احتمالا ۱.۵ میلیون تومان/ وراث هم در فهرست دریافت کنندگان قرار گرفتند",
-    "link": "https://www.khabaronline.ir/news/2315054/%D9%85%D8%A8%D9%84%D8%BA-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF-%D9%87%D8%B1-%D8%B3%D9%87%D8%A7%D9%85%D8%AF%D8%A7%D8%B1-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%D8%A7-%DB%B1-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
-    "summary": "ولی الله جعفری، معاون نظارت بر ناشران سازمان بورس، در تازه ترین اظهارات خود رقم قابل پرداخت به سهامداران عادی را حدود یک میلیون و ۵۰۰ هزار تومان اعلام کرده است. این برآورد در مقایسه با رقم قبلی که بین ۲ تا ۲.۵ میلیون تومان مطرح شده بود، کاهش محسوسی دارد.",
-    "published": "Tue, 15 Dec 2026 15:00:00 GMT",
-    "collected_at": "2026-12-16T08:03:01.884556+03:30",
-    "filter_market_score": 13,
-    "market_score": 17,
-    "market_matches": {
-      "stock": [
-        "سهام",
-        "بورس"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "سهام",
-      "بورس"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "تابناک",
-    "title": "تصاویر اسکناس های جدید یورو",
-    "link": "https://tabnak.ir/fa/news/4208601/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%A7%D8%B3%DA%A9%D9%86%D8%A7%D8%B3%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%DB%8C%D9%88%D8%B1%D9%88",
-    "summary": "اسکناس های جدید یورو با طراحی تازه، تصاویری از پرندگان مناطق مختلف اروپا را به نمایش خواهند گذاشت، اما هیچ چهره انسانی روی آن ها نقش نخواهد بست. این تصمیم پس از آن گرفته شد که مقام های بانکی، گزینۀ دیگری را که شامل تصاویر شخصیت های فرهنگی مانند لودویگ فان بتهوون، آهنگساز، و لئوناردو داوینچی، هنرمند، بود، رد کردند. این تصمیم در ادامۀ رویه ای اتخاذ شده است که هدف آن پرهیز از استفاده از تصاویر اشخاص یا نمادهایی است که ممکن است شائبۀ جانبداری از یک کشور خاص را ایجاد کنند. انتظار می رود اسکناس های جدید در سال ۲۰۳۰ یا ۲۰۳۱ وارد گردش شوند.",
-    "published": "Tue, 15 Dec 2026 20:59:00 +0000",
-    "collected_at": "2026-12-16T08:03:14.402430+03:30",
-    "filter_market_score": 12,
-    "market_score": 17,
-    "market_matches": {
-      "currency": [
-        "یورو"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "یورو"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "تصمیم"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "یورو"
-    ],
-    "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": true,
@@ -5152,6 +4930,58 @@
     "duplicate_count": 1
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "آمریکا، اسرائیل را مسلح کرد/ بمب های ۶۰ هزار پوندی در راه تل آویو",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315650-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%B1%D8%A7-%D9%85%D8%B3%D9%84%D8%AD-%DA%A9%D8%B1%D8%AF-%D8%A8%D9%85%D8%A8-%D9%87%D8%A7%DB%8C-%D9%87%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%86%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%AA%D9%84-%D8%A2%D9%88%DB%8C%D9%88",
+    "summary": "آمریکا با وجود مخالفت دموکرات های مجلس نمایندگان و سنا، با فروش حدود ۶ میلیارد دلار تسلیحات به اسرائیل موافقت کرد.",
+    "published": "Sat, 19 Dec 2026 16:20:23 +0000",
+    "collected_at": "2026-12-19T22:33:50.421715+03:30",
+    "filter_market_score": 11,
+    "market_score": 16,
+    "market_matches": {
+      "currency": [
+        "پوند",
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "پوند"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "پوند",
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "واریز سود سهام عدالت از امروز آغاز شد / سهامداران تا ۲ میلیون و ۵۸۰ هزار تومان می گیرند",
     "link": "https://www.khabaronline.ir/news/2315890/%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%A7%D8%B2-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF-%D8%B3%D9%87%D8%A7%D9%85%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
@@ -5252,13 +5082,13 @@
     "duplicate_count": 1
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "تعطیلی به امید رفع ناترازی؛ هزینه ۱۰۰ میلیون دلاری تعطیلی برای صرفه جویی ۲۰ میلیون مترمکعب گاز",
-    "link": "https://www.khabaronline.ir/news/2314310/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A8%D9%87-%D8%A7%D9%85%DB%8C%D8%AF-%D8%B1%D9%81%D8%B9-%D9%86%D8%A7%D8%AA%D8%B1%D8%A7%D8%B2%DB%8C-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%DB%B1%DB%B0%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C",
-    "summary": "تعطیلی های اجباری با هدف مدیریت ناترازی انرژی در ایران به سیاستی تکرارشونده تبدیل شده اند؛ سیاستی که برآوردها نشان می دهد روزانه ۱۵ تا ۲۰ میلیون مترمکعب از مصرف گاز می کاهد، اما در برابر ناترازی ۴۰۰ میلیون مترمکعبی زمستان، تنها حدود ۳.۷۵ تا ۵ درصد از کسری را پوشش می دهد. در مقابل، برآوردهای بخش خصوصی از خسارت ۱۰۰ میلیون دلاری هر روز تعطیلی حکایت دارد.",
-    "published": "Tue, 15 Dec 2026 10:31:00 GMT",
-    "collected_at": "2026-12-16T08:03:01.884682+03:30",
-    "filter_market_score": 11,
+    "source": "مشرق",
+    "title": "موافقت آمریکا با فروش ۶ میلیارد دلار تسلیحات به رژیم صهیونیستی",
+    "link": "https://www.mashreghnews.ir/news/1860588/%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%A7-%D9%81%D8%B1%D9%88%D8%B4-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA-%D8%A8%D9%87-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C",
+    "summary": "روزنامه واشنگتن پست نوشت دولت آمریکا با وجود مخالفت دموکرات های مجلس نمایندگان و سنا، با فروش حدود ۶ میلیارد دلار تسلیحات به رژیم صهیونیستی موافقت کرده است.",
+    "published": "Sat, 19 Dec 2026 16:22:00 GMT",
+    "collected_at": "2026-12-19T22:34:20.908425+03:30",
+    "filter_market_score": 10,
     "market_score": 16,
     "market_matches": {
       "currency": [
@@ -5295,64 +5125,6 @@
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "پیش بینی یک کارشناس درباره قیمت خودرو در ماه های آینده/ تصویب تعرفه های جدید می تواند قیمت خودروهای وارداتی را ۵۰ درصد گران کند",
-    "link": "https://www.khabaronline.ir/news/2315043/%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%DB%8C%DA%A9-%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%D9%85%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8",
-    "summary": "یک کارشناس خودرو گفت: قیمت خودروهای پرتیراژ در کارخانه به طور مجدد افزایش پیدا کرده و بازار هنوز، واکنش خیلی خاصی به این موضوع نشان نداده است و باید دید که چه مقدار خودرو می تواند به بازار عرضه شود؛ به طوری که اگر خودروی زیادی به بازار عرضه نشود و فاصله بین تولید و عرضه وجود داشته باشد و اگر شرایط قیمت دلار در هفته آینده ثابت بماند و یا حتی افزایش پیدا کند به نظر می رسد که خودروهای داخلی نیز افزایش قیمت خواهند داشت.",
-    "published": "Tue, 15 Dec 2026 12:00:00 GMT",
-    "collected_at": "2026-12-16T08:03:01.884632+03:30",
-    "filter_market_score": 11,
-    "market_score": 16,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "واردات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "پیش‌بینی",
-      "پیش بینی",
-      "قیمت",
-      "تصویب",
-      "افزایش",
-      "عرضه"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [
-      "واردات"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
@@ -5703,6 +5475,60 @@
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "افزایش نجومی حق بیمه عبور کشتی ها از تنگه هرمز",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315625-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%D8%AC%D9%88%D9%85%DB%8C-%D8%AD%D9%82-%D8%A8%DB%8C%D9%85%D9%87-%D8%B9%D8%A8%D9%88%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2",
+    "summary": "روزنامه واشنگتن پست گزارش داد حق بیمه عبور کشتی ها از تنگه هرمز به ۶ تا ۱۰ میلیون دلار برای هر سفر رسیده است.",
+    "published": "Sat, 19 Dec 2026 15:30:28 +0000",
+    "collected_at": "2026-12-19T22:33:50.421843+03:30",
+    "filter_market_score": 8,
+    "market_score": 16,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [
+      "تنگه هرمز"
+    ],
+    "signal_matches": [
+      "افزایش",
+      "گزارش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "تنگه هرمز"
+    ],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
@@ -6120,6 +5946,55 @@
     "duplicate_count": 1
   },
   {
+    "source": "ایسنا",
+    "title": "توافق نامه همکاری اقتصادی استان اردبیل با کشور اوگاندا امضا شد",
+    "link": "https://www.isna.ir/news/1405092819644/%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%86%D8%A7%D9%85%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84-%D8%A8%D8%A7-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D9%88%DA%AF%D8%A7%D9%86%D8%AF%D8%A7-%D8%A7%D9%85%D8%B6%D8%A7-%D8%B4%D8%AF",
+    "summary": "با حضور استاندار اردبیل و در راستای توسعه دیپلماسی اقتصادی، توافق نامه همکاری اقتصادی بین شرکت ماشین سازی اردبیل از شرکت های مستقر در مرکز رشد گیاهان دارویی جهاددانشگاهی استان اردبیل در زمینه تولید ماشین آلات دارویی و غذایی به ارزش ۵۰ میلیون دلار با کاردار اوگاندا در جمهوری اسلامی ایران امضا شد.",
+    "published": "Sat, 19 Dec 2026 17:57:07 GMT",
+    "collected_at": "2026-12-19T22:33:26.903201+03:30",
+    "filter_market_score": 7,
+    "market_score": 12,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "توافق",
+      "رشد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
     "source": "مهر",
     "title": "کشف ۷ دستگاه استخراج ارز دیجیتال قاچاق در قروه",
     "link": "https://www.mehrnews.com/news/7045448/%DA%A9%D8%B4%D9%81-%DB%B7-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%A7%D8%B1%D8%B2-%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-%D9%82%D8%A7%DA%86%D8%A7%D9%82-%D8%AF%D8%B1-%D9%82%D8%B1%D9%88%D9%87",
@@ -6158,6 +6033,54 @@
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "ژاپن به زلنسکی کمک میلیاردی کرد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315640-%DA%98%D8%A7%D9%BE%D9%86-%D8%A8%D9%87-%D8%B2%D9%84%D9%86%D8%B3%DA%A9%DB%8C-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%DA%A9%D8%B1%D8%AF",
+    "summary": "رئیس جمهور اوکراین اعلام کرد که ژاپن تصمیم گرفته ۳.۵ میلیارد دلار دیگر کمک مالی در اختیار اوکراین قرار دهد.",
+    "published": "Sat, 19 Dec 2026 16:05:05 +0000",
+    "collected_at": "2026-12-19T22:33:50.421740+03:30",
+    "filter_market_score": 6,
+    "market_score": 11,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "تصمیم"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
@@ -6540,23 +6463,23 @@
     "duplicate_count": 1
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "فکور صنعت برنده مناقصه احداث خطوط تولید ورق های الکتریکی فولاد مبارکه شد",
-    "link": "https://www.khabaronline.ir/news/2315201/%D9%81%DA%A9%D9%88%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A8%D8%B1%D9%86%D8%AF%D9%87-%D9%85%D9%86%D8%A7%D9%82%D8%B5%D9%87-%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB-%D8%AE%D8%B7%D9%88%D8%B7-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D9%88%D8%B1%D9%82-%D9%87%D8%A7%DB%8C-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF",
-    "summary": "با اجرای پروژه ۴۰۶ میلیون دلاری تولید ورق های الکتریکی سیلیکونی، ایران برای نخستین بار به جمع تولیدکنندگان محصولات GO و NGO می پیوندد؛ محصولاتی راهبردی که در ساخت ترانسفورماتورها، موتورهای الکتریکی و تجهیزات صنعتی کاربرد دارند.",
-    "published": "Tue, 15 Dec 2026 15:02:22 GMT",
-    "collected_at": "2026-12-16T08:03:01.884546+03:30",
-    "filter_market_score": 5,
-    "market_score": 9,
+    "source": "مشرق",
+    "title": "افشاگری پس از ۳۰ سال؛ چرا سرود ملی را نخواندیم؟",
+    "link": "https://www.mashreghnews.ir/news/1860486/%D8%A7%D9%81%D8%B4%D8%A7%DA%AF%D8%B1%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%DB%B3%DB%B0-%D8%B3%D8%A7%D9%84-%DA%86%D8%B1%D8%A7-%D8%B3%D8%B1%D9%88%D8%AF-%D9%85%D9%84%DB%8C-%D8%B1%D8%A7-%D9%86%D8%AE%D9%88%D8%A7%D9%86%D8%AF%DB%8C%D9%85",
+    "summary": "مارسل دسایی پس از ۳۰ سال، اتهام های سیاسی و جنجال های شکل گرفته پیرامون نخواندن سرود ملی فرانسه در یورو ۱۹۹۶ را رد کرد و دلیل سکوت بازیکنان این تیم را توضیح داد.",
+    "published": "Sat, 19 Dec 2026 17:07:00 GMT",
+    "collected_at": "2026-12-19T22:34:20.908371+03:30",
+    "filter_market_score": 4,
+    "market_score": 8,
     "market_matches": {
       "currency": [
-        "دلار"
+        "یورو"
       ]
     },
     "title_market_matches": {},
     "summary_market_matches": {
       "currency": [
-        "دلار"
+        "یورو"
       ]
     },
     "full_text_market_matches": {},
@@ -6565,11 +6488,11 @@
     "signal_matches": [],
     "filter_reason": "relevant_market_news",
     "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 5,
+    "priority": "low",
+    "filter_score_bonus": 4,
     "gold_matches": [],
     "currency_matches": [
-      "دلار"
+      "یورو"
     ],
     "stock_matches": [],
     "high_impact_matches": [],
@@ -6810,23 +6733,23 @@
     "duplicate_count": 1
   },
   {
-    "source": "مهر",
-    "title": "کشف ۳۲ دستگاه ماینر غیرمجاز در گنبدکاووس",
-    "link": "https://www.mehrnews.com/news/7044050/%DA%A9%D8%B4%D9%81-%DB%B3%DB%B2-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%85%D8%A7%DB%8C%D9%86%D8%B1-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%AF%D8%B1-%DA%AF%D9%86%D8%A8%D8%AF%DA%A9%D8%A7%D9%88%D9%88%D8%B3",
-    "summary": "گنبدکاووس- فرمانده انتظامی گنبدکاووس از کشف ۳۲ دستگاه استخراج ارز دیجیتال غیرمجاز به ارزش ۶۰ میلیارد ریال در جریان بازرسی از چهار واحد مسکونی و یک مزرعه استخراج رمزارز خبر داد.",
-    "published": "Wed, 16 Dec 2026 04:15:00 GMT",
-    "collected_at": "2026-12-16T08:02:42.864458+03:30",
+    "source": "تابناک",
+    "title": "بازی AFC با مجوز پرسپولیس؛ تاج در دو سوی ماجرا چه می کند؟",
+    "link": "https://tabnak.ir/fa/news/4209312/%D8%A8%D8%A7%D8%B2%DB%8C-afc-%D8%A8%D8%A7-%D9%85%D8%AC%D9%88%D8%B2-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7%D8%AC-%D8%AF%D8%B1-%D8%AF%D9%88-%D8%B3%D9%88%DB%8C-%D9%85%D8%A7%D8%AC%D8%B1%D8%A7-%DA%86%D9%87-%D9%85%DB%8C%DA%A9%D9%86%D8%AF",
+    "summary": "در شرایطی که مهدی تاج هم زمان رئیس فدراسیون ایران و نایب رئیس AFC است، لغو مجوز حرفه ای پرسپولیس به دلیل شکایتی که این باشگاه برای وصول مطالبات چند میلیون دلاری خود از این کنفدراسیون فراتر از یک پرونده باشگاهی اهمیت پیدا می کند.",
+    "published": "Sat, 19 Dec 2026 16:04:12 +0000",
+    "collected_at": "2026-12-19T22:34:08.306753+03:30",
     "filter_market_score": 4,
-    "market_score": 8,
+    "market_score": 6,
     "market_matches": {
       "currency": [
-        "ارز"
+        "دلار"
       ]
     },
     "title_market_matches": {},
     "summary_market_matches": {
       "currency": [
-        "ارز"
+        "دلار"
       ]
     },
     "full_text_market_matches": {},
@@ -6839,16 +6762,15 @@
     "filter_score_bonus": 4,
     "gold_matches": [],
     "currency_matches": [
-      "ارز"
+      "دلار"
     ],
     "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
-    "has_numeric_evidence": true,
+    "has_numeric_evidence": false,
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true,
