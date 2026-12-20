@@ -62510,5 +62510,101 @@
     "group_message_id": 4801,
     "fully_published": true,
     "last_checked_at": "2026-12-20T11:05:46.402355+00:00"
+  },
+  "33dfa630d7f8c30ec6b1a60b0a5742b2fbce8538fa4efa6fd8faf762e0b17ab0": {
+    "title": "خالی فروشی؛ چالش جدی بازار آنلاین طلای کشور",
+    "source": "مهر",
+    "link": "https://www.mehrnews.com/news/7049155/%D8%AE%D8%A7%D9%84%DB%8C-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%DA%86%D8%A7%D9%84%D8%B4-%D8%AC%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
+    "telegram_message_ids": [
+      5050
+    ],
+    "eitaa_message_ids": [
+      188282306
+    ],
+    "group_message_ids": [
+      4814
+    ],
+    "content_hash": "c88a112198cca8cc74a4009cea3330644d3ae5b54bfdeaaf653b9f20e602dd78",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-20T16:04:48.548808+00:00",
+    "telegram_message_id": 5050,
+    "eitaa_last_sent_at": "2026-12-20T16:04:50.330153+00:00",
+    "eitaa_message_id": 188282306,
+    "group_last_sent_at": "2026-12-20T16:04:52.201127+00:00",
+    "group_message_id": 4814,
+    "fully_published": true,
+    "last_checked_at": "2026-12-20T16:04:52.299558+00:00"
+  },
+  "642b5e29b4c01f18dd2338a435f065727d76a0954fe02f990de2fb3dfef6b450": {
+    "title": "همتی: بازار ارز رها نشده است/ تثبیت دستوری نرخ ارز راهکار مدیریت بازار نیست",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2317149/%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%B1%D9%87%D8%A7-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA-%D8%AA%D8%AB%D8%A8%DB%8C%D8%AA-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%DB%8C-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA",
+    "telegram_message_ids": [
+      5051
+    ],
+    "eitaa_message_ids": [
+      188282319
+    ],
+    "group_message_ids": [
+      4815
+    ],
+    "content_hash": "56b519b022f56378db79240af219c6b1b8afbc00d51aabe642655002470e298c",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-20T16:04:54.296209+00:00",
+    "telegram_message_id": 5051,
+    "eitaa_last_sent_at": "2026-12-20T16:04:56.030301+00:00",
+    "eitaa_message_id": 188282319,
+    "group_last_sent_at": "2026-12-20T16:04:57.932118+00:00",
+    "group_message_id": 4815,
+    "fully_published": true,
+    "last_checked_at": "2026-12-20T16:04:58.030144+00:00"
+  },
+  "ff42f19632d2f7391fef2e7a2d7000c028f18d52d18db7ebbdc826f8922dbb0b": {
+    "title": "همتی: تأمین ارز دارو ۲۵ درصد افزایش یافت",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4209558/%D9%87%D9%85%D8%AA%DB%8C-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%A7%D8%B1%D8%B2-%D8%AF%D8%A7%D8%B1%D9%88-%DB%B2%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA",
+    "telegram_message_ids": [
+      5052
+    ],
+    "eitaa_message_ids": [
+      188282333
+    ],
+    "group_message_ids": [
+      4816
+    ],
+    "content_hash": "691333189ab6a9225d1299688a8a22bf61a6dd48982c1fe2091302a30dfc6387",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-20T16:04:59.966291+00:00",
+    "telegram_message_id": 5052,
+    "eitaa_last_sent_at": "2026-12-20T16:05:01.461620+00:00",
+    "eitaa_message_id": 188282333,
+    "group_last_sent_at": "2026-12-20T16:05:03.320181+00:00",
+    "group_message_id": 4816,
+    "fully_published": true,
+    "last_checked_at": "2026-12-20T16:05:03.417960+00:00"
+  },
+  "ba910cb53401bcf76463c22354aebcb0487b452626803306a7237eb6385f9a20": {
+    "title": "قیمت طلا و سکه امروز ۲۹ آذر ۱۴۰۵؛ طلای ۱۸ عیار به ۲۴ میلیون و ۷۹۵ هزار تومان رسید",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4209542/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A8%D9%87-%DB%B2%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88-%DB%B7%DB%B9%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B1%D8%B3%DB%8C%D8%AF",
+    "telegram_message_ids": [
+      5053
+    ],
+    "eitaa_message_ids": [
+      188282352
+    ],
+    "group_message_ids": [
+      4817
+    ],
+    "content_hash": "5e91c0b37e2fa3c1d9a9e5c183a20e8dc63a0195b51be8cfde9668eb9921cd0f",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-20T16:05:05.404923+00:00",
+    "telegram_message_id": 5053,
+    "eitaa_last_sent_at": "2026-12-20T16:05:06.296887+00:00",
+    "eitaa_message_id": 188282352,
+    "group_last_sent_at": "2026-12-20T16:05:08.122493+00:00",
+    "group_message_id": 4817,
+    "fully_published": true,
+    "last_checked_at": "2026-12-20T16:05:08.220810+00:00"
   }
 }
