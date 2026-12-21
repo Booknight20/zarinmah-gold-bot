@@ -807,6 +807,81 @@
     "telegram_preview": "📰 قیمت طلا و سکه امروز ۲۹ آذر ۱۴۰۵؛ طلای ۱۸ عیار به ۲۴ میلیون و ۷۹۵ هزار تومان رسید\n\nبازار طلا و سکه در آخرین معاملات امروز، یکشنبه ۲۹ آذر ۱۴۰۵، با ثبت قیمت ۲۴ میلیون و ۷۹۵ هزار و ۷۰۰ تومان برای هر گرم طلای ۱۸ عیار دنبال شد.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209542/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A8%D9%87-%DB%B2%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88-%DB%B7%DB%B9%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B1%D8%B3%DB%8C%D8%AF"
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "همتی: ثبات نسبی و حتی کاهشی در بازار ارز و سکه ایجاد شده است",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316087-%D9%87%D9%85%D8%AA%DB%8C-%D8%AB%D8%A8%D8%A7%D8%AA-%D9%86%D8%B3%D8%A8%DB%8C-%D8%AD%D8%AA%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%B3%DA%A9%D9%87-%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+    "summary": "رئیس کل بانک مرکزی در یادداشتی نوشت: ثبات نسبی و حتی کاهشی در بازار ارز و سکه ایجاد شده است.",
+    "published": "Mon, 21 Dec 2026 15:15:18 +0000",
+    "collected_at": "2026-12-21T21:34:18.583840+03:30",
+    "filter_market_score": 19,
+    "market_score": 35,
+    "market_matches": {
+      "gold": [
+        "سکه"
+      ],
+      "currency": [
+        "بازار ارز",
+        "ارز"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "سکه"
+      ],
+      "currency": [
+        "بازار ارز",
+        "ارز"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "سکه"
+      ],
+      "currency": [
+        "بازار ارز",
+        "ارز"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "بانک مرکزی"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "کاهش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "سکه"
+    ],
+    "currency_matches": [
+      "بازار ارز",
+      "ارز"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "بانک مرکزی"
+    ],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 2,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "نشانه اطلاعات کاربردی بازار",
+      "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "رئیس کل بانک مرکزی در یادداشتی نوشت: ثبات نسبی و حتی کاهشی در بازار ارز و سکه ایجاد شده است.",
+    "telegram_preview": "📰 همتی: ثبات نسبی و حتی کاهشی در بازار ارز و سکه ایجاد شده است\n\nرئیس کل بانک مرکزی در یادداشتی نوشت: ثبات نسبی و حتی کاهشی در بازار ارز و سکه ایجاد شده است.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316087-%D9%87%D9%85%D8%AA%DB%8C-%D8%AB%D8%A8%D8%A7%D8%AA-%D9%86%D8%B3%D8%A8%DB%8C-%D8%AD%D8%AA%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%B3%DA%A9%D9%87-%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA"
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "پاسخ همتی به ادعاها درباره رها شدن بازار ارز/ کنترل بازار به معنای تثبیت دستوری نرخ دلار نیست",
     "link": "https://www.khabaronline.ir/news/2317110/%D9%BE%D8%A7%D8%B3%D8%AE-%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D9%87-%D8%A7%D8%AF%D8%B9%D8%A7%D9%87%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B1%D9%87%D8%A7-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A8%D9%87",
@@ -1220,73 +1295,6 @@
     "duplicate_count": 1,
     "full_text": "قیمت طلا در بازار تهران ۲۸ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۳۹۱ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۹ میلیون و ۹۹۰ هزار تومان رسید.",
     "telegram_preview": "📰 قیمت طلا ظهر امروز ۲۸ آذر ۱۴۰۵ در بازار/ طلای ۱۸عیار ۲۵ میلیون و ۳۹۱ هزار تومان شد + جدول\n\nقیمت طلا در بازار تهران ۲۸ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۳۹۱ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۹ میلیون و ۹۹۰ هزار تومان رسید.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2316565/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8%D8%B9%DB%8C%D8%A7%D8%B1-%DB%B2%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86"
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت طلا امروز ۲۷ آذر ۱۴۰۵ در بازار/ طلای ۱۸عیار ۲۵ میلیون و ۶۸ هزار تومان قیمت خورد + جدول",
-    "link": "https://www.khabaronline.ir/news/2316104/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8%D8%B9%DB%8C%D8%A7%D8%B1-%DB%B2%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88",
-    "summary": "قیمت طلا در بازار تهران ۲۷ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۶۸ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۵۹۰ هزار تومان رسید.",
-    "published": "Fri, 18 Dec 2026 04:55:00 GMT",
-    "collected_at": "2026-12-18T12:51:59.306991+03:30",
-    "filter_market_score": 32,
-    "market_score": 32,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار",
-        "مثقال طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار",
-      "مثقال طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت طلا در بازار تهران ۲۷ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۶۸ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۵۹۰ هزار تومان رسید.",
-    "telegram_preview": "📰 قیمت طلا امروز ۲۷ آذر ۱۴۰۵ در بازار/ طلای ۱۸عیار ۲۵ میلیون و ۶۸ هزار تومان قیمت خورد + جدول\n\nقیمت طلا در بازار تهران ۲۷ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۶۸ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۵۹۰ هزار تومان رسید.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2316104/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8%D8%B9%DB%8C%D8%A7%D8%B1-%DB%B2%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88"
   },
   {
     "source": "دنیای اقتصاد",
@@ -2188,70 +2196,6 @@
     "duplicate_count": 1,
     "full_text": "قیمت دلار، یورو و سایر ارزها ۲۸ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۹۰ هزار و ۳۰۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۲ هزار و ۵۲۰ تومان فروخته شد.",
     "telegram_preview": "📰 قیمت دلار، یورو و انواع ارزها ظهر امروز ۲۸ آذر ۱۴۰۵ در بازار/ دلار روی قیمت ۲۹۰ هزار و ۳۰۰ تومان ایستاد + جدول\n\nقیمت دلار، یورو و سایر ارزها ۲۸ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۹۰ هزار و ۳۰۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۲ هزار و ۵۲۰ تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2316583/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1"
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت یورو، دلار و انواع ارزها امروز ۲۷ آذر ۱۴۰۵ در بازار/ یورو به قیمت ۳۱۰ هزار و ۴۲۰ تومان فروش رفت + جدول",
-    "link": "https://www.khabaronline.ir/news/2316109/%D9%82%DB%8C%D9%85%D8%AA-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D9%84%D8%A7%D8%B1-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88",
-    "summary": "قیمت دلار، یورو و سایر ارزها ۲۷ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۶ هزار و ۵۰۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۰ هزار و ۴۲۰ تومان فروخته شد.",
-    "published": "Fri, 18 Dec 2026 05:40:00 GMT",
-    "collected_at": "2026-12-18T12:51:59.306977+03:30",
-    "filter_market_score": 26,
-    "market_score": 30,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "ارز",
-      "یورو"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت دلار، یورو و سایر ارزها ۲۷ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۶ هزار و ۵۰۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۰ هزار و ۴۲۰ تومان فروخته شد.",
-    "telegram_preview": "📰 قیمت یورو، دلار و انواع ارزها امروز ۲۷ آذر ۱۴۰۵ در بازار/ یورو به قیمت ۳۱۰ هزار و ۴۲۰ تومان فروش رفت + جدول\n\nقیمت دلار، یورو و سایر ارزها ۲۷ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۶ هزار و ۵۰۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۰ هزار و ۴۲۰ تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2316109/%D9%82%DB%8C%D9%85%D8%AA-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D9%84%D8%A7%D8%B1-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88"
   },
   {
     "source": "خبرآنلاین اقتصادی",
@@ -3451,69 +3395,6 @@
     "telegram_preview": "📰 قیمت سکه ظهر امروز ۲۸ آذر ۱۴۰۵ در بازار/ ربع سکه به قیمت ۷۲ میلیون و ۲۰۰ هزار تومان فروش رفت+ جدول\n\nقیمت سکه در بازار تهران ۲۸ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۶ میلیون و ۲۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۲ میلیون و ۲۰۰ هزار تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2316574/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DB%B7%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86"
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت سکه امروز ۲۷ آذر ۱۴۰۵ در بازار/ ربع سکه به قیمت ۷۱ میلیون و ۷۰۰ هزار تومان رسید + جدول",
-    "link": "https://www.khabaronline.ir/news/2316106/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DB%B7%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
-    "summary": "قیمت سکه در بازار تهران ۲۷ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۳ میلیون و ۶۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۱ میلیون و ۷۰۰ هزار تومان فروخته شد.",
-    "published": "Fri, 18 Dec 2026 05:55:00 GMT",
-    "collected_at": "2026-12-18T12:51:59.306962+03:30",
-    "filter_market_score": 15,
-    "market_score": 26,
-    "market_matches": {
-      "gold": [
-        "سکه",
-        "ربع سکه",
-        "سکه امامی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "سکه",
-        "ربع سکه"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "سکه",
-        "سکه امامی",
-        "ربع سکه"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "سکه",
-      "ربع سکه",
-      "سکه امامی"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت سکه در بازار تهران ۲۷ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۳ میلیون و ۶۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۱ میلیون و ۷۰۰ هزار تومان فروخته شد.",
-    "telegram_preview": "📰 قیمت سکه امروز ۲۷ آذر ۱۴۰۵ در بازار/ ربع سکه به قیمت ۷۱ میلیون و ۷۰۰ هزار تومان رسید + جدول\n\nقیمت سکه در بازار تهران ۲۷ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۳ میلیون و ۶۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۱ میلیون و ۷۰۰ هزار تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2316106/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B7-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DB%B7%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86"
-  },
-  {
     "source": "مهر",
     "title": "تداوم فعالیت بورس در تعطیلات؛ دامنه نوسان سهام از فردا ۵ درصدی می شود",
     "link": "https://www.mehrnews.com/news/7049746/%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%D8%AF%D8%A7%D9%85%D9%86%D9%87-%D9%86%D9%88%D8%B3%D8%A7%D9%86-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C",
@@ -3573,6 +3454,69 @@
     "duplicate_count": 1,
     "full_text": "با افزایش دامنه نوسان معاملات سهام به مثبت و منفی ۵ درصد از سه شنبه اول دی ماه ۱۴۰۵، بورس های چهارگانه کشور فعالیت خود را طبق روال عادی ادامه می دهند.",
     "telegram_preview": "📰 تداوم فعالیت بورس در تعطیلات؛ دامنه نوسان سهام از فردا ۵ درصدی می شود\n\nبا افزایش دامنه نوسان معاملات سهام به مثبت و منفی ۵ درصد از سه شنبه اول دی ماه ۱۴۰۵، بورس های چهارگانه کشور فعالیت خود را طبق روال عادی ادامه می دهند.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7049746/%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%D8%AF%D8%A7%D9%85%D9%86%D9%87-%D9%86%D9%88%D8%B3%D8%A7%D9%86-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C"
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "تغییر چهره بورس در شب یلدا/ بازار سرمایه از منفی سنگین فاصله گرفت +فیلم",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316099-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%DA%86%D9%87%D8%B1%D9%87-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A7%D8%B2-%D9%85%D9%86%D9%81%DB%8C-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%81%D8%A7%D8%B5%D9%84%D9%87-%DA%AF%D8%B1%D9%81%D8%AA-%D9%81%DB%8C%D9%84%D9%85",
+    "summary": "بورس تهران در ۳۰ آذر، پس از افت بیش از ۱.۸ درصدی در آغاز معاملات، بخش عمده زیان را جبران کرد و با ورود بیش از ۵ همت پول حقیقی به کار خود پایان داد؛ چرخشی حدود ۱۷ همتی نسبت به خروج نزدیک به ۱۲ همت روز قبل، در حالی که ارزش معاملات خرد به ۸۲.۵ همت رسید.",
+    "published": "Mon, 21 Dec 2026 15:39:14 +0000",
+    "collected_at": "2026-12-21T21:34:18.583818+03:30",
+    "filter_market_score": 23,
+    "market_score": 25,
+    "market_matches": {
+      "stock": [
+        "بورس",
+        "بازار سرمایه",
+        "ارزش معاملات"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس",
+        "بازار سرمایه"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس",
+        "ارزش معاملات"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "تغییر",
+      "افت",
+      "معاملات"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس",
+      "بازار سرمایه",
+      "ارزش معاملات"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "بورس تهران در ۳۰ آذر، پس از افت بیش از ۱.۸ درصدی در آغاز معاملات، بخش عمده زیان را جبران کرد و با ورود بیش از ۵ همت پول حقیقی به کار خود پایان داد؛ چرخشی حدود ۱۷ همتی نسبت به خروج نزدیک به ۱۲ همت روز قبل، در حالی که ارزش معاملات خرد به ۸۲.۵ همت رسید.",
+    "telegram_preview": "📰 تغییر چهره بورس در شب یلدا/ بازار سرمایه از منفی سنگین فاصله گرفت +فیلم\n\nبورس تهران در ۳۰ آذر، پس از افت بیش از ۱.۸ درصدی در آغاز معاملات، بخش عمده زیان را جبران کرد و با ورود بیش از ۵ همت پول حقیقی به کار خود پایان داد؛ چرخشی حدود ۱۷ همتی نسبت به خروج نزدیک به ۱۲ همت روز قبل، در حالی که ارزش معاملات خرد به ۸۲.۵ همت رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316099-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%DA%86%D9%87%D8%B1%D9%87-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A7%D8%B2-%D9%85%D9%86%D9%81%DB%8C-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%81%D8%A7%D8%B5%D9%84%D9%87-%DA%AF%D8%B1%D9%81%D8%AA-%D9%81%DB%8C%D9%84%D9%85"
   },
   {
     "source": "دنیای اقتصاد",
@@ -4038,71 +3982,6 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
-    "title": "افزایش قیمت طلا دوام نیاورد / قیمت طلا در بازارهای جهانی امروز ۲۷ آذر ۱۴۰۵",
-    "link": "https://www.khabaronline.ir/news/2316178/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D9%88%D8%A7%D9%85-%D9%86%DB%8C%D8%A7%D9%88%D8%B1%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2",
-    "summary": "قیمت طلا در معاملات روز جمعه بازار جهانی، کاهش یافت و تحت تاثیر تقویت انتظارات درباره افزایش بیشتر نرخ بهره آمریکا در مسیر ثبت دومین افت هفتگی متوالی قرار گرفت.",
-    "published": "Fri, 18 Dec 2026 07:31:00 GMT",
-    "collected_at": "2026-12-18T12:51:59.306930+03:30",
-    "filter_market_score": 17,
-    "market_score": 24,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "نرخ بهره"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "کاهش",
-      "افت",
-      "نرخ",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "نرخ بهره"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت طلا در معاملات روز جمعه بازار جهانی، کاهش یافت و تحت تاثیر تقویت انتظارات درباره افزایش بیشتر نرخ بهره آمریکا در مسیر ثبت دومین افت هفتگی متوالی قرار گرفت.",
-    "telegram_preview": "📰 افزایش قیمت طلا دوام نیاورد / قیمت طلا در بازارهای جهانی امروز ۲۷ آذر ۱۴۰۵\n\nقیمت طلا در معاملات روز جمعه بازار جهانی، کاهش یافت و تحت تاثیر تقویت انتظارات درباره افزایش بیشتر نرخ بهره آمریکا در مسیر ثبت دومین افت هفتگی متوالی قرار گرفت.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2316178/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D9%88%D8%A7%D9%85-%D9%86%DB%8C%D8%A7%D9%88%D8%B1%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2"
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
     "title": "بورس سبزپوش شد/ شاخص کل به ۱۰.۶ میلیون واحد رسید",
     "link": "https://www.khabaronline.ir/news/2316523/%D8%A8%D9%88%D8%B1%D8%B3-%D8%B3%D8%A8%D8%B2%D9%BE%D9%88%D8%B4-%D8%B4%D8%AF-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D8%A8%D9%87-%DB%B1%DB%B0-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B1%D8%B3%DB%8C%D8%AF",
     "summary": "شاخص کل بورس با افزایش ۲۲۴ هزار و ۶۵۳ واحدی به ارتفاع ۱۰ میلیون و ۶۰۳ هزار و ۱۶۱ واحد رسیده است.",
@@ -4539,70 +4418,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "رکوردشکنی پاییزی بورس",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4315381-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3",
-    "summary": "دنیای اقتصاد: معاملات بورس تهران در هفته گذشته با افزایش تحرک معامله گران و تداوم ورود پول همراه شد. رکوردشکنی ارزش معاملات خرد، ورود قابل توجه پول سرمایه گذاران حقیقی و رشد متوالی نماگرهای سهامی، از تقویت تقاضا در بازار حکایت داشت.",
-    "published": "Fri, 18 Dec 2026 14:03:54 +0000",
-    "collected_at": "2026-12-18T19:26:25.821040+03:30",
-    "filter_market_score": 21,
-    "market_score": 22,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "ارزش معاملات",
-        "سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "ارزش معاملات",
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "رشد",
-      "معاملات",
-      "تقاضا",
-      "ورود پول"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "ارزش معاملات",
-      "سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "دنیای اقتصاد: معاملات بورس تهران در هفته گذشته با افزایش تحرک معامله گران و تداوم ورود پول همراه شد. رکوردشکنی ارزش معاملات خرد، ورود قابل توجه پول سرمایه گذاران حقیقی و رشد متوالی نماگرهای سهامی، از تقویت تقاضا در بازار حکایت داشت.",
-    "telegram_preview": "📰 رکوردشکنی پاییزی بورس\n\nدنیای اقتصاد: معاملات بورس تهران در هفته گذشته با افزایش تحرک معامله گران و تداوم ورود پول همراه شد. رکوردشکنی ارزش معاملات خرد، ورود قابل توجه پول سرمایه گذاران حقیقی و رشد متوالی نماگرهای سهامی، از تقویت تقاضا در بازار حکایت داشت.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4315381-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3"
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "سیگنال اصلاح بورس؟",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4315792-%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%A8%D9%88%D8%B1%D8%B3",
     "summary": "دنیای اقتصاد: بورس تهران معاملات امروز را در فضایی مثبت آغاز کرد، اما در ادامه با افزایش عرضه ها، شاخص ها به مدار نزولی بازگشتند. شاخص کل در میانه معاملات با افت یک درصدی ، دو کانال را از دست داد و به محدوده ۱۰ میلیون و ۴۹۶ هزار واحد رسید.",
@@ -4916,6 +4731,68 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت سکه ظهر امروز ۳۰ آذر ۱۴۰۵ در بازار/ سکه تا قیمت ۲۴۸ میلیون و ۷۰۰ هزار تومان پایین آمد + جدول",
+    "link": "https://www.khabaronline.ir/news/2317446/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%D8%AA%D8%A7-%D9%82%DB%8C%D9%85%D8%AA-%DB%B2%DB%B4%DB%B8-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
+    "summary": "قیمت سکه در بازار تهران ۳۰ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۴۸ میلیون و ۷۰۰ هزار تومان فروش رفت. نیم سکه به قیمت ۱۲۹ میلیون و ۴۰۰ هزار تومان فروخته شد.",
+    "published": "Mon, 21 Dec 2026 09:31:00 GMT",
+    "collected_at": "2026-12-21T21:34:26.169483+03:30",
+    "filter_market_score": 9,
+    "market_score": 22,
+    "market_matches": {
+      "gold": [
+        "سکه",
+        "سکه امامی",
+        "نیم سکه"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "سکه"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "سکه",
+        "سکه امامی",
+        "نیم سکه"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "سکه",
+      "سکه امامی",
+      "نیم سکه"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "قیمت سکه در بازار تهران ۳۰ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۴۸ میلیون و ۷۰۰ هزار تومان فروش رفت. نیم سکه به قیمت ۱۲۹ میلیون و ۴۰۰ هزار تومان فروخته شد.",
+    "telegram_preview": "📰 قیمت سکه ظهر امروز ۳۰ آذر ۱۴۰۵ در بازار/ سکه تا قیمت ۲۴۸ میلیون و ۷۰۰ هزار تومان پایین آمد + جدول\n\nقیمت سکه در بازار تهران ۳۰ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۴۸ میلیون و ۷۰۰ هزار تومان فروش رفت. نیم سکه به قیمت ۱۲۹ میلیون و ۴۰۰ هزار تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2317446/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%D8%AA%D8%A7-%D9%82%DB%8C%D9%85%D8%AA-%DB%B2%DB%B4%DB%B8-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86"
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
     "title": "قیمت سکه امروز ۲۸ آذر ۱۴۰۵ در زمان بسته شدن بازار/ سکه به قیمت ۲۵۱ میلیون و ۲۰۰ هزار تومان رسید + جدول",
     "link": "https://www.khabaronline.ir/news/2316830/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA",
     "summary": "قیمت سکه در بازار تهران ۲۸ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۱ میلیون و ۲۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۱ میلیون و ۳۰۰ هزار تومان فروخته شد.",
@@ -5216,65 +5093,6 @@
     "duplicate_count": 1,
     "full_text": "پیش بینی بورس فردا 29 آذرماه همچنان مثبت است و احتمال افزایش شاخص ها بیشتر به نظر می رسد؛ با این تفاوت که نباید انتظار تکرار رشد بیش از ۲ درصدی امروز را به عنوان سناریوی اصلی در نظر گرفت.",
     "telegram_preview": "📰 پیش بینی بورس فردا یکشنبه ۲۹ آذر ۱۴۰۵/ سیگنال های مثبت از تداوم روند صعودی\n\nپیش بینی بورس فردا 29 آذرماه همچنان مثبت است و احتمال افزایش شاخص ها بیشتر به نظر می رسد؛ با این تفاوت که نباید انتظار تکرار رشد بیش از ۲ درصدی امروز را به عنوان سناریوی اصلی در نظر گرفت.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315693-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84-%D9%87%D8%A7%DB%8C-%D9%85%D8%AB%D8%A8%D8%AA-%D8%A7%D8%B2-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%B1%D9%88%D9%86%D8%AF-%D8%B5%D8%B9%D9%88%D8%AF%DB%8C"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "پیش بینی قیمت طلا و نقره در سال ۲۰۲۷/ نقره از طلا سبقت می گیرد؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315359-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%86%D9%82%D8%B1%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%D9%86%D9%82%D8%B1%D9%87-%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7-%D8%B3%D8%A8%D9%82%D8%AA-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF",
-    "summary": "آیا طلا بار دیگر جایگاه خود را به عنوان پناهگاه سرمایه تثبیت می کند یا نقره با تکیه بر تقاضای صنعتی و محدودیت عرضه، عملکرد بهتری در بازار فلزات گران بها به ثبت خواهد رساند؟",
-    "published": "Fri, 18 Dec 2026 12:37:09 +0000",
-    "collected_at": "2026-12-18T19:26:25.821159+03:30",
-    "filter_market_score": 15,
-    "market_score": 20,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "پیش‌بینی",
-      "پیش بینی",
-      "قیمت",
-      "عرضه",
-      "تقاضا"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "آیا طلا بار دیگر جایگاه خود را به عنوان پناهگاه سرمایه تثبیت می کند یا نقره با تکیه بر تقاضای صنعتی و محدودیت عرضه، عملکرد بهتری در بازار فلزات گران بها به ثبت خواهد رساند؟",
-    "telegram_preview": "📰 پیش بینی قیمت طلا و نقره در سال ۲۰۲۷/ نقره از طلا سبقت می گیرد؟\n\nآیا طلا بار دیگر جایگاه خود را به عنوان پناهگاه سرمایه تثبیت می کند یا نقره با تکیه بر تقاضای صنعتی و محدودیت عرضه، عملکرد بهتری در بازار فلزات گران بها به ثبت خواهد رساند؟\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315359-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%86%D9%82%D8%B1%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%D9%86%D9%82%D8%B1%D9%87-%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7-%D8%B3%D8%A8%D9%82%D8%AA-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF"
   },
   {
     "source": "دنیای اقتصاد",
@@ -5801,6 +5619,61 @@
     "telegram_preview": "📰 محموله های سنگین طلا در ایران\n\nمیزان واردات طلای ایران از ۱۴۰۲ تا دی ماه امسال از ۱۵۸ هزار کیلوگرم فراتر رفت. (تصویر تزئینی است)\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1860462/%D9%85%D8%AD%D9%85%D9%88%D9%84%D9%87-%D9%87%D8%A7%DB%8C-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86"
   },
   {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "سخنگوی سازمان بورس: بورس فردا باز است/ دامنه نوسان ۵ درصد می شود",
+    "link": "https://www.khabaronline.ir/news/2317417/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA-%D8%AF%D8%A7%D9%85%D9%86%D9%87-%D9%86%D9%88%D8%B3%D8%A7%D9%86-%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+    "summary": "سخنگوی سازمان بورس اعلام کرد: فعالیت بورس های چهارگانه فردا برقرار است.",
+    "published": "Mon, 21 Dec 2026 12:30:00 GMT",
+    "collected_at": "2026-12-21T21:34:26.169404+03:30",
+    "filter_market_score": 16,
+    "market_score": 17,
+    "market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "نوسان"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "سخنگوی سازمان بورس اعلام کرد: فعالیت بورس های چهارگانه فردا برقرار است.",
+    "telegram_preview": "📰 سخنگوی سازمان بورس: بورس فردا باز است/ دامنه نوسان ۵ درصد می شود\n\nسخنگوی سازمان بورس اعلام کرد: فعالیت بورس های چهارگانه فردا برقرار است.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2317417/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA-%D8%AF%D8%A7%D9%85%D9%86%D9%87-%D9%86%D9%88%D8%B3%D8%A7%D9%86-%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF"
+  },
+  {
     "source": "مشرق",
     "title": "فردا بورس باز است",
     "link": "https://www.mashreghnews.ir/news/1860915/%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA",
@@ -5909,6 +5782,61 @@
     "duplicate_count": 1,
     "full_text": "شاخص بورس تهران از ابتدای سال 1405 تا الان بیش از ۷۹ درصد رشد داشته است.",
     "telegram_preview": "📰 عملکرد چشمگیر بورس طی هفته های اخیر+ فیلم\n\nشاخص بورس تهران از ابتدای سال 1405 تا الان بیش از ۷۹ درصد رشد داشته است.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315555-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%DA%86%D8%B4%D9%85%DA%AF%DB%8C%D8%B1-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AE%DB%8C%D8%B1-%D9%81%DB%8C%D9%84%D9%85"
+  },
+  {
+    "source": "تابناک",
+    "title": "ریزش مرگبار معدن طلا در سودان با ۳۱ کشته و ۸ مفقود",
+    "link": "https://tabnak.ir/fa/news/4209769/%D8%B1%DB%8C%D8%B2%D8%B4-%D9%85%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1-%D9%85%D8%B9%D8%AF%D9%86-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%DB%B3%DB%B1-%DA%A9%D8%B4%D8%AA%D9%87-%D9%88-%DB%B8-%D9%85%D9%81%D9%82%D9%88%D8%AF",
+    "summary": "یک مقام دولتی سودان اعلام کرد که در پی ریزش معدن طلا در این کشور، دست کم ۳۱ معدنچی جان باخته و ۸ نفر نیز مفقود شده اند.",
+    "published": "Mon, 21 Dec 2026 15:10:18 +0000",
+    "collected_at": "2026-12-21T21:34:35.250321+03:30",
+    "filter_market_score": 12,
+    "market_score": 17,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "ریزش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "یک مقام دولتی سودان اعلام کرد که در پی ریزش معدن طلا در این کشور، دست کم ۳۱ معدنچی جان باخته و ۸ نفر نیز مفقود شده اند.",
+    "telegram_preview": "📰 ریزش مرگبار معدن طلا در سودان با ۳۱ کشته و ۸ مفقود\n\nیک مقام دولتی سودان اعلام کرد که در پی ریزش معدن طلا در این کشور، دست کم ۳۱ معدنچی جان باخته و ۸ نفر نیز مفقود شده اند.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209769/%D8%B1%DB%8C%D8%B2%D8%B4-%D9%85%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1-%D9%85%D8%B9%D8%AF%D9%86-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%DB%B3%DB%B1-%DA%A9%D8%B4%D8%AA%D9%87-%D9%88-%DB%B8-%D9%85%D9%81%D9%82%D9%88%D8%AF"
   },
   {
     "source": "تابناک",
@@ -6565,162 +6493,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "پایان واریز سود سهام عدالت/ حساب این افراد شارژ شد + جزئیات",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315366-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%DB%8C%D9%86-%D8%A7%D9%81%D8%B1%D8%A7%D8%AF-%D8%B4%D8%A7%D8%B1%DA%98-%D8%B4%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA",
-    "summary": "واریز سود سهام عدالت در آذر 1405 به پایان رسید.",
-    "published": "Fri, 18 Dec 2026 13:40:59 +0000",
-    "collected_at": "2026-12-18T19:26:25.821093+03:30",
-    "filter_market_score": 10,
-    "market_score": 16,
-    "market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "واریز سود سهام عدالت در آذر 1405 به پایان رسید.",
-    "telegram_preview": "📰 پایان واریز سود سهام عدالت/ حساب این افراد شارژ شد + جزئیات\n\nواریز سود سهام عدالت در آذر 1405 به پایان رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315366-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%DB%8C%D9%86-%D8%A7%D9%81%D8%B1%D8%A7%D8%AF-%D8%B4%D8%A7%D8%B1%DA%98-%D8%B4%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA"
-  },
-  {
-    "source": "مهر",
-    "title": "امام: مأمور پلیس شیروان کیف ۲ کیلو طلا را بازگرداند",
-    "link": "https://www.mehrnews.com/news/7046802/%D8%A7%D9%85%D8%A7%D9%85-%D9%85%D8%A3%D9%85%D9%88%D8%B1-%D9%BE%D9%84%DB%8C%D8%B3-%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%DB%8C%D9%81-%DB%B2-%DA%A9%DB%8C%D9%84%D9%88-%D8%B7%D9%84%D8%A7-%D8%B1%D8%A7-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%D8%AF",
-    "summary": "بجنورد- رئیس بازرسی فرماندهی انتظامی خراسان شمالی گفت: مأمور انتظامی شیروان کیف حاوی بیش از ۲ کیلوگرم طلا را به صاحب آن بازگرداند.",
-    "published": "Fri, 18 Dec 2026 15:38:35 GMT",
-    "collected_at": "2026-12-18T19:26:18.419784+03:30",
-    "filter_market_score": 10,
-    "market_score": 16,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "بجنورد- رئیس بازرسی فرماندهی انتظامی خراسان شمالی گفت: مأمور انتظامی شیروان کیف حاوی بیش از ۲ کیلوگرم طلا را به صاحب آن بازگرداند.",
-    "telegram_preview": "📰 امام: مأمور پلیس شیروان کیف ۲ کیلو طلا را بازگرداند\n\nبجنورد- رئیس بازرسی فرماندهی انتظامی خراسان شمالی گفت: مأمور انتظامی شیروان کیف حاوی بیش از ۲ کیلوگرم طلا را به صاحب آن بازگرداند.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7046802/%D8%A7%D9%85%D8%A7%D9%85-%D9%85%D8%A3%D9%85%D9%88%D8%B1-%D9%BE%D9%84%DB%8C%D8%B3-%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%DB%8C%D9%81-%DB%B2-%DA%A9%DB%8C%D9%84%D9%88-%D8%B7%D9%84%D8%A7-%D8%B1%D8%A7-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%D8%AF"
-  },
-  {
-    "source": "مشرق",
-    "title": "واریز سود سهام عدالت به حساب بیش از ۴۵ میلیون نفر",
-    "link": "https://www.mashreghnews.ir/news/1860213/%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%A8%D9%87-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B4%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%86%D9%81%D8%B1",
-    "summary": "مرحله نخست سود سهام عدالت مربوط به عملکرد سال ۱۴۰۴ واریز شد.",
-    "published": "Fri, 18 Dec 2026 07:16:35 GMT",
-    "collected_at": "2026-12-18T12:52:20.818327+03:30",
-    "filter_market_score": 10,
-    "market_score": 16,
-    "market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "مرحله نخست سود سهام عدالت مربوط به عملکرد سال ۱۴۰۴ واریز شد.",
-    "telegram_preview": "📰 واریز سود سهام عدالت به حساب بیش از ۴۵ میلیون نفر\n\nمرحله نخست سود سهام عدالت مربوط به عملکرد سال ۱۴۰۴ واریز شد.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1860213/%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D8%A8%D9%87-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B4%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%86%D9%81%D8%B1"
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "از خروج 12 همت پول حقیقی از بورس تا نگرانی ترکیه نسبت به بازگشت جنگ به منطقه",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-201/4316001-%D8%A7%D8%B2-%D8%AE%D8%B1%D9%88%D8%AC-%D9%87%D9%85%D8%AA-%D9%BE%D9%88%D9%84-%D8%AD%D9%82%DB%8C%D9%82%DB%8C-%D8%A7%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AA%D8%A7-%D9%86%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%AC%D9%86%DA%AF-%D8%A8%D9%87-%D9%85%D9%86%D8%B7%D9%82%D9%87",
     "summary": "دنیای اقتصاد؛ دنیای اقتصاد هرصبح در پادکست«دشت اول» به بررسی مهم ترین اخبار اقتصادی و سیاسی ایران و جهان به صورت خلاصه می پردازد تا بتوانید در کوتاه ترین زمان از مهم ترین تحولات داخلی و بین المللی باخبر شوید.",
@@ -7042,6 +6814,57 @@
     "telegram_preview": "📰 تامین داروهای برند با محدودیت های ارزی و بیمه ای / داروهای ژنریک بیماران خاص در دسترس است\n\nرئیس سازمان غذا و دارو با تشریح وضعیت تأمین داروهای بیماران خاص اعلام کرد که در حوزه داروهای ژنریک کمبود عمده ای وجود ندارد، اما تأمین برخی داروهای برند، به ویژه محصولات تولیدی شرکت های آمریکایی، به دلیل محدودیت های انتقال ارز و محدودیت منابع مالی بیمه ها با دشواری همراه است.\n\n📌 منبع: ایسنا\n\n🔗 https://www.isna.ir/news/1405093020756/%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%D8%A7%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D9%86%D8%AF-%D8%A8%D8%A7-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D8%B2%DB%8C-%D9%88-%D8%A8%DB%8C%D9%85%D9%87-%D8%A7%DB%8C-%D8%AF%D8%A7%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%DA%98%D9%86%D8%B1%DB%8C%DA%A9"
   },
   {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "خبر مهم برای سهامداران؛ بورس فردا سه شنبه اول دی تعطیل شد",
+    "link": "https://www.khabaronline.ir/news/2317646/%D8%AE%D8%A8%D8%B1-%D9%85%D9%87%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D9%87%D8%A7%D9%85%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF",
+    "summary": "سازمان بورس اعلام کرد بورس ها فردا اول دی تعطیل هستند.",
+    "published": "Mon, 21 Dec 2026 17:09:14 GMT",
+    "collected_at": "2026-12-21T21:34:26.169308+03:30",
+    "filter_market_score": 10,
+    "market_score": 14,
+    "market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "سازمان بورس اعلام کرد بورس ها فردا اول دی تعطیل هستند.",
+    "telegram_preview": "📰 خبر مهم برای سهامداران؛ بورس فردا سه شنبه اول دی تعطیل شد\n\nسازمان بورس اعلام کرد بورس ها فردا اول دی تعطیل هستند.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2317646/%D8%AE%D8%A8%D8%B1-%D9%85%D9%87%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D9%87%D8%A7%D9%85%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF"
+  },
+  {
     "source": "مهر",
     "title": "خالی فروشی؛ چالش جدی بازار آنلاین طلای کشور",
     "link": "https://www.mehrnews.com/news/7049155/%D8%AE%D8%A7%D9%84%DB%8C-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%DA%86%D8%A7%D9%84%D8%B4-%D8%AC%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
@@ -7312,6 +7135,115 @@
     "telegram_preview": "📰 مطالبه افزایش منابع دانش بنیان در بودجه ۱۴۰۶\n\nمعاون سیاستگذاری و توسعه معاونت علمی گفت: با توجه به افزایش مبنای ارزی و تغییر سایر مفروضات مؤثر بر محاسبه درآمدها، رقم منابع دانش بنیان در سال آینده باید دست کم ۱۰۰ همت باشد.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7048847/%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A8%D9%86%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6"
   },
   {
+    "source": "تابناک",
+    "title": "ابلاغ ممنوعیت واردات خودرو به مناطق آزاد و ویژه اقتصادی",
+    "link": "https://tabnak.ir/fa/news/4209773/%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%88-%D9%88%DB%8C%DA%98%D9%87-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C",
+    "summary": "با ابلاغ مصوبه جدید دولت، واردات خودروهای سواری از خارج کشور به مناطق آزاد تجاری و ویژه اقتصادی ممنوع شد؛ تصمیمی که با هدف مدیریت منابع ارزی اتخاذ شده است.",
+    "published": "Mon, 21 Dec 2026 15:46:47 +0000",
+    "collected_at": "2026-12-21T21:34:35.250278+03:30",
+    "filter_market_score": 11,
+    "market_score": 13,
+    "market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "واردات"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "ابلاغ",
+      "ممنوعیت",
+      "تصمیم"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "ارز"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [
+      "واردات"
+    ],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "عامل اقتصادی",
+      "نشانه اطلاعات کاربردی بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "با ابلاغ مصوبه جدید دولت، واردات خودروهای سواری از خارج کشور به مناطق آزاد تجاری و ویژه اقتصادی ممنوع شد؛ تصمیمی که با هدف مدیریت منابع ارزی اتخاذ شده است.",
+    "telegram_preview": "📰 ابلاغ ممنوعیت واردات خودرو به مناطق آزاد و ویژه اقتصادی\n\nبا ابلاغ مصوبه جدید دولت، واردات خودروهای سواری از خارج کشور به مناطق آزاد تجاری و ویژه اقتصادی ممنوع شد؛ تصمیمی که با هدف مدیریت منابع ارزی اتخاذ شده است.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209773/%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%88-%D9%88%DB%8C%DA%98%D9%87-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C"
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "سیتا با بازدهی ۲۹۸ درصدی در صدر هلدینگ های شستا قرار گرفت",
+    "link": "https://www.khabaronline.ir/news/2317631/%D8%B3%DB%8C%D8%AA%D8%A7-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B2%D8%AF%D9%87%DB%8C-%DB%B2%DB%B9%DB%B8-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D9%87%D9%84%D8%AF%DB%8C%D9%86%DA%AF-%D9%87%D8%A7%DB%8C-%D8%B4%D8%B3%D8%AA%D8%A7-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA",
+    "summary": "شرکت سرمایه گذاری سیمان تأمین در حالی صدرنشین جدول بازدهی هلدینگ های شستا شده که عملکرد سایر شرکت های زیرمجموعه این مجموعه نیز از بازدهی های متفاوتی در بازار سهام حکایت دارد.",
+    "published": "Mon, 21 Dec 2026 13:07:01 GMT",
+    "collected_at": "2026-12-21T21:34:26.169385+03:30",
+    "filter_market_score": 8,
+    "market_score": 13,
+    "market_matches": {
+      "stock": [
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "stock": [
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "بازدهی"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "سهام",
+      "بازار سهام"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "شرکت سرمایه گذاری سیمان تأمین در حالی صدرنشین جدول بازدهی هلدینگ های شستا شده که عملکرد سایر شرکت های زیرمجموعه این مجموعه نیز از بازدهی های متفاوتی در بازار سهام حکایت دارد.",
+    "telegram_preview": "📰 سیتا با بازدهی ۲۹۸ درصدی در صدر هلدینگ های شستا قرار گرفت\n\nشرکت سرمایه گذاری سیمان تأمین در حالی صدرنشین جدول بازدهی هلدینگ های شستا شده که عملکرد سایر شرکت های زیرمجموعه این مجموعه نیز از بازدهی های متفاوتی در بازار سهام حکایت دارد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2317631/%D8%B3%DB%8C%D8%AA%D8%A7-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B2%D8%AF%D9%87%DB%8C-%DB%B2%DB%B9%DB%B8-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D9%87%D9%84%D8%AF%DB%8C%D9%86%DA%AF-%D9%87%D8%A7%DB%8C-%D8%B4%D8%B3%D8%AA%D8%A7-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA"
+  },
+  {
     "source": "مهر",
     "title": "وزیر اقتصاد از افزایش استقبال سرمایه گذاران خارجی خبر داد",
     "link": "https://www.mehrnews.com/news/7047453/%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF",
@@ -7364,6 +7296,161 @@
     "duplicate_count": 1,
     "full_text": "وزیر اقتصاد از پیگیری قراردادهای چند میلیارد دلاری سرمایه گذاری خارجی خبر داد و گفت دولت تا پایان سال از بانک مرکزی استقراض نمی کند.",
     "telegram_preview": "📰 وزیر اقتصاد از افزایش استقبال سرمایه گذاران خارجی خبر داد\n\nوزیر اقتصاد از پیگیری قراردادهای چند میلیارد دلاری سرمایه گذاری خارجی خبر داد و گفت دولت تا پایان سال از بانک مرکزی استقراض نمی کند.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7047453/%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF"
+  },
+  {
+    "source": "مشرق",
+    "title": "آغاز مذاکرات دستمزد کارگران از اوایل دی",
+    "link": "https://www.mashreghnews.ir/news/1861024/%D8%A2%D8%BA%D8%A7%D8%B2-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D8%AF%D8%B3%D8%AA%D9%85%D8%B2%D8%AF-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%88%D8%A7%DB%8C%D9%84-%D8%AF%DB%8C",
+    "summary": "وزیر تعاون، کار و رفاه اجتماعی در نشست با رئیس و اعضای کمیسیون اقتصادی مجلس، ضمن قدردانی از اعتماد دوباره مجلس، از آغاز فعالیت کمیته بررسی تعیین دستمزد کارگران برای سال آینده از اوایل دی ماه، امکان گسترش تجربه عرضه محصولات کشاورزی در بورس کالا و اجرای تسهیلات بخشودگی جرایم بیمه ای کارفرمایان خبر داد.",
+    "published": "Mon, 21 Dec 2026 16:10:00 GMT",
+    "collected_at": "2026-12-21T21:34:43.959489+03:30",
+    "filter_market_score": 9,
+    "market_score": 12,
+    "market_matches": {
+      "stock": [
+        "بورس",
+        "بورس کالا"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "stock": [
+        "بورس",
+        "بورس کالا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "مذاکرات",
+      "عرضه"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس",
+      "بورس کالا"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "وزیر تعاون، کار و رفاه اجتماعی در نشست با رئیس و اعضای کمیسیون اقتصادی مجلس، ضمن قدردانی از اعتماد دوباره مجلس، از آغاز فعالیت کمیته بررسی تعیین دستمزد کارگران برای سال آینده از اوایل دی ماه، امکان گسترش تجربه عرضه محصولات کشاورزی در بورس کالا و اجرای تسهیلات بخشودگی جرایم بیمه ای کارفرمایان خبر داد.",
+    "telegram_preview": "📰 آغاز مذاکرات دستمزد کارگران از اوایل دی\n\nوزیر تعاون، کار و رفاه اجتماعی در نشست با رئیس و اعضای کمیسیون اقتصادی مجلس، ضمن قدردانی از اعتماد دوباره مجلس، از آغاز فعالیت کمیته بررسی تعیین دستمزد کارگران برای سال آینده از اوایل دی ماه، امکان گسترش تجربه عرضه محصولات کشاورزی در بورس کالا و اجرای تسهیلات بخشودگی جرایم بیمه ای کارفرمایان خبر داد.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1861024/%D8%A2%D8%BA%D8%A7%D8%B2-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D8%AF%D8%B3%D8%AA%D9%85%D8%B2%D8%AF-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%88%D8%A7%DB%8C%D9%84-%D8%AF%DB%8C"
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "کمک موشکی به واشنگتن در بحران جنگ علیه ایران/ استرالیا بازوی موشکی آمریکا می شود؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316138-%DA%A9%D9%85%DA%A9-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A8%D9%87-%D9%88%D8%A7%D8%B4%D9%86%DA%AF%D8%AA%D9%86-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%D8%A8%D8%A7%D8%B2%D9%88%DB%8C-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+    "summary": "دولت استرالیا از تسریع طرح چندمیلیارد دلاری تولید موشک های دوربرد خبر داد؛ موشک هایی که قرار است علاوه بر تامین نیازهای نیروهای مسلح استرالیا، در اختیار آمریکا و احتمالا ژاپن نیز قرار گیرند.",
+    "published": "Mon, 21 Dec 2026 17:39:10 +0000",
+    "collected_at": "2026-12-21T21:34:18.583681+03:30",
+    "filter_market_score": 7,
+    "market_score": 12,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [
+      "جنگ"
+    ],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "جنگ"
+    ],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "دولت استرالیا از تسریع طرح چندمیلیارد دلاری تولید موشک های دوربرد خبر داد؛ موشک هایی که قرار است علاوه بر تامین نیازهای نیروهای مسلح استرالیا، در اختیار آمریکا و احتمالا ژاپن نیز قرار گیرند.",
+    "telegram_preview": "📰 کمک موشکی به واشنگتن در بحران جنگ علیه ایران/ استرالیا بازوی موشکی آمریکا می شود؟\n\nدولت استرالیا از تسریع طرح چندمیلیارد دلاری تولید موشک های دوربرد خبر داد؛ موشک هایی که قرار است علاوه بر تامین نیازهای نیروهای مسلح استرالیا، در اختیار آمریکا و احتمالا ژاپن نیز قرار گیرند.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316138-%DA%A9%D9%85%DA%A9-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A8%D9%87-%D9%88%D8%A7%D8%B4%D9%86%DA%AF%D8%AA%D9%86-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%D8%A8%D8%A7%D8%B2%D9%88%DB%8C-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF"
+  },
+  {
+    "source": "ایسنا",
+    "title": "کمک موشکی استرالیا به آمریکا در بحران جنگ علیه ایران",
+    "link": "https://www.isna.ir/news/1405093021173/%DA%A9%D9%85%DA%A9-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%D8%A8%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+    "summary": "دولت استرالیا از تسریع طرح چندمیلیارد دلاری تولید موشک های دوربرد خبر داد؛ موشک هایی که قرار است علاوه بر تامین نیازهای نیروهای مسلح استرالیا، در اختیار آمریکا و احتمالا ژاپن نیز قرار گیرند.",
+    "published": "Mon, 21 Dec 2026 16:37:57 GMT",
+    "collected_at": "2026-12-21T21:34:04.134832+03:30",
+    "filter_market_score": 7,
+    "market_score": 12,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [
+      "جنگ"
+    ],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "جنگ"
+    ],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "دولت استرالیا از تسریع طرح چندمیلیارد دلاری تولید موشک های دوربرد خبر داد؛ موشک هایی که قرار است علاوه بر تامین نیازهای نیروهای مسلح استرالیا، در اختیار آمریکا و احتمالا ژاپن نیز قرار گیرند.",
+    "telegram_preview": "📰 کمک موشکی استرالیا به آمریکا در بحران جنگ علیه ایران\n\nدولت استرالیا از تسریع طرح چندمیلیارد دلاری تولید موشک های دوربرد خبر داد؛ موشک هایی که قرار است علاوه بر تامین نیازهای نیروهای مسلح استرالیا، در اختیار آمریکا و احتمالا ژاپن نیز قرار گیرند.\n\n📌 منبع: ایسنا\n\n🔗 https://www.isna.ir/news/1405093021173/%DA%A9%D9%85%DA%A9-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%D8%A8%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86"
   },
   {
     "source": "ایسنا",
@@ -7908,6 +7995,56 @@
     "telegram_preview": "📰 اینترنشنال چند کارمند دارد و چقدر حقوق می گیرند؟\n\nبر اساس صورت مالی شرکت عربستان سعودی مالک ایران اینترنشنال، این شبکه ضد ایرانی به مدد وصل بودن به چاه های نفت سعودی، به 366 کارمندش به طور متوسط ماهیانه 6300 پوند متوسط حقوق پرداخت می کند که دور برابر حقوق پرداخت در بریتانیاست! جزئیات را می بینید و می شنوید.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209135/%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%B4%D9%86%D8%A7%D9%84-%DA%86%D9%86%D8%AF-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF-%D9%88-%DA%86%D9%82%D8%AF%D8%B1-%D8%AD%D9%82%D9%88%D9%82-%D9%85%DB%8C%DA%AF%DB%8C%D8%B1%D9%86%D8%AF"
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "ریزش معدن 31 کشته بر جا گذاشت",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316090-%D8%B1%DB%8C%D8%B2%D8%B4-%D9%85%D8%B9%D8%AF%D9%86-%DA%A9%D8%B4%D8%AA%D9%87-%D8%A8%D8%B1-%D8%AC%D8%A7-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
+    "summary": "یک مقام دولتی سودان اعلام کرد که در پی ریزش معدن طلا در این کشور، دست کم ۳۱ معدنچی جان باخته اند.",
+    "published": "Mon, 21 Dec 2026 15:30:48 +0000",
+    "collected_at": "2026-12-21T21:34:18.583826+03:30",
+    "filter_market_score": 5,
+    "market_score": 10,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "ریزش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 5,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "یک مقام دولتی سودان اعلام کرد که در پی ریزش معدن طلا در این کشور، دست کم ۳۱ معدنچی جان باخته اند.",
+    "telegram_preview": "📰 ریزش معدن 31 کشته بر جا گذاشت\n\nیک مقام دولتی سودان اعلام کرد که در پی ریزش معدن طلا در این کشور، دست کم ۳۱ معدنچی جان باخته اند.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316090-%D8%B1%DB%8C%D8%B2%D8%B4-%D9%85%D8%B9%D8%AF%D9%86-%DA%A9%D8%B4%D8%AA%D9%87-%D8%A8%D8%B1-%D8%AC%D8%A7-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA"
+  },
+  {
     "source": "مهر",
     "title": "«انتقام جویان» میلیاردی شروع کرد؛ «تلماسه ۳» جا ماند",
     "link": "https://www.mehrnews.com/news/7049697/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D8%B1%D8%AF-%D8%AA%D9%84%D9%85%D8%A7%D8%B3%D9%87-%DB%B3-%D8%AC%D8%A7-%D9%85%D8%A7%D9%86%D8%AF",
@@ -8056,6 +8193,55 @@
     "duplicate_count": 1,
     "full_text": "مدیرعامل هلدینگ آینده پویا از واگذاری سهام شرکت نکاچوب به بخش خصوصی با ارزشی نزدیک به ۳۵۰۰ میلیارد تومان (۳.۵ همت) خبر داد و این اقدام را گامی مهم در اجرای تکالیف قانونی و سیاست های دولت، وزارت امور اقتصادی و دارایی و بانک ملی ایران برای واگذاری بنگاه ها و کاهش تصدی گری اقتصادی عنوان کرد.",
     "telegram_preview": "📰 شتاب تازه در خروج از بنگاه داری توسط بانک ملی ایران\n\nمدیرعامل هلدینگ آینده پویا از واگذاری سهام شرکت نکاچوب به بخش خصوصی با ارزشی نزدیک به ۳۵۰۰ میلیارد تومان (۳.۵ همت) خبر داد و این اقدام را گامی مهم در اجرای تکالیف قانونی و سیاست های دولت، وزارت امور اقتصادی و دارایی و بانک ملی ایران برای واگذاری بنگاه ها و کاهش تصدی گری اقتصادی عنوان کرد.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209266/%D8%B4%D8%AA%D8%A7%D8%A8-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AF%D8%B1-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%D8%A8%D9%86%DA%AF%D8%A7%D9%87%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86"
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "بیمه زندگی ارجان بیمه ملت؛ ویژگی ها، مزایا و راهنمای سرمایه گذاری",
+    "link": "https://www.khabaronline.ir/news/2317621/%D8%A8%DB%8C%D9%85%D9%87-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%A7%D8%B1%D8%AC%D8%A7%D9%86-%D8%A8%DB%8C%D9%85%D9%87-%D9%85%D9%84%D8%AA-%D9%88%DB%8C%DA%98%DA%AF%DB%8C-%D9%87%D8%A7-%D9%85%D8%B2%D8%A7%DB%8C%D8%A7-%D9%88-%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C",
+    "summary": "صندوق درآمد ثابت برای افرادی طراحی شده است که حفظ ثبات ارزش دارایی و کاهش نوسانات کوتاه مدت برای آن ها اهمیت بیشتری دارد.",
+    "published": "Mon, 21 Dec 2026 12:25:20 GMT",
+    "collected_at": "2026-12-21T21:34:26.169411+03:30",
+    "filter_market_score": 5,
+    "market_score": 8,
+    "market_matches": {
+      "stock": [
+        "صندوق درآمد ثابت"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "stock": [
+        "صندوق درآمد ثابت"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "کاهش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "low",
+    "filter_score_bonus": 5,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "صندوق درآمد ثابت"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "صندوق درآمد ثابت برای افرادی طراحی شده است که حفظ ثبات ارزش دارایی و کاهش نوسانات کوتاه مدت برای آن ها اهمیت بیشتری دارد.",
+    "telegram_preview": "📰 بیمه زندگی ارجان بیمه ملت؛ ویژگی ها، مزایا و راهنمای سرمایه گذاری\n\nصندوق درآمد ثابت برای افرادی طراحی شده است که حفظ ثبات ارزش دارایی و کاهش نوسانات کوتاه مدت برای آن ها اهمیت بیشتری دارد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2317621/%D8%A8%DB%8C%D9%85%D9%87-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%A7%D8%B1%D8%AC%D8%A7%D9%86-%D8%A8%DB%8C%D9%85%D9%87-%D9%85%D9%84%D8%AA-%D9%88%DB%8C%DA%98%DA%AF%DB%8C-%D9%87%D8%A7-%D9%85%D8%B2%D8%A7%DB%8C%D8%A7-%D9%88-%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C"
   },
   {
     "source": "تابناک",
