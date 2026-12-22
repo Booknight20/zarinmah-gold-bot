@@ -109703,5 +109703,207 @@
     "group_sent_at": "2026-12-22T18:48:56.978965+03:30",
     "group_message_id": 4934,
     "published_at": "2026-12-22T18:48:57.087027+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26979": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "نفت با ۳٪ رشد در آستانه ۹۴ دلاره ‌منابع خبری گزارش دادند صدای چندین انفجار در جزیره بوبیان کویت شنیده شده امروز محسن...",
+      "summary": "نفت با ۳٪ رشد در آستانه ۹۴ دلاره ‌منابع خبری گزارش دادند صدای چندین انفجار در جزیره بوبیان کویت شنیده شده امروز محسن رضایی تو توییتش گفت در جواب ترورها انتقامی دردناک در انتظار آمریکا و اسرائیله نکته : ایران میخواد اول قیمت نفت رو بالا ببره بعد سراغ شکست…",
+      "full_text": "نفت با ۳٪ رشد در آستانه ۹۴ دلاره ‌منابع خبری گزارش دادند صدای چندین انفجار در جزیره بوبیان کویت شنیده شده امروز محسن رضایی تو توییتش گفت در جواب ترورها انتقامی دردناک در انتظار آمریکا و اسرائیله نکته : ایران میخواد اول قیمت نفت رو بالا ببره بعد سراغ شکست…",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26979",
+      "analysis_score": 20,
+      "market_matches": [
+        "دلار",
+        "قیمت نفت",
+        "نفت"
+      ],
+      "analysis_matches": [
+        "انتظار",
+        "شکست",
+        "رشد",
+        "قیمت"
+      ],
+      "market_groups": [
+        "currency",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 255,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-23T00:31:05.502604+03:30"
+    },
+    "content_signature": "10307c329417273e070920fec5b10907425dcf12f0449e66c29a9d3d18632c56",
+    "first_seen_at": "2026-12-23T00:31:38.611085+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5177
+    ],
+    "telegram_last_success_at": "2026-12-23T00:31:39.036136+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-23T00:31:39.138355+03:30",
+    "telegram_message_id": 5177,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      188689273
+    ],
+    "eitaa_last_success_at": "2026-12-23T00:31:41.954792+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-23T00:31:42.051417+03:30",
+    "eitaa_message_id": 188689273,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4941
+    ],
+    "group_last_success_at": "2026-12-23T00:31:42.663544+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-23T00:31:42.766076+03:30",
+    "group_message_id": 4941,
+    "published_at": "2026-12-23T00:31:42.921606+03:30"
+  },
+  "https://t.me/nasiirry/18470": {
+    "item": {
+      "analyst": "حسین نصیری",
+      "title": "قیمت نفت به ۹۴ دلار در هر بشکه رسید ...",
+      "summary": "قیمت نفت به ۹۴ دلار در هر بشکه رسید ... \n\n @nasiirry",
+      "full_text": "قیمت نفت به ۹۴ دلار در هر بشکه رسید ... \n\n @nasiirry",
+      "source": "حسین نصیری",
+      "link": "https://t.me/nasiirry/18470",
+      "analysis_score": 13,
+      "market_matches": [
+        "دلار",
+        "قیمت نفت",
+        "نفت"
+      ],
+      "analysis_matches": [
+        "قیمت"
+      ],
+      "market_groups": [
+        "currency",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 52,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-23T00:31:06.433124+03:30"
+    },
+    "content_signature": "9cea794c71f60984a1d114e962777fc4af631117fac9d4e35e1b82404d665390",
+    "first_seen_at": "2026-12-23T00:31:43.029414+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5178
+    ],
+    "telegram_last_success_at": "2026-12-23T00:31:43.397147+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-23T00:31:43.560266+03:30",
+    "telegram_message_id": 5178,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      188689275
+    ],
+    "eitaa_last_success_at": "2026-12-23T00:31:44.975520+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-23T00:31:45.072325+03:30",
+    "eitaa_message_id": 188689275,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4942
+    ],
+    "group_last_success_at": "2026-12-23T00:31:45.627108+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-23T00:31:45.850961+03:30",
+    "group_message_id": 4942,
+    "published_at": "2026-12-23T00:31:45.955546+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26976": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "نفت برگشت بالای ۹۰ دلار و سپاه امروز دوتا بیانیه داد و ۵ تا نفتکش دیگه هم امروز مورد هدف قرار گرفتن سپاه گفته که به م...",
+      "summary": "نفت برگشت بالای ۹۰ دلار و سپاه امروز دوتا بیانیه داد و ۵ تا نفتکش دیگه هم امروز مورد هدف قرار گرفتن سپاه گفته که به مناسبت سال نو، کشتی‌هایی که به طور غیرقانونی از تنگه هرمز عبور کرده‌ان ، مورد عفو قرار میگیرن ، و نفتکش‌هایی که به صورت کشتی به کشتی نفتشون…",
+      "full_text": "نفت برگشت بالای ۹۰ دلار و سپاه امروز دوتا بیانیه داد و ۵ تا نفتکش دیگه هم امروز مورد هدف قرار گرفتن سپاه گفته که به مناسبت سال نو، کشتی‌هایی که به طور غیرقانونی از تنگه هرمز عبور کرده‌ان ، مورد عفو قرار میگیرن ، و نفتکش‌هایی که به صورت کشتی به کشتی نفتشون…",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26976",
+      "analysis_score": 12,
+      "market_matches": [
+        "دلار",
+        "نفت"
+      ],
+      "analysis_matches": [
+        "هدف"
+      ],
+      "market_groups": [
+        "currency",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 256,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-23T00:31:05.497853+03:30"
+    },
+    "content_signature": "be9f6dfe8b45561cefc754b6528967ebe45eecb25a0fed009402c07490c19d54",
+    "first_seen_at": "2026-12-23T00:31:46.060827+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5179
+    ],
+    "telegram_last_success_at": "2026-12-23T00:31:46.438939+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-23T00:31:46.538114+03:30",
+    "telegram_message_id": 5179,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      188689280
+    ],
+    "eitaa_last_success_at": "2026-12-23T00:31:47.693880+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-23T00:31:47.794823+03:30",
+    "eitaa_message_id": 188689280,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4943
+    ],
+    "group_last_success_at": "2026-12-23T00:31:48.271387+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-23T00:31:48.414044+03:30",
+    "group_message_id": 4943,
+    "published_at": "2026-12-23T00:31:48.513356+03:30"
   }
 }
