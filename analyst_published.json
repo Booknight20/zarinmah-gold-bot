@@ -108367,7 +108367,7 @@
     ],
     "telegram_last_success_at": "2026-12-21T21:36:36.726476+03:30",
     "telegram_sent": true,
-    "telegram_sent_at": "2026-12-21T21:36:36.808604+03:30",
+    "telegram_sent_at": "2026-12-22T04:30:57.758673+03:30",
     "telegram_message_id": 5121,
     "eitaa_parts_sent": [
       true
@@ -108377,13 +108377,13 @@
     ],
     "eitaa_last_success_at": "2026-12-21T21:36:37.654639+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-21T21:36:37.729760+03:30",
+    "eitaa_sent_at": "2026-12-22T04:30:57.891407+03:30",
     "eitaa_message_id": 188486152,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
+      4903
     ],
     "errors": [
       {
@@ -108392,7 +108392,12 @@
         "time": "2026-12-21T21:36:39.459161+03:30",
         "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       }
-    ]
+    ],
+    "group_last_success_at": "2026-12-22T04:30:58.386951+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-22T04:30:58.508486+03:30",
+    "group_message_id": 4903,
+    "published_at": "2026-12-22T04:30:58.627364+03:30"
   },
   "https://t.me/nasiirry/18445": {
     "item": {
@@ -108706,7 +108711,7 @@
     ],
     "telegram_last_success_at": "2026-12-21T21:36:52.250824+03:30",
     "telegram_sent": true,
-    "telegram_sent_at": "2026-12-21T21:36:52.324102+03:30",
+    "telegram_sent_at": "2026-12-22T04:30:58.745718+03:30",
     "telegram_message_id": 5126,
     "eitaa_parts_sent": [
       true
@@ -108716,13 +108721,13 @@
     ],
     "eitaa_last_success_at": "2026-12-21T21:36:54.238230+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-21T21:36:54.314508+03:30",
+    "eitaa_sent_at": "2026-12-22T04:30:58.864601+03:30",
     "eitaa_message_id": 188486181,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
+      4904
     ],
     "errors": [
       {
@@ -108731,7 +108736,12 @@
         "time": "2026-12-21T21:36:54.981240+03:30",
         "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       }
-    ]
+    ],
+    "group_last_success_at": "2026-12-22T04:30:59.341990+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-22T04:30:59.460406+03:30",
+    "group_message_id": 4904,
+    "published_at": "2026-12-22T04:30:59.578415+03:30"
   },
   "https://t.me/PayamElyaskordi/26962": {
     "item": {

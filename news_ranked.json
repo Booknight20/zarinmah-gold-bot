@@ -646,6 +646,103 @@
     "ranking_applied": true
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "رونق بازارها در رکود اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4316113-%D8%B1%D9%88%D9%86%D9%82-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B1%DA%A9%D9%88%D8%AF-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF",
+    "summary": "بررسی عملکرد بازارهای دارایی نشان می دهد بازدهی اسمی در مقیاس های ماهانه، فصلی و سالانه در تمام بازارهای مورد بررسی مثبت بوده است. این روند در شرایطی رقم خورده که اقتصاد ایران با رشد منفی مواجه است و پیش بینی ها از تداوم رکود تا پایان سال حکایت دارند. همزمانی رشد قیمت دارایی ها با انقباض فعالیت های اقتصادی نشان می دهد که افزایش بازدهی بازارها لزوما از بهبود متغیرهای بنیادی اقتصاد نشأت نگرفته و انتظارات تورمی نقش مهمی در شکل گیری این روند داشته است. در واقع، به نظر می رسد بخشی از رشد بازارهای دارایی واکنشی به افزایش نااطمینانی های اقتصادی و تلاش سرمایه گذاران برای حفظ ارزش دارایی های خود در برابر تورم باشد. در میان بازارها، بورس تهران در سال۱۴۰۵ پس از چند سال جاماندن از تورم و بازارهای موازی، توانسته جایگاه خود را در معادلات سرمایه گذاری تغییر دهد و به یکی از جذاب ترین مقاصد سرمایه تبدیل شود. بررسی بازدهی بازارها در سه مقطع آذرماه، ۹ماه نخست و بازه ۱۲ماهه نشان می دهد بورس در هر سه بازه زمانی در صدر جدول بازدهی قرار گرفته است. این برتری در شرایطی حاصل شده است که طلا و نقره حتی در برخی از این دوره ها نتوانسته اند با تورم عمومی همگام شوند. از سوی دیگر، پیشتازی شاخص هموزن و شاخص کل فرابورس نسبت به شاخص کل بورس نشان می دهد رشد بازار سهام صرفا به شرکت های بزرگ و شاخص ساز محدود نبوده و سهام کوچک و متوسط نیز از این روند منتفع شده اند. این موضوع از گسترده تر شدن دامنه تقاضا در بازار سهام حکایت دارد. در رتبه بندی سایر بازارها نیز دلار در بازه سالانه و ۹ماهه پس از بورس بیشترین بازدهی را ثبت کرده است. در مقیاس ماهانه نیز طلا در جایگاه دوم قرار گرفته است. با این حال، پیشتازی بورس به تنهایی به معنای بازگشت رونق به اقتصاد نیست و تداوم آن به بهبود سودآوری شرکت ها، وضعیت تولید و کاهش نااطمینانی های اقتصادی وابسته خواهد بود.",
+    "published": "Mon, 21 Dec 2026 20:30:00 +0000",
+    "collected_at": "2026-12-22T04:29:13.002979+03:30",
+    "filter_market_score": 37,
+    "market_score": 38,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "دلار"
+      ],
+      "stock": [
+        "بورس",
+        "شاخص کل",
+        "شاخص هم وزن",
+        "فرابورس",
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "دلار"
+      ],
+      "stock": [
+        "بورس",
+        "شاخص کل",
+        "شاخص هم وزن",
+        "فرابورس",
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "تورم",
+      "رکود"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش",
+      "کاهش",
+      "رشد",
+      "پیش‌بینی",
+      "پیش بینی",
+      "قیمت",
+      "تقاضا",
+      "تغییر",
+      "بازدهی",
+      "روند"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [
+      "بورس",
+      "شاخص کل",
+      "شاخص هم وزن",
+      "فرابورس",
+      "سهام",
+      "بازار سهام"
+    ],
+    "high_impact_matches": [
+      "تورم"
+    ],
+    "medium_impact_matches": [
+      "رکود"
+    ],
+    "has_numeric_evidence": true,
+    "market_count": 3,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "عامل اقتصادی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "قیمت پوند، یورو، دلار و انواع ارزها امروز ۲۸ آذر ۱۴۰۵ در زمان بازگشایی بازار/ پوند ۳۶۹ هزار و ۷۰۰ تومان قیمت خورد + جدول",
     "link": "https://www.khabaronline.ir/news/2316463/%D9%82%DB%8C%D9%85%D8%AA-%D9%BE%D9%88%D9%86%D8%AF-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D9%84%D8%A7%D8%B1-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86",
@@ -1090,6 +1187,70 @@
     "signal_matches": [
       "قیمت",
       "بازگشایی",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا",
+      "طلای ۱۸ عیار",
+      "طلای 18 عیار",
+      "مثقال طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت طلا ظهر امروز ۳۰ آذر ۱۴۰۵ در بازار/ طلای ۱۸عیار ۲۴ میلیون و ۶۷۱ هزار تومان قیمت خورد + جدول",
+    "link": "https://www.khabaronline.ir/news/2317444/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8%D8%B9%DB%8C%D8%A7%D8%B1-%DB%B2%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
+    "summary": "قیمت طلا در بازار تهران ۳۰ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۴ میلیون و ۶۷۱ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۶ میلیون و ۷۶۰ هزار تومان رسید.",
+    "published": "Mon, 21 Dec 2026 09:17:12 GMT",
+    "collected_at": "2026-12-22T04:29:22.162269+03:30",
+    "filter_market_score": 32,
+    "market_score": 32,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار",
+        "مثقال طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا",
+        "مثقال طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
       "اعلام شد"
     ],
     "filter_reason": "relevant_market_news",
@@ -1926,6 +2087,67 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت دلار، یورو و انواع ارزها امروز ۳۰ آذر ۱۴۰۵ در زمان بسته شدن بازار/ دلار ۲۹۰ هزار و ۹۰ تومان شد + جدول",
+    "link": "https://www.khabaronline.ir/news/2317728/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87",
+    "summary": "قیمت دلار، یورو و سایر ارزها ۳۰ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۹۰ هزار و ۹۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۱ هزار و ۷۰ تومان فروخته شد.",
+    "published": "Mon, 21 Dec 2026 20:25:00 GMT",
+    "collected_at": "2026-12-22T04:29:22.161922+03:30",
+    "filter_market_score": 26,
+    "market_score": 30,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار",
+      "ارز",
+      "یورو"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
     "title": "قیمت دلار، یورو و انواع ارزها ظهر امروز ۲۹ آذر ۱۴۰۵ در بازار/ دلار ۲۸۸ هزار و ۴۴۰ تومان شد + جدول",
     "link": "https://www.khabaronline.ir/news/2317022/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
     "summary": "قیمت دلار، یورو و سایر ارزها ۲۹ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۸ هزار و ۴۴۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۰ هزار و ۹۵۰ تومان فروخته شد.",
@@ -2233,75 +2455,6 @@
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "طرح جنجالی مجلس برای تثبیت دلار ۲۸ هزار و ۵۰۰ تومانی به مدت ۵ سال",
-    "link": "https://www.khabaronline.ir/news/2316331/%D8%B7%D8%B1%D8%AD-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%AB%D8%A8%DB%8C%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%B2%DB%B8-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88-%DB%B5%DB%B0%DB%B0-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D9%85%D8%AF%D8%AA-%DB%B5",
-    "summary": "تثبیت نرخ دلار روی ۲۸ هزار و ۵۰۰ تومان برای پنج سال، الزام صادرکنندگان به واگذاری ارز با نرخ دولتی، محدودیت معاملات طلا و ارز و برچیدن بازارهای فعلی مبادله؛ اینها بخشی از نسخه ای است که گروهی از نمایندگان مجلس برای نجات اقتصاد ایران پیشنهاد داده اند!",
-    "published": "Fri, 18 Dec 2026 17:03:00 GMT",
-    "collected_at": "2026-12-18T23:46:58.615587+03:30",
-    "filter_market_score": 25,
-    "market_score": 29,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار",
-        "نرخ دلار",
-        "ارز"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار",
-        "نرخ دلار",
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "نرخ",
-      "معاملات",
-      "داده"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [
-      "دلار",
-      "نرخ دلار",
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
@@ -3810,6 +3963,69 @@
     "ranking_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "درآمد استرالیا از فروش گاز از صادرات طلا سبقت می گیرد",
+    "link": "https://www.isna.ir/news/1405093021202/%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%D8%A7%D8%B2-%D9%81%D8%B1%D9%88%D8%B4-%DA%AF%D8%A7%D8%B2-%D8%A7%D8%B2-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%D8%A8%D9%82%D8%AA-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF",
+    "summary": "دولت استرالیا روز دوشنبه اعلام کرد که در سال های ۲۰۲۷-۲۰۲۶، درآمد حاصل از صادرات گاز طبیعی مایع (ال ان جی) از ارزش صادرات طلا پیشی خواهد گرفت که ناشی از افزایش شدید قیمت های گاز مایع شده در بحبوحه جنگ هرمز است.",
+    "published": "Mon, 21 Dec 2026 22:55:00 GMT",
+    "collected_at": "2026-12-22T04:28:50.135367+03:30",
+    "filter_market_score": 18,
+    "market_score": 24,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "صادرات"
+    ],
+    "major_event_matches": [
+      "جنگ"
+    ],
+    "signal_matches": [
+      "افزایش",
+      "قیمت"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "جنگ"
+    ],
+    "medium_impact_matches": [
+      "صادرات"
+    ],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "عامل اقتصادی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "بورس سبزپوش شد/ شاخص کل به ۱۰.۶ میلیون واحد رسید",
     "link": "https://www.khabaronline.ir/news/2316523/%D8%A8%D9%88%D8%B1%D8%B3-%D8%B3%D8%A8%D8%B2%D9%BE%D9%88%D8%B4-%D8%B4%D8%AF-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D8%A8%D9%87-%DB%B1%DB%B0-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B1%D8%B3%DB%8C%D8%AF",
@@ -3866,129 +4082,12 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "پیش بینی بورس فردا شنبه ۲۸ آذر ۱۴۰۵/ تداوم صعود بازار سرمایه یا آغاز اصلاح کوتاه مدت؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315417-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DB%8C%D8%A7-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-%D9%85%D8%AF%D8%AA",
-    "summary": "بازار بورس فردا می تواند همچنان سبزپوش باشد, این در حالی است که همزمان به تدریج به مرحله ای نزدیک می شود که زمینه برای یک اصلاح کوتاه مدت فراهم خواهد شد.",
-    "published": "Fri, 18 Dec 2026 18:16:53 +0000",
-    "collected_at": "2026-12-18T23:46:50.969586+03:30",
-    "filter_market_score": 18,
-    "market_score": 23,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "صعود",
-      "پیش‌بینی",
-      "پیش بینی"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "بازار سرمایه"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "تابناک",
     "title": "قیمت نفت بار دیگر ۹۰ دلار شد",
     "link": "https://tabnak.ir/fa/news/4209107/%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%A7%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%DB%B9%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B4%D8%AF",
     "summary": "قیمت نفت برنت بار دیگر روند صعودی به خود گرفت و به ۹۰ دلار در هر بشکه رسید.",
     "published": "Fri, 18 Dec 2026 17:03:21 +0000",
     "collected_at": "2026-12-18T23:47:04.395797+03:30",
-    "filter_market_score": 16,
-    "market_score": 23,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "قیمت نفت",
-      "نفت"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "صعود",
-      "روند"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "قیمت نفت"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت نفت پرواز کرد/ نفت برنت چند دلار؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315455-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%DA%A9%D8%B1%D8%AF-%D9%86%D9%81%D8%AA-%D8%A8%D8%B1%D9%86%D8%AA-%DA%86%D9%86%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1",
-    "summary": "قیمت نفت برنت برای دومین بار در یک هفته گذشته روند صعودی به خود گرفت و به بشکه ای 90 دلار رسید.",
-    "published": "Fri, 18 Dec 2026 17:53:19 +0000",
-    "collected_at": "2026-12-18T23:46:50.969607+03:30",
     "filter_market_score": 16,
     "market_score": 23,
     "market_matches": {
@@ -4524,6 +4623,65 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت سکه امروز ۳۰ آذر ۱۴۰۵ در زمان بسته شدن بازار/ سکه به قیمت ۲۴۶ میلیون و ۱۰۰ هزار تومان فروش رفت + جدول",
+    "link": "https://www.khabaronline.ir/news/2317726/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA",
+    "summary": "قیمت سکه در بازار تهران ۳۰ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۴۶ میلیون و ۱۰۰ هزار تومان فروش رفت. نیم سکه به قیمت ۱۳۰ میلیون و ۱۰۰ هزار تومان فروخته شد.",
+    "published": "Mon, 21 Dec 2026 20:29:00 GMT",
+    "collected_at": "2026-12-22T04:29:22.161890+03:30",
+    "filter_market_score": 9,
+    "market_score": 22,
+    "market_matches": {
+      "gold": [
+        "سکه",
+        "سکه امامی",
+        "نیم سکه"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "سکه"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "سکه",
+        "سکه امامی",
+        "نیم سکه"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "سکه",
+      "سکه امامی",
+      "نیم سکه"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
     "title": "قیمت سکه ظهر امروز ۳۰ آذر ۱۴۰۵ در بازار/ سکه تا قیمت ۲۴۸ میلیون و ۷۰۰ هزار تومان پایین آمد + جدول",
     "link": "https://www.khabaronline.ir/news/2317446/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%D8%AA%D8%A7-%D9%82%DB%8C%D9%85%D8%AA-%DB%B2%DB%B4%DB%B8-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
     "summary": "قیمت سکه در بازار تهران ۳۰ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۴۸ میلیون و ۷۰۰ هزار تومان فروش رفت. نیم سکه به قیمت ۱۲۹ میلیون و ۴۰۰ هزار تومان فروخته شد.",
@@ -4807,6 +4965,67 @@
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "خروج پول های بزرگ از رمزارزها",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%84-%D8%A7%D8%B1%D8%B2-116/4316121-%D8%AE%D8%B1%D9%88%D8%AC-%D9%BE%D9%88%D9%84-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A7%D8%B2-%D8%B1%D9%85%D8%B2%D8%A7%D8%B1%D8%B2%D9%87%D8%A7",
+    "summary": "بازار رمزارزها روز دوشنبه عقب نشست. بیت کوین با افت نزدیک به 2.8درصد به حدود ۴۵هزار و ۱۲۵دلار و اتریوم با ریزش 3.2درصدی به زیر ۱۵۰۰دلار سقوط کرد. خروج 4.95میلیارد دلار از صندوق های بورسی بیت کوین آمریکا طی 2ماه اخیر، در کنار نگرانی های امنیتی و پیش بینی های بدبینانه ۲۰۲۷، عامل اصلی این ریزش است. با قرار گرفتن شاخص «ترس و طمع» در محدوده «ترس شدید» و افت ۴۷درصدی بیت کوین از ابتدای سال، عبور پایدار از مرز ۴۵هزار دلار، مسیر بعدی بازار را تعیین می کند.",
+    "published": "Mon, 21 Dec 2026 20:30:00 +0000",
+    "collected_at": "2026-12-22T04:29:13.003149+03:30",
+    "filter_market_score": 15,
+    "market_score": 20,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ],
+      "stock": [
+        "بورس"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ],
+      "stock": [
+        "بورس"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "خروج پول",
+      "افت",
+      "سقوط",
+      "ریزش",
+      "پیش‌بینی",
+      "پیش بینی"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [
+      "بورس"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 2,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "ارتباط با چند بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
@@ -5576,58 +5795,6 @@
   },
   {
     "source": "تابناک",
-    "title": "پرونده ۸۹۰ هزار دلاری اندونگ؛ میراث تازه تاجرنیا برای استقلال/ قرارداد پس از فسخ، دردسر پس از جدایی!",
-    "link": "https://tabnak.ir/fa/news/4209054/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%DB%B8%DB%B9%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D9%86%D8%AF%D9%88%D9%86%DA%AF-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AA%D8%A7%D8%AC%D8%B1%D9%86%DB%8C%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%81%D8%B3%D8%AE-%D8%AF%D8%B1%D8%AF%D8%B3%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AC%D8%AF%D8%A7%DB%8C%DB%8C",
-    "summary": "شکایت دیدیه اندونگ از استقلال، بار دیگر پای قراردادهای خارجی و تصمیم های مدیریتی دوره علی تاجرنیا را به میان کشیده است؛ پرونده ای که علاوه بر مطالبه ۸۹۰ هزار دلاری در فیفا، می تواند در فرآیند صدور مجوز حرفه ای آبی پوشان نیز اهمیت پیدا کند.",
-    "published": "Fri, 18 Dec 2026 12:16:36 +0000",
-    "collected_at": "2026-12-18T19:26:38.199563+03:30",
-    "filter_market_score": 11,
-    "market_score": 17,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "تصمیم"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "تابناک",
     "title": "شکست بودجه نظامی آمریکا در پی مخالفت با جنگ ایران",
     "link": "https://tabnak.ir/fa/news/4209664/%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D9%BE%DB%8C-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%AA-%D8%A8%D8%A7-%D8%AC%D9%86%DA%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
     "summary": "مجلس سنای آمریکا در پی مخالفت دموکرات ها با ادامه عملیات نظامی تهاجمی علیه ایران، نتوانست لایحه نظامی یک تریلیون دلاری این کشور را پیش ببرد و دست کم در مقطع کنونی به سابقه ۶۵ ساله تصویب متوالی آن پایان داد.",
@@ -6081,104 +6248,6 @@
       "دلار"
     ],
     "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "ایسنا",
-    "title": "سرمایه گذاری ۳۰ میلیون دلاری برای اجرای طرح های صنعتی آبدانان",
-    "link": "https://www.isna.ir/news/1405092718835/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B3%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B7%D8%B1%D8%AD-%D9%87%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D8%A2%D8%A8%D8%AF%D8%A7%D9%86%D8%A7%D9%86",
-    "summary": "استاندار ایلام با اشاره به سرمایه گذاری ۳۰ میلیون دلاری برای اجرای طرح های صنعتی در شهرستان آبدانان گفت: بیش از ۸۰۰ فرصت شغلی مستقیم و غیرمستقیم در آبدانان ایجاد می شود.",
-    "published": "Fri, 18 Dec 2026 17:29:38 GMT",
-    "collected_at": "2026-12-18T23:46:35.237836+03:30",
-    "filter_market_score": 10,
-    "market_score": 16,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "تابناک",
-    "title": "پایان عملیات واریز سود سهام عدالت ۱۴۰۴",
-    "link": "https://tabnak.ir/fa/news/4209087/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B3%D9%88%D8%AF-%D8%B3%D9%87%D8%A7%D9%85-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%DB%B1%DB%B4%DB%B0%DB%B4",
-    "summary": "عملیات واریز مرحله نخست سود سهام عدالت سال ۱۴۰۴ با مشارکت ۱۸ بانک به پایان رسید.",
-    "published": "Fri, 18 Dec 2026 15:40:06 +0000",
-    "collected_at": "2026-12-18T19:26:38.199351+03:30",
-    "filter_market_score": 10,
-    "market_score": 16,
-    "market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "سهام"
-    ],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": true,
@@ -7004,6 +7073,56 @@
   },
   {
     "source": "دنیای اقتصاد",
+    "title": "نفرین بنزین ارزان",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%86%D9%81%D8%AA-126/4316146-%D9%86%D9%81%D8%B1%DB%8C%D9%86-%D8%A8%D9%86%D8%B2%DB%8C%D9%86-%D8%A7%D8%B1%D8%B2%D8%A7%D9%86",
+    "summary": "یارانه سوخت در اقتصادهای نفتی، از روسیه تا ایران، هزینه ای سنگین بر بودجه تحمیل می کند. پرداخت روسیه به پالایشگاه ها در یازده ماه نخست۲۰۲۶ به 24 میلیارد دلار رسیده است.",
+    "published": "Mon, 21 Dec 2026 20:30:00 +0000",
+    "collected_at": "2026-12-22T04:29:13.003038+03:30",
+    "filter_market_score": 8,
+    "market_score": 12,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "نفت",
+      "بودجه"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [
+      "بودجه"
+    ],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "عامل اقتصادی",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
     "title": "کمک موشکی به واشنگتن در بحران جنگ علیه ایران/ استرالیا بازوی موشکی آمریکا می شود؟",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316138-%DA%A9%D9%85%DA%A9-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A8%D9%87-%D9%88%D8%A7%D8%B4%D9%86%DA%AF%D8%AA%D9%86-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%D8%A8%D8%A7%D8%B2%D9%88%DB%8C-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
     "summary": "دولت استرالیا از تسریع طرح چندمیلیارد دلاری تولید موشک های دوربرد خبر داد؛ موشک هایی که قرار است علاوه بر تامین نیازهای نیروهای مسلح استرالیا، در اختیار آمریکا و احتمالا ژاپن نیز قرار گیرند.",
@@ -7142,6 +7261,54 @@
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "نظریه قیمت و «امتیاز گزاف»",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%D9%87-167/4316082-%D9%86%D8%B8%D8%B1%DB%8C%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D9%85%D8%AA%DB%8C%D8%A7%D8%B2-%DA%AF%D8%B2%D8%A7%D9%81",
+    "summary": "در ادبیات اقتصادی، به جهان روایی دلار «امتیاز گزاف» گفته می شود. یک اقتصاددان نشان می دهد که دلار و اوراق ذخیره ایالات متحده نقش دو کالای جانشین را دارند و تقاضای آنها بر اساس قانون عرضه و تقاضا قابل توضیح است.",
+    "published": "Mon, 21 Dec 2026 20:30:00 +0000",
+    "collected_at": "2026-12-22T04:29:13.003099+03:30",
+    "filter_market_score": 7,
+    "market_score": 11,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "عرضه",
+      "تقاضا"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
@@ -7790,6 +7957,50 @@
     "ranking_reasons": [
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "ایسنا",
+    "title": "آمریکا فروش احتمالی سامانه هشدار موشک و ارتباطات ماهواره ای به عربستان را تایید کرد",
+    "link": "https://www.isna.ir/news/1405100100015/%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%81%D8%B1%D9%88%D8%B4-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%DB%8C-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D9%88%D8%B4%DA%A9-%D9%88-%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7%D8%A7%D8%AA-%D9%85%D8%A7%D9%87%D9%88%D8%A7%D8%B1%D9%87-%D8%A7%DB%8C-%D8%A8%D9%87",
+    "summary": "وزارت خارجه آمریکا اعلام کرد که فروش احتمالی یک سامانه هشدار موشک های بالستیک و ارتباطات ماهواره ای و تجهیزات مرتبط با آن به ارزش ۱۲ میلیارد دلار به عربستان سعودی را تایید کرده است.",
+    "published": "Tue, 22 Dec 2026 00:44:42 GMT",
+    "collected_at": "2026-12-22T04:28:50.135207+03:30",
+    "filter_market_score": 5,
+    "market_score": 9,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 5,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
