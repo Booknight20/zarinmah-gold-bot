@@ -64526,5 +64526,53 @@
     "group_message_id": 4940,
     "fully_published": true,
     "last_checked_at": "2026-12-22T21:01:38.330775+00:00"
+  },
+  "c8702cff4c1eb88206cbd5918b801021d0a34844a2ee344305f96e63eb7f9c21": {
+    "title": "تلاش آمریکا برای افزایش ۴۰ هزار بشکه ای ظرفیت تولید سوخت",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405100100411/%D8%AA%D9%84%D8%A7%D8%B4-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B4%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%A8%D8%B4%DA%A9%D9%87-%D8%A7%DB%8C-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%B3%D9%88%D8%AE%D8%AA",
+    "telegram_message_ids": [
+      5180
+    ],
+    "eitaa_message_ids": [
+      188701110
+    ],
+    "group_message_ids": [
+      4944
+    ],
+    "content_hash": "f0db49d0f766eee583b86005f4f70bfc45fad13881a4d75a0e0101bca290d08f",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-23T00:58:54.308440+00:00",
+    "telegram_message_id": 5180,
+    "eitaa_last_sent_at": "2026-12-23T00:58:55.774469+00:00",
+    "eitaa_message_id": 188701110,
+    "group_last_sent_at": "2026-12-23T00:58:57.532378+00:00",
+    "group_message_id": 4944,
+    "fully_published": true,
+    "last_checked_at": "2026-12-23T00:58:57.625556+00:00"
+  },
+  "aa4de44f9d0b39053351f36a0a2a6a6277917d4984fc3ba679b5c8f08c99d7e1": {
+    "title": "قیمت طلا امروز چهارشنبه ۲ دی ۱۴۰۵/ افزایش قیمت طلا",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316352-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
+    "telegram_message_ids": [
+      5181
+    ],
+    "eitaa_message_ids": [
+      188701114
+    ],
+    "group_message_ids": [
+      4945
+    ],
+    "content_hash": "c688777711d115784c3ea6486df3a1b515639252c486e099b935f9f1715a28a0",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-23T00:58:59.438432+00:00",
+    "telegram_message_id": 5181,
+    "eitaa_last_sent_at": "2026-12-23T00:59:01.012496+00:00",
+    "eitaa_message_id": 188701114,
+    "group_last_sent_at": "2026-12-23T00:59:02.729366+00:00",
+    "group_message_id": 4945,
+    "fully_published": true,
+    "last_checked_at": "2026-12-23T00:59:02.824972+00:00"
   }
 }
