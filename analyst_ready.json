@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "analyst": "پیام الیاس کردی",
+    "title": "نکته:این ربات G1 شرکت چینی Unitree است که با قیمت 13.5 هزاردلار به فروش میرسد و هیچ ارتباطی با شرکت دات وان ندارد",
+    "summary": "نکته:این ربات G1 شرکت چینی Unitree است که با قیمت 13.5 هزاردلار به فروش میرسد و هیچ ارتباطی با شرکت دات وان ندارد\n @payamelyaskordi ✅",
+    "full_text": "نکته:این ربات G1 شرکت چینی Unitree است که با قیمت 13.5 هزاردلار به فروش میرسد و هیچ ارتباطی با شرکت دات وان ندارد\n @payamelyaskordi ✅",
+    "source": "پیام الیاس کردی",
+    "link": "https://t.me/PayamElyaskordi/26981",
+    "analysis_score": 8,
+    "market_matches": [
+      "دلار"
+    ],
+    "analysis_matches": [
+      "فروش",
+      "قیمت"
+    ],
+    "market_groups": [
+      "currency"
+    ],
+    "analysis_reasons": [
+      "ارتباط با بازار",
+      "دارای نشانه‌های تحلیل",
+      "دارای داده عددی"
+    ],
+    "priority": "medium",
+    "content_length": 133,
+    "content_complete_from_source": true,
+    "collected_at": "2026-12-23T10:18:38.199907+03:30"
+  }
+]

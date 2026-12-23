@@ -109905,5 +109905,68 @@
     "group_sent_at": "2026-12-23T00:31:48.414044+03:30",
     "group_message_id": 4943,
     "published_at": "2026-12-23T00:31:48.513356+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26981": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "نکته:این ربات G1 شرکت چینی Unitree است که با قیمت 13.5 هزاردلار به فروش میرسد و هیچ ارتباطی با شرکت دات وان ندارد",
+      "summary": "نکته:این ربات G1 شرکت چینی Unitree است که با قیمت 13.5 هزاردلار به فروش میرسد و هیچ ارتباطی با شرکت دات وان ندارد\n @payamelyaskordi ✅",
+      "full_text": "نکته:این ربات G1 شرکت چینی Unitree است که با قیمت 13.5 هزاردلار به فروش میرسد و هیچ ارتباطی با شرکت دات وان ندارد\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26981",
+      "analysis_score": 8,
+      "market_matches": [
+        "دلار"
+      ],
+      "analysis_matches": [
+        "فروش",
+        "قیمت"
+      ],
+      "market_groups": [
+        "currency"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 133,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-23T10:18:38.199907+03:30"
+    },
+    "content_signature": "b697d14fac482e496a982dd770fb5c0a369b71c1a3444e486e0f54a4ab573883",
+    "first_seen_at": "2026-12-23T10:19:05.515730+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5187
+    ],
+    "telegram_last_success_at": "2026-12-23T10:19:06.177603+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-23T10:19:06.250064+03:30",
+    "telegram_message_id": 5187,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      188730497
+    ],
+    "eitaa_last_success_at": "2026-12-23T10:19:07.027264+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-23T10:19:07.098965+03:30",
+    "eitaa_message_id": 188730497,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4951
+    ],
+    "group_last_success_at": "2026-12-23T10:19:07.751424+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-23T10:19:07.823924+03:30",
+    "group_message_id": 4951,
+    "published_at": "2026-12-23T10:19:07.896264+03:30"
   }
 }

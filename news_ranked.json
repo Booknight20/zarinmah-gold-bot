@@ -1259,74 +1259,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "رکوردشکنیِ دوباره در بازار سهام؛ رونق بورس واقعی است؟ +فیلم",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315630-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%B1%D9%88%D9%86%D9%82-%D8%A8%D9%88%D8%B1%D8%B3-%D9%88%D8%A7%D9%82%D8%B9%DB%8C-%D8%A7%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85",
-    "summary": "بورس تهران در معاملات ۲۸ آذر با رشد بیش از ۲ درصدی شاخص ها و ورود ۸.۷ همت پول حقیقی، به روند صعودی خود ادامه داد؛ ارزش معاملات خرد نیز برای ششمین روز متوالی بالاتر از ۶۰ همت ماند و بازدهی شاخص کل و هم وزن از ابتدای سال به ترتیب از ۱۳۷ و ۱۶۴ درصد گذشت.",
-    "published": "Sat, 19 Dec 2026 15:40:50 +0000",
-    "collected_at": "2026-12-19T22:33:50.421818+03:30",
-    "filter_market_score": 31,
-    "market_score": 32,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "سهام",
-        "بازار سهام",
-        "شاخص کل",
-        "ارزش معاملات"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "ارزش معاملات"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد",
-      "صعود",
-      "معاملات",
-      "بازدهی",
-      "روند"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "سهام",
-      "بازار سهام",
-      "شاخص کل",
-      "ارزش معاملات"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "خروج سنگین ۱۲ همت پول حقیقی از بازار سهام/ بورس در آستانه اصلاح یا پرواز؟ +فیلم",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315910-%D8%AE%D8%B1%D9%88%D8%AC-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%87%D9%85%D8%AA-%D9%BE%D9%88%D9%84-%D8%AD%D9%82%DB%8C%D9%82%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%DB%8C%D8%A7-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D9%81%DB%8C%D9%84%D9%85",
     "summary": "رکوردشکنی ارزش معاملات خرد در بورس تهران، هم زمان با افت شاخص ها و خروج سنگین پول حقیقی رقم خورد. در معاملات ۲۹ آذر، ۷۳ درصد نمادها سرخ پوش شدند و حدود ۱۲ همت نقدینگی حقیقی از بازار خارج شد؛ اتفاقی که بار دیگر موضوع ارزش گذاری سهام در مقایسه با اوراق اخزا را برجسته کرد.",
@@ -1929,6 +1861,67 @@
       "ارتباط بازار در خلاصه",
       "عامل پراثر اقتصادی یا سیاسی",
       "عامل اقتصادی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت یورو. دلار و انواع ارزها امروز ۲ دی ۱۴۰۵ در بازار/ یورو روی قیمت ۳۱۰ هزار و ۷۰۰ تومان ایستاد + جدول",
+    "link": "https://www.khabaronline.ir/news/2318102/%D9%82%DB%8C%D9%85%D8%AA-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D9%84%D8%A7%D8%B1-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88",
+    "summary": "قیمت دلار، یورو و سایر ارزها ۲ دی ماه ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۹ هزار و ۵۰۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۰ هزار و ۷۰۰ تومان فروخته شد.",
+    "published": "Wed, 23 Dec 2026 05:35:52 GMT",
+    "collected_at": "2026-12-23T10:18:07.682564+03:30",
+    "filter_market_score": 26,
+    "market_score": 30,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار",
+      "ارز",
+      "یورو"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -2568,69 +2561,6 @@
     "ranking_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت طلا امروز ۲۸ آذر ۱۴۰۵ در زمان بسته شدن بازار/ مثقال طلا به قیمت ۱۰۸ میلیون و ۵۰۰ هزار تومان فروش رفت + جدول",
-    "link": "https://www.khabaronline.ir/news/2316829/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%D8%AB%D9%82%D8%A7%D9%84-%D8%B7%D9%84%D8%A7",
-    "summary": "قیمت طلا در بازار تهران ۲۸ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۵۸ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۵۰۰ هزار تومان رسید.",
-    "published": "Sat, 19 Dec 2026 18:40:38 GMT",
-    "collected_at": "2026-12-19T22:34:01.901867+03:30",
-    "filter_market_score": 28,
-    "market_score": 28,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "مثقال طلا",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "مشرق",
     "title": "همتی در پاسخ به منتقدان ارزی؛ بازار ارز رها نشده است",
     "link": "https://www.mashreghnews.ir/news/1860738/%D9%87%D9%85%D8%AA%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%D8%B3%D8%AE-%D8%A8%D9%87-%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A7%D9%86-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%B1%D9%87%D8%A7-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
@@ -3191,68 +3121,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "دلار در ایستگاه دی ماه/ نگاهی به قیمت ارز در پنج زمستان اخیر",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315657-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D9%86%DA%AF%D8%A7%D9%87%DB%8C-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D8%B1%D8%B2-%D8%AF%D8%B1-%D9%BE%D9%86%D8%AC-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%AE%DB%8C%D8%B1",
-    "summary": "داده های پنج دی ماه اخیر نشان می دهد دلار آزاد جز در دی ۱۴۰۰، هر سال در این ماه رشد کرده؛ روندی که با تقاضای فصلی پایان سال میلادی و تحولات سیاسی هم زمان بوده است. اکنون، در شرایطی که دلار در سال ۱۴۰۵ به محدوده ۳۰۰ هزار تومان رسیده، بازار به استقبال دی ماه دیگری می رود؛ ماهی که در اقتصاد ایران اغلب با نوسان و فشار صعودی ارز همراه بوده است.",
-    "published": "Sat, 19 Dec 2026 16:33:10 +0000",
-    "collected_at": "2026-12-19T22:33:50.421702+03:30",
-    "filter_market_score": 25,
-    "market_score": 26,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "رشد",
-      "صعود",
-      "نوسان",
-      "تقاضا",
-      "داده",
-      "روند"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "عوامل خروج 12 همت از بورس",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4315893-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%AE%D8%B1%D9%88%D8%AC-%D9%87%D9%85%D8%AA-%D8%A7%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3",
     "summary": "بورس تهران دیروز یکی از روزهای عجیب خود را پشت سر گذاشت و ورق معاملات این بازار برگشت. افزایش فشار عرضه و عقب نشینی شاخص های سهامی،فضای بازار را تحت تاثیر قرار داد و به خروج قابل توجه پول حقیقی ها از تالار شیشه ای انجامید. این اتفاق در شرایطی رقم خورد که بازار سهام طی هفته های گذشته مسیر صعودی پرشتابی را پیمود و بازدهی آن از ابتدای سال تا روز شنبه به ۱۸۶درصد رسید. یکی از مهم ترین اتفاقات معاملات روز یکشنبه، عبور ارزش معاملات خرد از مرز ۱۰۰همت بود. این متغیر برای نخستین بار به محدوده ۱۰۷همت رسید.",
@@ -3502,6 +3370,66 @@
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
       "عامل پراثر اقتصادی یا سیاسی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت سکه امروز ۲ دی ۱۴۰۵ در بازار/ ربع سکه به قیمت ۷۲ میلیون و ۶۰۰ هزار تومان رسید + جدول",
+    "link": "https://www.khabaronline.ir/news/2318100/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DB%B7%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
+    "summary": "قیمت سکه در بازار تهران ۲ دی ماه ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۲ میلیون و ۲۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۲ میلیون و ۶۰۰ هزار تومان فروخته شد.",
+    "published": "Wed, 23 Dec 2026 05:25:00 GMT",
+    "collected_at": "2026-12-23T10:18:07.682591+03:30",
+    "filter_market_score": 15,
+    "market_score": 26,
+    "market_matches": {
+      "gold": [
+        "سکه",
+        "ربع سکه",
+        "سکه امامی"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "سکه",
+        "ربع سکه"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "سکه",
+        "سکه امامی",
+        "ربع سکه"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "سکه",
+      "ربع سکه",
+      "سکه امامی"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -4909,64 +4837,6 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "پیش بینی بورس فردا یکشنبه ۲۹ آذر ۱۴۰۵/ سیگنال های مثبت از تداوم روند صعودی",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315693-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84-%D9%87%D8%A7%DB%8C-%D9%85%D8%AB%D8%A8%D8%AA-%D8%A7%D8%B2-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%B1%D9%88%D9%86%D8%AF-%D8%B5%D8%B9%D9%88%D8%AF%DB%8C",
-    "summary": "پیش بینی بورس فردا 29 آذرماه همچنان مثبت است و احتمال افزایش شاخص ها بیشتر به نظر می رسد؛ با این تفاوت که نباید انتظار تکرار رشد بیش از ۲ درصدی امروز را به عنوان سناریوی اصلی در نظر گرفت.",
-    "published": "Sat, 19 Dec 2026 18:52:23 +0000",
-    "collected_at": "2026-12-19T22:33:50.421480+03:30",
-    "filter_market_score": 15,
-    "market_score": 20,
-    "market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "صعود",
-      "پیش‌بینی",
-      "پیش بینی",
-      "روند",
-      "سیگنال",
-      "افزایش",
-      "رشد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "مشرق",
     "title": "اتحادیه اروپا حدود ۱۰ میلیارد یورو به اوکراین اختصاص داد",
     "link": "https://www.mashreghnews.ir/news/1861188/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-%DB%B1%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%DB%8C%D9%88%D8%B1%D9%88-%D8%A8%D9%87-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%D8%AF%D8%A7%D8%AF",
@@ -5552,6 +5422,58 @@
     "ranking_applied": true
   },
   {
+    "source": "مهر",
+    "title": "هزینه ترانزیت کامیون های ایرانی در ترکیه حداقل ۱۰۰ دلار بیشتر می شود",
+    "link": "https://www.mehrnews.com/news/7050256/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%AA-%DA%A9%D8%A7%D9%85%DB%8C%D9%88%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%DB%B1%DB%B0%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1",
+    "summary": "یک مقام صنفی گفت: با اجرای مقررات جدید گمرکی ترکیه از اول ژانویه ۲۰۲۷ و الزام استفاده از سند T1، هزینه ترانزیت کامیون های ایرانی حداقل ۱۰۰ دلار افزایش می یابد.",
+    "published": "Wed, 23 Dec 2026 06:03:12 GMT",
+    "collected_at": "2026-12-23T10:17:54.332003+03:30",
+    "filter_market_score": 11,
+    "market_score": 17,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "دنیای اقتصاد",
     "title": "قیمت نفت ریزش کرد",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316231-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%B1%DB%8C%D8%B2%D8%B4-%DA%A9%D8%B1%D8%AF",
@@ -5930,57 +5852,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "آمریکا، اسرائیل را مسلح کرد/ بمب های ۶۰ هزار پوندی در راه تل آویو",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315650-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%B1%D8%A7-%D9%85%D8%B3%D9%84%D8%AD-%DA%A9%D8%B1%D8%AF-%D8%A8%D9%85%D8%A8-%D9%87%D8%A7%DB%8C-%D9%87%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%86%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%AA%D9%84-%D8%A2%D9%88%DB%8C%D9%88",
-    "summary": "آمریکا با وجود مخالفت دموکرات های مجلس نمایندگان و سنا، با فروش حدود ۶ میلیارد دلار تسلیحات به اسرائیل موافقت کرد.",
-    "published": "Sat, 19 Dec 2026 16:20:23 +0000",
-    "collected_at": "2026-12-19T22:33:50.421715+03:30",
-    "filter_market_score": 11,
-    "market_score": 16,
-    "market_matches": {
-      "currency": [
-        "پوند",
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "پوند"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "پوند",
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "موافقت آمریکا با فروش تسلیحات به ارزش ۱۲ میلیارد دلار به عربستان",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316209-%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%A7-%D9%81%D8%B1%D9%88%D8%B4-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B1%D8%B2%D8%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86",
     "summary": "آمریکا با فروش احتمالی سامانه هشدار موشک های بالستیک، تجهیزات ارتباطات ماهواره ای و تجهیزات مرتبط به عربستان به ارزش ۱۲ میلیارد دلار موافقت کرد.",
@@ -6078,55 +5949,6 @@
     "ranking_applied": true
   },
   {
-    "source": "مشرق",
-    "title": "موافقت آمریکا با فروش ۶ میلیارد دلار تسلیحات به رژیم صهیونیستی",
-    "link": "https://www.mashreghnews.ir/news/1860588/%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%A7-%D9%81%D8%B1%D9%88%D8%B4-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA-%D8%A8%D9%87-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C",
-    "summary": "روزنامه واشنگتن پست نوشت دولت آمریکا با وجود مخالفت دموکرات های مجلس نمایندگان و سنا، با فروش حدود ۶ میلیارد دلار تسلیحات به رژیم صهیونیستی موافقت کرده است.",
-    "published": "Sat, 19 Dec 2026 16:22:00 GMT",
-    "collected_at": "2026-12-19T22:34:20.908425+03:30",
-    "filter_market_score": 10,
-    "market_score": 16,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "از خروج 12 همت پول حقیقی از بورس تا نگرانی ترکیه نسبت به بازگشت جنگ به منطقه",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-201/4316001-%D8%A7%D8%B2-%D8%AE%D8%B1%D9%88%D8%AC-%D9%87%D9%85%D8%AA-%D9%BE%D9%88%D9%84-%D8%AD%D9%82%DB%8C%D9%82%DB%8C-%D8%A7%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AA%D8%A7-%D9%86%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%AC%D9%86%DA%AF-%D8%A8%D9%87-%D9%85%D9%86%D8%B7%D9%82%D9%87",
@@ -6170,59 +5992,6 @@
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
       "عامل پراثر اقتصادی یا سیاسی",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "افزایش نجومی حق بیمه عبور کشتی ها از تنگه هرمز",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315625-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%D8%AC%D9%88%D9%85%DB%8C-%D8%AD%D9%82-%D8%A8%DB%8C%D9%85%D9%87-%D8%B9%D8%A8%D9%88%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2",
-    "summary": "روزنامه واشنگتن پست گزارش داد حق بیمه عبور کشتی ها از تنگه هرمز به ۶ تا ۱۰ میلیون دلار برای هر سفر رسیده است.",
-    "published": "Sat, 19 Dec 2026 15:30:28 +0000",
-    "collected_at": "2026-12-19T22:33:50.421843+03:30",
-    "filter_market_score": 8,
-    "market_score": 16,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [
-      "تنگه هرمز"
-    ],
-    "signal_matches": [
-      "افزایش",
-      "گزارش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "تنگه هرمز"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
@@ -6631,6 +6400,54 @@
     "ranking_applied": true
   },
   {
+    "source": "مشرق",
+    "title": "افزایش بدهی های آمریکا سرعت گرفت؛ هر ساعت ۲۹۰ میلیون دلار!",
+    "link": "https://www.mashreghnews.ir/news/1861220/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D8%AF%D9%87%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B3%D8%B1%D8%B9%D8%AA-%DA%AF%D8%B1%D9%81%D8%AA-%D9%87%D8%B1-%D8%B3%D8%A7%D8%B9%D8%AA-%DB%B2%DB%B9%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1",
+    "summary": "آمارهای وزارت خزانه داری آمریکا از افزایش سریع بدهی های این کشور در هر ساعت حکایت دارد.",
+    "published": "Wed, 23 Dec 2026 05:00:00 GMT",
+    "collected_at": "2026-12-23T10:18:20.510727+03:30",
+    "filter_market_score": 7,
+    "market_score": 14,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش",
+      "آمار"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "تابناک",
     "title": "ابلاغ ممنوعیت واردات خودرو به مناطق آزاد و ویژه اقتصادی",
     "link": "https://tabnak.ir/fa/news/4209773/%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%88-%D9%88%DB%8C%DA%98%D9%87-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C",
@@ -6779,6 +6596,53 @@
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "مشرق",
+    "title": "سیم کارت به مثابه دارایی؛ وقتی کدهای قدیمی ۰۹۱۲ از طلا پیشی می گیرند",
+    "link": "https://www.mashreghnews.ir/news/1860802/%D8%B3%DB%8C%D9%85-%DA%A9%D8%A7%D8%B1%D8%AA-%D8%A8%D9%87-%D9%85%D8%AB%D8%A7%D8%A8%D9%87-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C%DB%8C-%D9%88%D9%82%D8%AA%DB%8C-%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-%D9%82%D8%AF%DB%8C%D9%85%DB%8C-%DB%B0%DB%B9%DB%B1%DB%B2-%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7-%D9%BE%DB%8C%D8%B4%DB%8C-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D9%86%D8%AF",
+    "summary": "قدمت، خوش خوانی و محدودیت عرضه، کدهای قدیمی ۰۹۱۲ را از یک ابزار ارتباطی به دارایی ای نمادین تبدیل کرده است.",
+    "published": "Wed, 23 Dec 2026 06:31:00 GMT",
+    "collected_at": "2026-12-23T10:18:20.510532+03:30",
+    "filter_market_score": 7,
+    "market_score": 13,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "عرضه"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -6982,54 +6846,6 @@
     "ranking_applied": true
   },
   {
-    "source": "ایسنا",
-    "title": "توافق نامه همکاری اقتصادی استان اردبیل با کشور اوگاندا امضا شد",
-    "link": "https://www.isna.ir/news/1405092819644/%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%86%D8%A7%D9%85%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84-%D8%A8%D8%A7-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D9%88%DA%AF%D8%A7%D9%86%D8%AF%D8%A7-%D8%A7%D9%85%D8%B6%D8%A7-%D8%B4%D8%AF",
-    "summary": "با حضور استاندار اردبیل و در راستای توسعه دیپلماسی اقتصادی، توافق نامه همکاری اقتصادی بین شرکت ماشین سازی اردبیل از شرکت های مستقر در مرکز رشد گیاهان دارویی جهاددانشگاهی استان اردبیل در زمینه تولید ماشین آلات دارویی و غذایی به ارزش ۵۰ میلیون دلار با کاردار اوگاندا در جمهوری اسلامی ایران امضا شد.",
-    "published": "Sat, 19 Dec 2026 17:57:07 GMT",
-    "collected_at": "2026-12-19T22:33:26.903201+03:30",
-    "filter_market_score": 7,
-    "market_score": 12,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "توافق",
-      "رشد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "نظریه قیمت و «امتیاز گزاف»",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%D9%87-167/4316082-%D9%86%D8%B8%D8%B1%DB%8C%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D9%85%D8%AA%DB%8C%D8%A7%D8%B2-%DA%AF%D8%B2%D8%A7%D9%81",
@@ -7102,53 +6918,6 @@
     "major_event_matches": [],
     "signal_matches": [
       "حمایت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "ژاپن به زلنسکی کمک میلیاردی کرد",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315640-%DA%98%D8%A7%D9%BE%D9%86-%D8%A8%D9%87-%D8%B2%D9%84%D9%86%D8%B3%DA%A9%DB%8C-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%DA%A9%D8%B1%D8%AF",
-    "summary": "رئیس جمهور اوکراین اعلام کرد که ژاپن تصمیم گرفته ۳.۵ میلیارد دلار دیگر کمک مالی در اختیار اوکراین قرار دهد.",
-    "published": "Sat, 19 Dec 2026 16:05:05 +0000",
-    "collected_at": "2026-12-19T22:33:50.421740+03:30",
-    "filter_market_score": 6,
-    "market_score": 11,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "تصمیم"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true,
@@ -7543,6 +7312,50 @@
     "ranking_applied": true
   },
   {
+    "source": "تابناک",
+    "title": "کلینت ایستوود در ۹۶ سالگی درگذشت؛ پایان زندگی مردی که سینما را از دو سوی دوربین فتح کرد",
+    "link": "https://tabnak.ir/fa/news/4210010/%DA%A9%D9%84%DB%8C%D9%86%D8%AA-%D8%A7%DB%8C%D8%B3%D8%AA%D9%88%D9%88%D8%AF-%D8%AF%D8%B1-%DB%B9%DB%B6-%D8%B3%D8%A7%D9%84%DA%AF%DB%8C-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D9%85%D8%B1%D8%AF%DB%8C-%DA%A9%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%AF%D9%88-%D8%B3%D9%88%DB%8C-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D8%AA%D8%AD-%DA%A9%D8%B1%D8%AF",
+    "summary": "کلینت ایستوود، بازیگر، کارگردان و تهیه کننده سرشناس سینمای آمریکا که با نقش آفرینی در فیلم های وسترن و مجموعه «هری کثیف» به شهرت جهانی رسید و بعدها با ساخت آثاری چون «نابخشوده» و «دختر میلیون دلاری» نام خود را در تاریخ سینما ماندگار کرد، در ۹۶ سالگی درگذشت. مرگ او پایانی بر زندگی هنرمندی است که بیش از هفت دهه در سینما حضور داشت و حتی در سال های پایانی عمر نیز از فیلمسازی فاصله نگرفت.",
+    "published": "Wed, 23 Dec 2026 06:05:27 +0000",
+    "collected_at": "2026-12-23T10:18:12.278507+03:30",
+    "filter_market_score": 4,
+    "market_score": 8,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "low",
+    "filter_score_bonus": 4,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "دنیای اقتصاد",
     "title": "حکم سنگین فیفا علیه باشگاه ترکیه ای",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316321-%D8%AD%DA%A9%D9%85-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%81%DB%8C%D9%81%D8%A7-%D8%B9%D9%84%DB%8C%D9%87-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A7%DB%8C",
@@ -7676,50 +7489,6 @@
   },
   {
     "source": "مشرق",
-    "title": "افشاگری پس از ۳۰ سال؛ چرا سرود ملی را نخواندیم؟",
-    "link": "https://www.mashreghnews.ir/news/1860486/%D8%A7%D9%81%D8%B4%D8%A7%DA%AF%D8%B1%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%DB%B3%DB%B0-%D8%B3%D8%A7%D9%84-%DA%86%D8%B1%D8%A7-%D8%B3%D8%B1%D9%88%D8%AF-%D9%85%D9%84%DB%8C-%D8%B1%D8%A7-%D9%86%D8%AE%D9%88%D8%A7%D9%86%D8%AF%DB%8C%D9%85",
-    "summary": "مارسل دسایی پس از ۳۰ سال، اتهام های سیاسی و جنجال های شکل گرفته پیرامون نخواندن سرود ملی فرانسه در یورو ۱۹۹۶ را رد کرد و دلیل سکوت بازیکنان این تیم را توضیح داد.",
-    "published": "Sat, 19 Dec 2026 17:07:00 GMT",
-    "collected_at": "2026-12-19T22:34:20.908371+03:30",
-    "filter_market_score": 4,
-    "market_score": 8,
-    "market_matches": {
-      "currency": [
-        "یورو"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "low",
-    "filter_score_bonus": 4,
-    "gold_matches": [],
-    "currency_matches": [
-      "یورو"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "مشرق",
     "title": "ثروتمندترین مرد ایتالیا در حسرت خرید یوونتوس",
     "link": "https://www.mashreghnews.ir/news/1860567/%D8%AB%D8%B1%D9%88%D8%AA%D9%85%D9%86%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B1%D8%AF-%D8%A7%DB%8C%D8%AA%D8%A7%D9%84%DB%8C%D8%A7-%D8%AF%D8%B1-%D8%AD%D8%B3%D8%B1%D8%AA-%D8%AE%D8%B1%DB%8C%D8%AF-%DB%8C%D9%88%D9%88%D9%86%D8%AA%D9%88%D8%B3",
     "summary": "جانکارلو دواسینی یک سال پس از ناکامی در خرید سهام عمده باشگاه یوونتوس، به صدر فهرست ثروتمندترین افراد ایتالیا رسید.",
@@ -7751,49 +7520,6 @@
     "stock_matches": [
       "سهام"
     ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "تابناک",
-    "title": "بازی AFC با مجوز پرسپولیس؛ تاج در دو سوی ماجرا چه می کند؟",
-    "link": "https://tabnak.ir/fa/news/4209312/%D8%A8%D8%A7%D8%B2%DB%8C-afc-%D8%A8%D8%A7-%D9%85%D8%AC%D9%88%D8%B2-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7%D8%AC-%D8%AF%D8%B1-%D8%AF%D9%88-%D8%B3%D9%88%DB%8C-%D9%85%D8%A7%D8%AC%D8%B1%D8%A7-%DA%86%D9%87-%D9%85%DB%8C%DA%A9%D9%86%D8%AF",
-    "summary": "در شرایطی که مهدی تاج هم زمان رئیس فدراسیون ایران و نایب رئیس AFC است، لغو مجوز حرفه ای پرسپولیس به دلیل شکایتی که این باشگاه برای وصول مطالبات چند میلیون دلاری خود از این کنفدراسیون فراتر از یک پرونده باشگاهی اهمیت پیدا می کند.",
-    "published": "Sat, 19 Dec 2026 16:04:12 +0000",
-    "collected_at": "2026-12-19T22:34:08.306753+03:30",
-    "filter_market_score": 4,
-    "market_score": 6,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "low",
-    "filter_score_bonus": 4,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": false,
