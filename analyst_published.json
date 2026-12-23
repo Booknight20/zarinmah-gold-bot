@@ -110453,5 +110453,71 @@
     "group_sent_at": "2026-12-23T18:07:26.060999+03:30",
     "group_message_id": 4963,
     "published_at": "2026-12-23T18:07:26.170625+03:30"
+  },
+  "https://t.me/PayamElyaskordi/26989": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "رکوردشکنی نفت جهان در سایه بیسته بودن هرمز",
+      "summary": "رکوردشکنی نفت جهان در سایه بیسته بودن هرمز \nواردات جهانی نفت خام و میعانات در آبان و اوایل آذر به روزانه ۴۷.۵ میلیون بشکه رسید؛ جهش ۳۲ درصدی نسبت به کف سال و ثبت رکورد تاریخی\n\n نکته: تو همین مدت آمریکا ذخایر خیلی زیادی از نفت خودش رو فروخته که هم جلوی رفتن نفت بالای ۱۰۰ دلارو گرفته هم تونسته جای ایران رو فروش نفت بگیره \n @payamelyaskordi ✅",
+      "full_text": "رکوردشکنی نفت جهان در سایه بیسته بودن هرمز \nواردات جهانی نفت خام و میعانات در آبان و اوایل آذر به روزانه ۴۷.۵ میلیون بشکه رسید؛ جهش ۳۲ درصدی نسبت به کف سال و ثبت رکورد تاریخی\n\n نکته: تو همین مدت آمریکا ذخایر خیلی زیادی از نفت خودش رو فروخته که هم جلوی رفتن نفت بالای ۱۰۰ دلارو گرفته هم تونسته جای ایران رو فروش نفت بگیره \n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/26989",
+      "analysis_score": 12,
+      "market_matches": [
+        "دلار",
+        "نفت"
+      ],
+      "analysis_matches": [
+        "فروش"
+      ],
+      "market_groups": [
+        "currency",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 341,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-23T23:41:10.758841+03:30"
+    },
+    "content_signature": "11cb3341ee84ce0b67a4c0879558e059544e940ff792215af5cd91faa123e40a",
+    "first_seen_at": "2026-12-23T23:41:39.019855+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5204
+    ],
+    "telegram_last_success_at": "2026-12-23T23:41:39.590977+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-23T23:41:39.704113+03:30",
+    "telegram_message_id": 5204,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      188844617
+    ],
+    "eitaa_last_success_at": "2026-12-23T23:41:41.701753+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-23T23:41:41.805933+03:30",
+    "eitaa_message_id": 188844617,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      4968
+    ],
+    "group_last_success_at": "2026-12-23T23:41:42.480282+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-23T23:41:42.583920+03:30",
+    "group_message_id": 4968,
+    "published_at": "2026-12-23T23:41:42.683879+03:30"
   }
 }

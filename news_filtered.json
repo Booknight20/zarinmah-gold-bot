@@ -320,6 +320,57 @@
     "filter_applied": true
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "بازدهی طلا و سکه در پاییز ۱۴۰۵ / ربع سکه صدرنشین شد/ طلای ۱۸ عیار چقدر رشد کرد؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316438-%D8%A8%D8%A7%D8%B2%D8%AF%D9%87%DB%8C-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86-%D8%B4%D8%AF-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1-%DA%86%D9%82%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AF-%DA%A9%D8%B1%D8%AF",
+    "summary": "ربع سکه با بازدهی ۱۱.۲۷ درصدی پربازده ترین دارایی بازار طلا در پاییز ۱۴۰۵ شد؛ در همین مدت طلای ۱۸ عیار ۵.۴۷ درصد سود نصیب سرمایه گذاران کرد.",
+    "published": "Wed, 23 Dec 2026 17:45:50 +0000",
+    "collected_at": "2026-12-23T23:40:25.123693+03:30",
+    "filter_market_score": 34,
+    "market_score": 34,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار",
+        "ربع سکه"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار",
+        "ربع سکه"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار",
+        "ربع سکه"
+      ]
+    },
+    "full_text_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار",
+        "ربع سکه"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "رشد",
+      "بازدهی",
+      "سود"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "رالی فناوری در وال استریت، نفت در کانال ۹۰ دلار؛ طلا زیر فشار سیاست های انقباضی",
     "link": "https://www.khabaronline.ir/news/2317935/%D8%B1%D8%A7%D9%84%DB%8C-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%88%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA%D8%B1%DB%8C%D8%AA-%D9%86%D9%81%D8%AA-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%DB%B9%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1-%D9%81%D8%B4%D8%A7%D8%B1",
@@ -497,59 +548,6 @@
       "عرضه",
       "تقاضا",
       "صادرات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت طلا امروز ۲۹ آذر ۱۴۰۵ در زمان بازگشایی بازار/ طلای ۱۸عیار ۲۵ میلیون و ۵۸ هزار تومان قیمت پیدا کرد + جدول",
-    "link": "https://www.khabaronline.ir/news/2316847/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8%D8%B9%DB%8C%D8%A7%D8%B1",
-    "summary": "قیمت طلا در بازار تهران ۲۹ آذر ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۵ میلیون و ۵۸ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۵۰۰ هزار تومان رسید.",
-    "published": "Sun, 20 Dec 2026 05:20:00 GMT",
-    "collected_at": "2026-12-20T09:02:10.549436+03:30",
-    "filter_market_score": 33,
-    "market_score": 33,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار",
-        "مثقال طلا",
-        "گرم طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "گرم طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "گرم طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "بازگشایی",
-      "اعلام شد"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -1229,6 +1227,54 @@
     "filter_applied": true
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "پیش بینی قیمت طلا در زمستان ۱۴۰۵ / طلای ۱۸ عیار در آستانه ورود به کانال ۲۸ میلیون تومان؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316436-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86",
+    "summary": "طلای ۱۸ عیار زمستان ۱۴۰۵ را با نرخ ۲۴ میلیون و ۹۲۹ هزار تومان آغاز کرده و سه محرک اصلی می توانند قیمت آن را تا کانال ۲۸ میلیون تومان بالا ببرند.",
+    "published": "Wed, 23 Dec 2026 16:22:17 +0000",
+    "collected_at": "2026-12-23T23:40:25.123807+03:30",
+    "filter_market_score": 28,
+    "market_score": 28,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "full_text_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "پیش‌بینی",
+      "پیش بینی",
+      "قیمت",
+      "نرخ"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "قیمت طلا امروز اول دی ۱۴۰۵ در زمان بسته شدن بازار/ مثقال طلا به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید + جدول",
     "link": "https://www.khabaronline.ir/news/2318051/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%D8%AB%D9%82%D8%A7%D9%84-%D8%B7%D9%84%D8%A7",
@@ -1373,6 +1419,53 @@
       "قیمت",
       "بازگشایی",
       "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "پیش بینی قیمت دلار در زمستان ۱۴۰۵ / درهم در پاییز از دلار سبقت گرفت / کدام ارز بیشترین بازدهی را ثبت کرد؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316444-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2-%D8%A7%D8%B2-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B3%D8%A8%D9%82%D8%AA-%DA%AF%D8%B1%D9%81%D8%AA-%DA%A9%D8%AF%D8%A7%D9%85-%D8%A7%D8%B1%D8%B2-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%D8%AF%D9%87%DB%8C-%D8%B1%D8%A7-%D8%AB%D8%A8%D8%AA-%DA%A9%D8%B1%D8%AF",
+    "summary": "درهم با بازدهی ۲۷ درصدی از دلار پیشی گرفت؛ حالا بازار در انتظار تعیین مسیر دلار در زمستان و آزمون دوباره کانال ۳۰۰ هزار تومان است.",
+    "published": "Wed, 23 Dec 2026 18:45:41 +0000",
+    "collected_at": "2026-12-23T23:40:25.123615+03:30",
+    "filter_market_score": 26,
+    "market_score": 26,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "درهم"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "درهم"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار",
+        "درهم"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "درهم"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "پیش‌بینی",
+      "پیش بینی",
+      "قیمت",
+      "بازدهی"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -1953,56 +2046,6 @@
     "signal_matches": [
       "نرخ",
       "آمار"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت طلا و سکه امروز یکشنبه ۲۹ آذر ۱۴۰۵ / کاهش قیمت طلا و سکه",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315762-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
-    "summary": "طلای 18 عیار افت کرد و قیمت سکه امامی امروز با کاهش، در نرخ 251 میلیون و 200 هزار تومان در معامله بود.",
-    "published": "Sun, 20 Dec 2026 04:25:44 +0000",
-    "collected_at": "2026-12-20T09:01:57.466332+03:30",
-    "filter_market_score": 24,
-    "market_score": 24,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار",
-        "سکه امامی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار",
-        "سکه امامی"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار",
-        "سکه امامی"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش",
-      "قیمت",
-      "افت",
-      "نرخ",
-      "معامله"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -2658,54 +2701,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "قیمت طلا امروز یکشنبه ۲۹ آذر ۱۴۰۵",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315764-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1",
-    "summary": "قیمت طلا امروز بدون تغییر نسبت به روز گذشته، 3,658 (سه هزار و ششصد و پنجاه و هشت) دلار نرخ گذاری شد.",
-    "published": "Sun, 20 Dec 2026 04:29:30 +0000",
-    "collected_at": "2026-12-20T09:01:57.466284+03:30",
-    "filter_market_score": 19,
-    "market_score": 19,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "نرخ",
-      "تغییر"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "قیمت طلا امروز چهارشنبه ۲ دی ۱۴۰۵/ افزایش قیمت طلا",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316352-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
     "summary": "قیمت طلا امروز با افزایش 7 دلاری نسبت به روز گذشته، 3,606 (سه هزار و ششصد و شش) دلار نرخ گذاری شد.",
@@ -3187,48 +3182,6 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت سکه امروز ۲۹ آذر ۱۴۰۵ در زمان بازگشایی بازار/ ربع سکه به قیمت ۷۱ میلیون و ۳۰۰ هزار تومان فروخته شد + جدول",
-    "link": "https://www.khabaronline.ir/news/2316848/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87",
-    "summary": "قیمت سکه در بازار تهران ۲۹ آذر ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۱ میلیون و ۲۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۱ میلیون و ۳۰۰ هزار تومان فروخته شد.",
-    "published": "Sun, 20 Dec 2026 05:15:00 GMT",
-    "collected_at": "2026-12-20T09:02:10.549466+03:30",
-    "filter_market_score": 16,
-    "market_score": 16,
-    "market_matches": {
-      "gold": [
-        "ربع سکه",
-        "سکه امامی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "ربع سکه"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "سکه امامی",
-        "ربع سکه"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "سکه امامی",
-        "ربع سکه"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "بازگشایی",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
     "title": "قیمت سکه امروز ۲ دی ۱۴۰۵ در بازار/ ربع سکه به قیمت ۷۲ میلیون و ۶۰۰ هزار تومان رسید + جدول",
     "link": "https://www.khabaronline.ir/news/2318100/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DB%B7%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
     "summary": "قیمت سکه در بازار تهران ۲ دی ماه ۱۴۰۵ اعلام شد و سکه امامی به قیمت ۲۵۲ میلیون و ۲۰۰ هزار تومان فروش رفت. ربع سکه به قیمت ۷۲ میلیون و ۶۰۰ هزار تومان فروخته شد.",
@@ -3443,41 +3396,40 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "قیمت طلا ۱۸ عیار امروز یکشنبه ۲۹ آذر ۱۴۰۵ / کاهش قیمت طلا",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315761-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
-    "summary": "طبق اعلام سایت اتحادیه طلا و جواهر قیمت گرم طلا ۱۸ عیار با کاهش، به 25 میلیون و 58 هزار و 900 تومان رسید.",
-    "published": "Sun, 20 Dec 2026 04:27:49 +0000",
-    "collected_at": "2026-12-20T09:01:57.466303+03:30",
-    "filter_market_score": 15,
-    "market_score": 15,
+    "title": "پیش بینی قیمت سکه امامی در زمستان ۱۴۰۵ / سکه ۲۷۰ میلیونی می شود؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316437-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%DA%A9%D9%87-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+    "summary": "سکه امامی زمستان را با قیمت ۲۵۲ میلیون تومان آغاز کرده و در صورت عبور از مقاومت ۲۶۰ میلیون تومانی، می تواند به سمت کانال ۲۷۰ میلیون تومان حرکت کند.",
+    "published": "Wed, 23 Dec 2026 17:00:23 +0000",
+    "collected_at": "2026-12-23T23:40:25.123763+03:30",
+    "filter_market_score": 14,
+    "market_score": 14,
     "market_matches": {
       "gold": [
-        "طلا",
-        "گرم طلا"
+        "سکه امامی"
       ]
     },
     "title_market_matches": {
       "gold": [
-        "طلا"
+        "سکه امامی"
       ]
     },
     "summary_market_matches": {
       "gold": [
-        "طلا",
-        "گرم طلا"
+        "سکه امامی"
       ]
     },
     "full_text_market_matches": {
       "gold": [
-        "طلا",
-        "گرم طلا"
+        "سکه امامی"
       ]
     },
     "driver_matches": [],
     "major_event_matches": [],
     "signal_matches": [
-      "کاهش",
-      "قیمت"
+      "پیش‌بینی",
+      "پیش بینی",
+      "قیمت",
+      "مقاومت"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -4025,47 +3977,6 @@
     "filter_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت خودرو امروز ۲۹ آذر ۱۴۰۵/ کاهش سنگین قیمت خودروهای پرفروش؛ شاهین ۷۲ میلیون تومان ارزان شد و ۳ میلیارد و ۵۴۰ میلیون تومان فروش رفت + جدول",
-    "link": "https://www.khabaronline.ir/news/2316896/%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%DA%A9%D8%A7%D9%87%D8%B4-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D9%81%D8%B1%D9%88%D8%B4",
-    "summary": "قیمت خودرو امروز در پی افت نرخ ارز، کاهش سنگینی را در بازار محصولات ایران خودرو و سایپا ثبت کرد؛ با این وجود، این افت قیمت هنوز نتوانسته حجم معاملات را افزایش دهد و خریداران را به بازار بازگرداند. بر این اساس، قیمت شاهین اتوماتیک امروز ۷۲ میلیون تومان کاهش یافت و به سه میلیارد و ۵۴۰ میلیون تومان رسید.",
-    "published": "Sun, 20 Dec 2026 05:10:00 GMT",
-    "collected_at": "2026-12-20T09:02:10.549487+03:30",
-    "filter_market_score": 12,
-    "market_score": 12,
-    "market_matches": {
-      "currency": [
-        "ارز",
-        "نرخ ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "ارز",
-        "نرخ ارز"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "ارز",
-        "نرخ ارز"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش",
-      "قیمت",
-      "افزایش",
-      "افت",
-      "نرخ",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "مهر",
     "title": "هزینه ترانزیت کامیون های ایرانی در ترکیه حداقل ۱۰۰ دلار بیشتر می شود",
     "link": "https://www.mehrnews.com/news/7050256/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%AA-%DA%A9%D8%A7%D9%85%DB%8C%D9%88%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%DB%B1%DB%B0%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1",
@@ -4544,41 +4455,6 @@
     ],
     "signal_matches": [
       "تصویب"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "از شرط بانک مرکزی برای انتقال پول تا رشد پرقدرت بورس تهران",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-201/4315774-%D8%A7%D8%B2-%D8%B4%D8%B1%D8%B7-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D9%BE%D9%88%D9%84-%D8%AA%D8%A7-%D8%B1%D8%B4%D8%AF-%D9%BE%D8%B1%D9%82%D8%AF%D8%B1%D8%AA-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
-    "summary": "دنیای اقتصاد؛ دنیای اقتصاد هرصبح در پادکست«دشت اول» به بررسی مهم ترین اخبار اقتصادی و سیاسی ایران و جهان به صورت خلاصه می پردازد تا بتوانید در کوتاه ترین زمان از مهم ترین تحولات داخلی و بین المللی باخبر شوید.",
-    "published": "Sun, 20 Dec 2026 05:16:11 +0000",
-    "collected_at": "2026-12-20T09:01:57.466197+03:30",
-    "filter_market_score": 9,
-    "market_score": 9,
-    "market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {},
-    "full_text_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "driver_matches": [
-      "بانک مرکزی"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
