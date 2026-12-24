@@ -1173,60 +1173,6 @@
     "filter_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "گزارش بازار سرمایه امروز ۲۹ آذر ۱۴۰۵ / شاخص کل عقب نشست",
-    "link": "https://www.khabaronline.ir/live/2316936/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D8%B9%D9%82%D8%A8-%D9%86%D8%B4%D8%B3%D8%AA",
-    "summary": "در معاملات صبح یکشنبه، شاخص کل بورس نزولی شد، اما شاخص هم وزن و فرابورس در محدوده مثبت قرار گرفتند.",
-    "published": "Sun, 20 Dec 2026 06:30:00 GMT",
-    "collected_at": "2026-12-20T14:33:55.568840+03:30",
-    "filter_market_score": 29,
-    "market_score": 29,
-    "market_matches": {
-      "stock": [
-        "بازار سرمایه",
-        "شاخص کل",
-        "بورس",
-        "شاخص هم وزن",
-        "فرابورس",
-        "شاخص کل بورس"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بازار سرمایه",
-        "شاخص کل"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "شاخص هم وزن",
-        "فرابورس",
-        "شاخص کل بورس"
-      ]
-    },
-    "full_text_market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه",
-        "شاخص کل",
-        "شاخص هم وزن",
-        "فرابورس",
-        "شاخص کل بورس"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "گزارش",
-      "نزول",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "پیش بینی قیمت طلا در زمستان ۱۴۰۵ / طلای ۱۸ عیار در آستانه ورود به کانال ۲۸ میلیون تومان؟",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316436-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86",
@@ -1655,52 +1601,6 @@
     "filter_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت دلار، یورو و انواع ارزها ظهر امروز ۲۹ آذر ۱۴۰۵ در بازار/ دلار ۲۸۸ هزار و ۴۴۰ تومان شد + جدول",
-    "link": "https://www.khabaronline.ir/news/2317022/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%B8%D9%87%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
-    "summary": "قیمت دلار، یورو و سایر ارزها ۲۹ آذر ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۸ هزار و ۴۴۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۰ هزار و ۹۵۰ تومان فروخته شد.",
-    "published": "Sun, 20 Dec 2026 09:31:00 GMT",
-    "collected_at": "2026-12-20T14:33:55.568732+03:30",
-    "filter_market_score": 26,
-    "market_score": 26,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "بازار ارز تجاری مرکز مبادله ایران فردا فعال است/ تسویه ریالی روز پنج شنبه",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-183/4316018-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%85%D8%B1%DA%A9%D8%B2-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D9%81%D8%B9%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA-%D8%AA%D8%B3%D9%88%DB%8C%D9%87-%D8%B1%DB%8C%D8%A7%D9%84%DB%8C-%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC-%D8%B4%D9%86%D8%A8%D9%87",
@@ -1741,56 +1641,6 @@
     "major_event_matches": [],
     "signal_matches": [
       "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "پیش بینی صیدی از بورس تا پایان سال/ افزایش دامنه نوسان، به روان تر شدن معاملات کمک می کند",
-    "link": "https://www.khabaronline.ir/news/2316949/%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%B5%DB%8C%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AF%D8%A7%D9%85%D9%86%D9%87-%D9%86%D9%88%D8%B3%D8%A7%D9%86-%D8%A8%D9%87-%D8%B1%D9%88%D8%A7%D9%86-%D8%AA%D8%B1",
-    "summary": "رئیس سازمان بورس با اشاره به گزارش های مثبت شرکت ها، نسبت به تداوم پویایی بازار سرمایه در ماه های آینده ابراز امیدواری کرد و گفت: افزایش ۲ واحد درصدی دامنه نوسان از ابتدای دی ماه، اقدامی طبیعی است که می تواند معاملات را روان تر کند و مسیر رسیدن قیمت ها به ارزش منصفانه را هموارتر سازد.",
-    "published": "Sun, 20 Dec 2026 07:47:00 GMT",
-    "collected_at": "2026-12-20T14:33:55.568800+03:30",
-    "filter_market_score": 25,
-    "market_score": 25,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "دامنه نوسان",
-        "بازار سرمایه"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس",
-        "دامنه نوسان"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه",
-        "دامنه نوسان"
-      ]
-    },
-    "full_text_market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه",
-        "دامنه نوسان"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "نوسان",
-      "پیش‌بینی",
-      "پیش بینی",
-      "معاملات",
-      "قیمت",
-      "گزارش"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -2426,6 +2276,55 @@
     "filter_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "ایلان ماسک ۲۰۳ میلیارد دلار به ثروتش افزود",
+    "link": "https://www.isna.ir/news/1405100200820/%D8%A7%DB%8C%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%B3%DA%A9-%DB%B2%DB%B0%DB%B3-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AB%D8%B1%D9%88%D8%AA%D8%B4-%D8%A7%D9%81%D8%B2%D9%88%D8%AF",
+    "summary": "نشریه فوربس اعلام کرد ایلان ماسک در سال ۲۰۲۶، با اولین حضور شرکت هوافضای «اسپیس ایکس» در بازار سهام، ۲۰۳ میلیارد دلار به ثروت خود اضافه کرد که بیش از هر میلیاردر دیگری است.",
+    "published": "Wed, 23 Dec 2026 20:55:00 GMT",
+    "collected_at": "2026-12-24T04:06:18.151609+03:30",
+    "filter_market_score": 20,
+    "market_score": 20,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ],
+      "stock": [
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ],
+      "stock": [
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار"
+      ],
+      "stock": [
+        "سهام",
+        "بازار سهام"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "اعلام کرد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "دنیای اقتصاد",
     "title": "نرخ تسعیر ارز در بودجه سال آینده 28500 تومان تعیین شد+ جزئیات",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316421-%D9%86%D8%B1%D8%AE-%D8%AA%D8%B3%D8%B9%DB%8C%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%AF%D8%B1-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%B4%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA",
@@ -2921,51 +2820,6 @@
     "signal_matches": [
       "نوسان",
       "بازگشایی"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "سیگنال اصلاح بورس؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4315792-%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%A8%D9%88%D8%B1%D8%B3",
-    "summary": "دنیای اقتصاد: بورس تهران معاملات امروز را در فضایی مثبت آغاز کرد، اما در ادامه با افزایش عرضه ها، شاخص ها به مدار نزولی بازگشتند. شاخص کل در میانه معاملات با افت یک درصدی ، دو کانال را از دست داد و به محدوده ۱۰ میلیون و ۴۹۶ هزار واحد رسید.",
-    "published": "Sun, 20 Dec 2026 07:46:08 +0000",
-    "collected_at": "2026-12-20T14:33:46.032915+03:30",
-    "filter_market_score": 18,
-    "market_score": 18,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "full_text_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "سیگنال",
-      "افزایش",
-      "افت",
-      "نزول",
-      "معاملات",
-      "عرضه"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -3554,46 +3408,6 @@
     "filter_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "پذیره نویسی صندوق ارزی «ترنج سامان» از ۵ دی آغاز می شود",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4315800-%D9%BE%D8%B0%DB%8C%D8%B1%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%AA%D8%B1%D9%86%D8%AC-%D8%B3%D8%A7%D9%85%D8%A7%D9%86-%D8%A7%D8%B2-%D8%AF%DB%8C-%D8%A2%D8%BA%D8%A7%D8%B2-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-    "summary": "پذیره نویسی صندوق ارزی «ترنج سامان» با سود سالانه ۵ درصد دلاری، از روز شنبه ۵ دی ماه در تمامی شعب بانک سامان در سراسر کشور آغاز می شود. مدیریت سرمایه گذاری این صندوق بر عهده ترنج و ضامن نقدشوندگی آن بانک سامان است.",
-    "published": "Sun, 20 Dec 2026 08:32:00 +0000",
-    "collected_at": "2026-12-20T14:33:46.032848+03:30",
-    "filter_market_score": 14,
-    "market_score": 14,
-    "market_matches": {
-      "currency": [
-        "ارز",
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "سود"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "انتقاد یک کارشناس اقتصادی از تناقض سیاست های ارزی / برای غذای حیوان و زین اسب ارز داریم، برای کالای اساسی نه!",
     "link": "https://www.khabaronline.ir/news/2317931/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%DB%8C%DA%A9-%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%AA%D9%86%D8%A7%D9%82%D8%B6-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%BA%D8%B0%D8%A7%DB%8C",
@@ -4092,6 +3906,41 @@
     "filter_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "اتیوپی خواستار دریافت غرامت ۲۲.۵ میلیارد دلاری از مصر شد",
+    "link": "https://www.isna.ir/news/1405100300885/%D8%A7%D8%AA%DB%8C%D9%88%D9%BE%DB%8C-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D8%BA%D8%B1%D8%A7%D9%85%D8%AA-%DB%B2%DB%B2-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B5%D8%B1-%D8%B4%D8%AF",
+    "summary": "اتیوپی در تازه ترین دور تنش ها بر سر منابع آب رود نیل، خواستار دریافت ۲۲.۵ میلیارد دلار غرامت از مصر شد.",
+    "published": "Wed, 23 Dec 2026 21:38:07 GMT",
+    "collected_at": "2026-12-24T04:06:18.151563+03:30",
+    "filter_market_score": 10,
+    "market_score": 10,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "دنیای اقتصاد",
     "title": "موافقت آمریکا با فروش تسلیحات به ارزش ۱۲ میلیارد دلار به عربستان",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316209-%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%A7-%D9%81%D8%B1%D9%88%D8%B4-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B1%D8%B2%D8%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86",
@@ -4228,81 +4077,6 @@
     "full_text_market_matches": {
       "gold": [
         "طلا"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "سامانه ناظر قلب ضابطه مندی پلتفرم های آنلاین طلاست",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B1-104/4315806-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D9%86%D8%A7%D8%B8%D8%B1-%D9%82%D9%84%D8%A8-%D8%B6%D8%A7%D8%A8%D8%B7%D9%87-%D9%85%D9%86%D8%AF%DB%8C-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D9%87%D8%A7%DB%8C-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B7%D9%84%D8%A7%D8%B3%D8%AA",
-    "summary": "علیرضا دهقانی نیا، مشاور معاون ستاد مرکزی مبارزه با قاچاق کالا و ارز وزارت اقتصاد، در جریان پنل تخصصی «آینده کسب وکارهای طلای آنلاین» با تشریح نقش حاکمیت در نظارت بر بازار نوپای طلای آنلاین، «سامانه ناظر» را قلب تپنده ضابطه مندی و شفافیت پلتفرم های آنلاین طلا معرفی کرد.",
-    "published": "Sun, 20 Dec 2026 09:17:00 +0000",
-    "collected_at": "2026-12-20T14:33:46.032789+03:30",
-    "filter_market_score": 10,
-    "market_score": 10,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "ارز"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "ایسنا",
-    "title": "توماس مسی: لابی اسرائیل ۳۰ میلیون دلار برای شکست من هزینه کرد",
-    "link": "https://www.isna.ir/news/1405092920141/%D9%82%D8%A7%D9%86%D9%88%D9%86-%DA%AF%D8%B0%D8%A7%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%84%D8%A7%D8%A8%DB%8C-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%DB%B3%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D9%86",
-    "summary": "نماینده جمهوری خواه کنگره آمریکا که دوره نمایندگی اش در حال پایان است، لابی های حامی رژیم صهیونیستی را مقصر دانست که میلیون ها دلار برای تضعیف جایگاه و حیات سیاسی او هزینه کرده اند؛ او همچنین نسبت به تلاش برای محدودسازی هر گونه نقد از سوی هوش مصنوعی درباره رژیم صهیونیستی اظهار نگرانی کرد.",
-    "published": "Sun, 20 Dec 2026 10:40:00 GMT",
-    "collected_at": "2026-12-20T14:33:25.121657+03:30",
-    "filter_market_score": 10,
-    "market_score": 10,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار"
       ]
     },
     "driver_matches": [],
@@ -4630,42 +4404,6 @@
       "افزایش",
       "تولید",
       "گزارش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "مهر",
-    "title": "مطالبه افزایش منابع دانش بنیان در بودجه ۱۴۰۶",
-    "link": "https://www.mehrnews.com/news/7048847/%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A8%D9%86%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6",
-    "summary": "معاون سیاستگذاری و توسعه معاونت علمی گفت: با توجه به افزایش مبنای ارزی و تغییر سایر مفروضات مؤثر بر محاسبه درآمدها، رقم منابع دانش بنیان در سال آینده باید دست کم ۱۰۰ همت باشد.",
-    "published": "Sun, 20 Dec 2026 10:58:00 GMT",
-    "collected_at": "2026-12-20T14:33:35.551644+03:30",
-    "filter_market_score": 8,
-    "market_score": 8,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "driver_matches": [
-      "بودجه"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "تغییر"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
