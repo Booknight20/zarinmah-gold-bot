@@ -394,79 +394,6 @@
     "telegram_preview": "📰 پیش بینی قیمت طلا، سکه و دلار امروز دوشنبه ۳۰ آذر ۱۴۰۵/ نرخ دلار صعودی می شود؟\n\nبه اعتقاد تحلیلگران بازار ارز، محدوده ۲۹۲ هزار تومان یکی از سطوح مهم برای ارزیابی موقعیت دلار در معاملات روز دوشنبه است. تثبیت قیمت بالاتر از این محدوده می تواند توجه معامله گران را به مقاومت ۲۹۴ تا ۲۹۵ هزار تومان جلب کند.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316010-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D9%86%D8%B1%D8%AE-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B5%D8%B9%D9%88%D8%AF%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF"
   },
   {
-    "source": "تابناک",
-    "title": "جدیدترین قیمت دلار، یورو و درهم/ واکنش همتی به ادعای رها شدن بازار ارز",
-    "link": "https://tabnak.ir/fa/news/4209491/%D8%AC%D8%AF%DB%8C%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D9%87-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%B1%D9%87%D8%A7-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2",
-    "summary": "قیمت دلار بعد از اینکه دیروز از مرز ۲۹۰ هزار تومان عبور کرده بود، امروز دوباره کاهشی شد و به ۲۸۸ هزار و ۵۰۰ تومان برگشت؛ اما برعکس بازار آزاد، امروز قیمت انواع حواله مثل دلار و درهم در مرکز مبادله افزایش پیدا کرد.",
-    "published": "Sun, 20 Dec 2026 10:53:32 +0000",
-    "collected_at": "2026-12-20T14:34:05.441101+03:30",
-    "filter_market_score": 38,
-    "market_score": 39,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "بازار ارز",
-        "ارز",
-        "یورو",
-        "درهم",
-        "مرکز مبادله"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "بازار ارز",
-        "ارز",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "درهم",
-        "مرکز مبادله"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "افزایش",
-      "کاهش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "بازار ارز",
-      "ارز",
-      "یورو",
-      "درهم",
-      "مرکز مبادله"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت دلار بعد از اینکه دیروز از مرز ۲۹۰ هزار تومان عبور کرده بود، امروز دوباره کاهشی شد و به ۲۸۸ هزار و ۵۰۰ تومان برگشت؛ اما برعکس بازار آزاد، امروز قیمت انواع حواله مثل دلار و درهم در مرکز مبادله افزایش پیدا کرد.",
-    "telegram_preview": "📰 جدیدترین قیمت دلار، یورو و درهم/ واکنش همتی به ادعای رها شدن بازار ارز\n\nقیمت دلار بعد از اینکه دیروز از مرز ۲۹۰ هزار تومان عبور کرده بود، امروز دوباره کاهشی شد و به ۲۸۸ هزار و ۵۰۰ تومان برگشت؛ اما برعکس بازار آزاد، امروز قیمت انواع حواله مثل دلار و درهم در مرکز مبادله افزایش پیدا کرد.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209491/%D8%AC%D8%AF%DB%8C%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D9%87-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%B1%D9%87%D8%A7-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2"
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "رونق بازارها در رکود اقتصاد",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4316113-%D8%B1%D9%88%D9%86%D9%82-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B1%DA%A9%D9%88%D8%AF-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF",
@@ -654,6 +581,74 @@
     "duplicate_count": 1,
     "full_text": "بازارهای مالی جهان در آخرین هفته معاملاتی پیش از کریسمس، مسیرهای متفاوتی را تجربه کردند؛ در حالی که سهام فناوری با رشد قابل توجه همراه شد، افزایش بازده اوراق و تقویت دلار به افت طلا انجامید و نگرانی های ژئوپلیتیکی نیز قیمت نفت را در سطوح بالاتر نگه داشت.",
     "telegram_preview": "📰 رالی فناوری در وال استریت، نفت در کانال ۹۰ دلار؛ طلا زیر فشار سیاست های انقباضی\n\nبازارهای مالی جهان در آخرین هفته معاملاتی پیش از کریسمس، مسیرهای متفاوتی را تجربه کردند؛ در حالی که سهام فناوری با رشد قابل توجه همراه شد، افزایش بازده اوراق و تقویت دلار به افت طلا انجامید و نگرانی های ژئوپلیتیکی نیز قیمت نفت را در سطوح بالاتر نگه داشت.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2317935/%D8%B1%D8%A7%D9%84%DB%8C-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%88%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA%D8%B1%DB%8C%D8%AA-%D9%86%D9%81%D8%AA-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%DB%B9%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1-%D9%81%D8%B4%D8%A7%D8%B1"
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت پوند، دلار، یورو و انواع ارزها امروز ۳ دی ۱۴۰۵ در بازار/ پوند ۳۷۰ هزار و ۷۲۰ تومان ایستاد + جدول",
+    "link": "https://www.khabaronline.ir/news/2318423/%D9%82%DB%8C%D9%85%D8%AA-%D9%BE%D9%88%D9%86%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+    "summary": "قیمت دلار، یورو و سایر ارزها ۳ دی ماه ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۹ هزار و ۵۰۰ تومان قیمت خورد. پوند نیز به قیمت ۳۷۰ هزار و ۷۲۰ تومان فروخته شد.",
+    "published": "Thu, 24 Dec 2026 05:25:00 GMT",
+    "collected_at": "2026-12-24T10:28:35.943077+03:30",
+    "filter_market_score": 33,
+    "market_score": 36,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو",
+        "پوند"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو",
+        "پوند"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز",
+        "یورو",
+        "پوند"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار",
+      "ارز",
+      "یورو",
+      "پوند"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "قیمت دلار، یورو و سایر ارزها ۳ دی ماه ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۹ هزار و ۵۰۰ تومان قیمت خورد. پوند نیز به قیمت ۳۷۰ هزار و ۷۲۰ تومان فروخته شد.",
+    "telegram_preview": "📰 قیمت پوند، دلار، یورو و انواع ارزها امروز ۳ دی ۱۴۰۵ در بازار/ پوند ۳۷۰ هزار و ۷۲۰ تومان ایستاد + جدول\n\nقیمت دلار، یورو و سایر ارزها ۳ دی ماه ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۹ هزار و ۵۰۰ تومان قیمت خورد. پوند نیز به قیمت ۳۷۰ هزار و ۷۲۰ تومان فروخته شد.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2318423/%D9%82%DB%8C%D9%85%D8%AA-%D9%BE%D9%88%D9%86%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1"
   },
   {
     "source": "تابناک",
@@ -941,6 +936,74 @@
     "duplicate_count": 1,
     "full_text": "طلا در پایین ترین سطح ماند که پایین ترین سطح خود از ۲۷ دسامبر تاکنون محسوب می شود.",
     "telegram_preview": "📰 طلای در پایین ترین سطح قیمتی ماند؛ اونس طلا در معاملات آتی ۳۶۱۳ دلار شد/ قیمت جدید طلای جهانی امروز ۲ دی ۱۴۰۵\n\nطلا در پایین ترین سطح ماند که پایین ترین سطح خود از ۲۷ دسامبر تاکنون محسوب می شود.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2318150/%D8%B7%D9%84%D8%A7%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%DB%8C%D9%86-%D8%AA%D8%B1%DB%8C%D9%86-%D8%B3%D8%B7%D8%AD-%D9%82%DB%8C%D9%85%D8%AA%DB%8C-%D9%85%D8%A7%D9%86%D8%AF-%D8%A7%D9%88%D9%86%D8%B3-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D8%AA%DB%8C-%DB%B3%DB%B6%DB%B1%DB%B3"
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت طلا امروز ۳ دی ۱۴۰۵ در زمان بازگشایی بازار/ طلای ۲۴ عیار ۳۳ میلیون و ۳۱۰ هزار تومان قیمت خورد + جدول",
+    "link": "https://www.khabaronline.ir/news/2318421/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B2%DB%B4-%D8%B9%DB%8C%D8%A7%D8%B1",
+    "summary": "قیمت طلا در بازار تهران ۳ دی ۱۴۰۵ اعلام شد و هر گرم طلای ۲۴ عیار ۳۳ میلیون و ۳۱۰ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید.",
+    "published": "Thu, 24 Dec 2026 04:48:34 GMT",
+    "collected_at": "2026-12-24T10:28:35.943090+03:30",
+    "filter_market_score": 33,
+    "market_score": 33,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۲۴ عیار",
+        "طلای 24 عیار",
+        "مثقال طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۲۴ عیار",
+        "طلای 24 عیار"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا",
+        "مثقال طلا",
+        "طلای ۲۴ عیار",
+        "طلای 24 عیار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "بازگشایی",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا",
+      "طلای ۲۴ عیار",
+      "طلای 24 عیار",
+      "مثقال طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "قیمت طلا در بازار تهران ۳ دی ۱۴۰۵ اعلام شد و هر گرم طلای ۲۴ عیار ۳۳ میلیون و ۳۱۰ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید.",
+    "telegram_preview": "📰 قیمت طلا امروز ۳ دی ۱۴۰۵ در زمان بازگشایی بازار/ طلای ۲۴ عیار ۳۳ میلیون و ۳۱۰ هزار تومان قیمت خورد + جدول\n\nقیمت طلا در بازار تهران ۳ دی ۱۴۰۵ اعلام شد و هر گرم طلای ۲۴ عیار ۳۳ میلیون و ۳۱۰ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2318421/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B2%DB%B4-%D8%B9%DB%8C%D8%A7%D8%B1"
   },
   {
     "source": "تابناک",
@@ -1497,6 +1560,77 @@
     "duplicate_count": 1,
     "full_text": "طلای ۱۸ عیار زمستان ۱۴۰۵ را با نرخ ۲۴ میلیون و ۹۲۹ هزار تومان آغاز کرده و سه محرک اصلی می توانند قیمت آن را تا کانال ۲۸ میلیون تومان بالا ببرند.",
     "telegram_preview": "📰 پیش بینی قیمت طلا در زمستان ۱۴۰۵ / طلای ۱۸ عیار در آستانه ورود به کانال ۲۸ میلیون تومان؟\n\nطلای ۱۸ عیار زمستان ۱۴۰۵ را با نرخ ۲۴ میلیون و ۹۲۹ هزار تومان آغاز کرده و سه محرک اصلی می توانند قیمت آن را تا کانال ۲۸ میلیون تومان بالا ببرند.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316436-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86"
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "قیمت طلا و سکه امروز پنجشنبه ۳ دی ۱۴۰۵ /کاهش قیمت طلا و سکه",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316495-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
+    "summary": "طلای 18 عیار افت کرد و قیمت سکه امامی امروز با کاهش، در نرخ 251 میلیون و 700 هزار تومان در معامله بود.",
+    "published": "Thu, 24 Dec 2026 05:00:07 +0000",
+    "collected_at": "2026-12-24T10:28:25.226642+03:30",
+    "filter_market_score": 24,
+    "market_score": 32,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "سکه",
+        "سکه امامی",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "سکه"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا",
+        "سکه",
+        "سکه امامی",
+        "طلای ۱۸ عیار",
+        "طلای 18 عیار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "کاهش",
+      "قیمت",
+      "افت",
+      "نرخ"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا",
+      "سکه",
+      "سکه امامی",
+      "طلای ۱۸ عیار",
+      "طلای 18 عیار"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "طلای 18 عیار افت کرد و قیمت سکه امامی امروز با کاهش، در نرخ 251 میلیون و 700 هزار تومان در معامله بود.",
+    "telegram_preview": "📰 قیمت طلا و سکه امروز پنجشنبه ۳ دی ۱۴۰۵ /کاهش قیمت طلا و سکه\n\nطلای 18 عیار افت کرد و قیمت سکه امامی امروز با کاهش، در نرخ 251 میلیون و 700 هزار تومان در معامله بود.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316495-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87"
   },
   {
     "source": "دنیای اقتصاد",
@@ -2437,75 +2571,6 @@
     "duplicate_count": 1,
     "full_text": "قیمت طلا در بازار تهران اول دی ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۴ میلیون و ۹۸۵ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید.",
     "telegram_preview": "📰 قیمت طلا امروز اول دی ۱۴۰۵ در زمان بسته شدن بازار/ مثقال طلا به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید + جدول\n\nقیمت طلا در بازار تهران اول دی ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۴ میلیون و ۹۸۵ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2318051/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%D8%AB%D9%82%D8%A7%D9%84-%D8%B7%D9%84%D8%A7"
-  },
-  {
-    "source": "مشرق",
-    "title": "همتی در پاسخ به منتقدان ارزی؛ بازار ارز رها نشده است",
-    "link": "https://www.mashreghnews.ir/news/1860738/%D9%87%D9%85%D8%AA%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%D8%B3%D8%AE-%D8%A8%D9%87-%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A7%D9%86-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%B1%D9%87%D8%A7-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
-    "summary": "رئیس کل بانک مرکزی با تشریح آمار ارزی، تأکید کرد کنترل بازار به معنای تثبیت دستوری نرخ دلار نیست.",
-    "published": "Sun, 20 Dec 2026 10:32:43 GMT",
-    "collected_at": "2026-12-20T14:34:16.408090+03:30",
-    "filter_market_score": 24,
-    "market_score": 28,
-    "market_matches": {
-      "currency": [
-        "بازار ارز",
-        "ارز",
-        "دلار",
-        "نرخ دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "بازار ارز",
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "نرخ دلار",
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "بانک مرکزی"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "نرخ",
-      "آمار"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "بازار ارز",
-      "ارز",
-      "دلار",
-      "نرخ دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "بانک مرکزی"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "رئیس کل بانک مرکزی با تشریح آمار ارزی، تأکید کرد کنترل بازار به معنای تثبیت دستوری نرخ دلار نیست.",
-    "telegram_preview": "📰 همتی در پاسخ به منتقدان ارزی؛ بازار ارز رها نشده است\n\nرئیس کل بانک مرکزی با تشریح آمار ارزی، تأکید کرد کنترل بازار به معنای تثبیت دستوری نرخ دلار نیست.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1860738/%D9%87%D9%85%D8%AA%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%D8%B3%D8%AE-%D8%A8%D9%87-%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A7%D9%86-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%B1%D9%87%D8%A7-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA"
   },
   {
     "source": "خبرآنلاین اقتصادی",
@@ -3476,6 +3541,139 @@
   },
   {
     "source": "دنیای اقتصاد",
+    "title": "قیمت طلا امروز پنجشنبه ۳ دی ۱۴۰۵/ افزایش قیمت طلا",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316497-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
+    "summary": "قیمت طلا امروز با افزایش 2 دلاری نسبت به روز گذشته، 3,616 (سه هزار و ششصد و شانزده) دلار نرخ گذاری شد.",
+    "published": "Thu, 24 Dec 2026 05:04:52 +0000",
+    "collected_at": "2026-12-24T10:28:25.226611+03:30",
+    "filter_market_score": 19,
+    "market_score": 25,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش",
+      "قیمت",
+      "نرخ"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 2,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "قیمت طلا امروز با افزایش 2 دلاری نسبت به روز گذشته، 3,616 (سه هزار و ششصد و شانزده) دلار نرخ گذاری شد.",
+    "telegram_preview": "📰 قیمت طلا امروز پنجشنبه ۳ دی ۱۴۰۵/ افزایش قیمت طلا\n\nقیمت طلا امروز با افزایش 2 دلاری نسبت به روز گذشته، 3,616 (سه هزار و ششصد و شانزده) دلار نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316497-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7"
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "واکنش فوری قیمت نفت به اظهارت ترامپ درباره ایران/ طلای سیاه تکان خورد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316512-%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%81%D9%88%D8%B1%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B8%D9%87%D8%A7%D8%B1%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B3%DB%8C%D8%A7%D9%87-%D8%AA%DA%A9%D8%A7%D9%86-%D8%AE%D9%88%D8%B1%D8%AF",
+    "summary": "قیمت نفت جهانی به اظهارات دونالد ترامپ درباره ایران واکنش نشان داد و به ۹۰ دلار و ۲۳ سنت در هر بشکه رسید.",
+    "published": "Thu, 24 Dec 2026 06:47:48 +0000",
+    "collected_at": "2026-12-24T10:28:25.226440+03:30",
+    "filter_market_score": 19,
+    "market_score": 25,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "قیمت نفت",
+      "نفت"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "قیمت نفت"
+    ],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 2,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "قیمت نفت جهانی به اظهارات دونالد ترامپ درباره ایران واکنش نشان داد و به ۹۰ دلار و ۲۳ سنت در هر بشکه رسید.",
+    "telegram_preview": "📰 واکنش فوری قیمت نفت به اظهارت ترامپ درباره ایران/ طلای سیاه تکان خورد\n\nقیمت نفت جهانی به اظهارات دونالد ترامپ درباره ایران واکنش نشان داد و به ۹۰ دلار و ۲۳ سنت در هر بشکه رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316512-%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%81%D9%88%D8%B1%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B8%D9%87%D8%A7%D8%B1%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B3%DB%8C%D8%A7%D9%87-%D8%AA%DA%A9%D8%A7%D9%86-%D8%AE%D9%88%D8%B1%D8%AF"
+  },
+  {
+    "source": "دنیای اقتصاد",
     "title": "قیمت طلا امروز دوشنبه ۳۰ آذر ۱۴۰۵/ قیمت طلا کاهشی شد",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4315990-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%DA%A9%D8%A7%D9%87%D8%B4%DB%8C-%D8%B4%D8%AF",
     "summary": "قیمت طلا امروز با کاهش ۶ دلاری نسبت به روز گذشته، ۳۶۵۲ (سه هزار و ششصد و پنجاه و دو) دلار نرخ گذاری شد.",
@@ -4435,65 +4633,6 @@
     "telegram_preview": "📰 نرخ حواله دلار به ۲۰۴ هزار تومان رسید\n\nمرکز مبادله امروز نرخ فروش حواله دلار را ۲۰۴ هزار و ۳۶۵ تومان و یورو را ۲۱۸ هزار و ۶ تومان اعلام کرد.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1860914/%D9%86%D8%B1%D8%AE-%D8%AD%D9%88%D8%A7%D9%84%D9%87-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%DB%B2%DB%B0%DB%B4-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%B1%D8%B3%DB%8C%D8%AF"
   },
   {
-    "source": "مشرق",
-    "title": "بورس ۱۴۵ هزار واحد ریخت",
-    "link": "https://www.mashreghnews.ir/news/1860721/%D8%A8%D9%88%D8%B1%D8%B3-%DB%B1%DB%B4%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B1%DB%8C%D8%AE%D8%AA",
-    "summary": "شاخص کل بورس تهران در معاملات امروز با افت ۱۴۵ هزار واحدی به محدوده ۱۰ میلیون و ۴۶۷ هزار واحد رسید.",
-    "published": "Sun, 20 Dec 2026 10:03:14 GMT",
-    "collected_at": "2026-12-20T14:34:16.408194+03:30",
-    "filter_market_score": 17,
-    "market_score": 20,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افت",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "شاخص کل"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "شاخص کل بورس تهران در معاملات امروز با افت ۱۴۵ هزار واحدی به محدوده ۱۰ میلیون و ۴۶۷ هزار واحد رسید.",
-    "telegram_preview": "📰 بورس ۱۴۵ هزار واحد ریخت\n\nشاخص کل بورس تهران در معاملات امروز با افت ۱۴۵ هزار واحدی به محدوده ۱۰ میلیون و ۴۶۷ هزار واحد رسید.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1860721/%D8%A8%D9%88%D8%B1%D8%B3-%DB%B1%DB%B4%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B1%DB%8C%D8%AE%D8%AA"
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "خروج پول های بزرگ از رمزارزها",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%84-%D8%A7%D8%B1%D8%B2-116/4316121-%D8%AE%D8%B1%D9%88%D8%AC-%D9%BE%D9%88%D9%84-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A7%D8%B2-%D8%B1%D9%85%D8%B2%D8%A7%D8%B1%D8%B2%D9%87%D8%A7",
@@ -4728,6 +4867,62 @@
     "duplicate_count": 1,
     "full_text": "فعالیت بورس های چهارگانه فردا برقرار است و دامنه نوسان مثبت و منفی ۵ درصد می شود.",
     "telegram_preview": "📰 بورس فردا با دامنه نوسان ۵ درصد بازگشایی می شود\n\nفعالیت بورس های چهارگانه فردا برقرار است و دامنه نوسان مثبت و منفی ۵ درصد می شود.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209661/%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D8%A7-%D8%AF%D8%A7%D9%85%D9%86%D9%87-%D9%86%D9%88%D8%B3%D8%A7%D9%86-%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D9%85%DB%8C%D8%B4%D9%88%D8%AF"
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "قیمت طلا ۱۸ عیار امروز پنجشنبه ۳دی۱۴۰۵ / کاهش قیمت طلا",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316496-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
+    "summary": "به 24 میلیون و 904 هزار و 200 تومان رسید.",
+    "published": "Thu, 24 Dec 2026 05:02:46 +0000",
+    "collected_at": "2026-12-24T10:28:25.226632+03:30",
+    "filter_market_score": 15,
+    "market_score": 18,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "کاهش",
+      "قیمت"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "به 24 میلیون و 904 هزار و 200 تومان رسید.",
+    "telegram_preview": "📰 قیمت طلا ۱۸ عیار امروز پنجشنبه ۳دی۱۴۰۵ / کاهش قیمت طلا\n\nبه 24 میلیون و 904 هزار و 200 تومان رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316496-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7"
   },
   {
     "source": "دنیای اقتصاد",
@@ -5409,114 +5604,6 @@
     "telegram_preview": "📰 انتقاد یک کارشناس اقتصادی از تناقض سیاست های ارزی / برای غذای حیوان و زین اسب ارز داریم، برای کالای اساسی نه!\n\nیک کارشناس اقتصادی با انتقاد از تغییرات مکرر سیاست های ارزی و وارداتی کشور گفت: در شرایط محدودیت منابع ارزی، در حالیکه برای واردات کالای اساسی و دارو با مشکل تامین ارز مواجه هستیم، بازار از کالاهای خارجی و وارداتی غیرضروری از خودروی لوکس گرفته تا غذای حیوان و زین اسب پرُ شده است.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2317931/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%DB%8C%DA%A9-%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%AA%D9%86%D8%A7%D9%82%D8%B6-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%BA%D8%B0%D8%A7%DB%8C"
   },
   {
-    "source": "مشرق",
-    "title": "فردین هدایتی مدال طلای جهان را به حرم امام رضا(ع) اهدا کرد",
-    "link": "https://www.mashreghnews.ir/news/1860734/%D9%81%D8%B1%D8%AF%DB%8C%D9%86-%D9%87%D8%AF%D8%A7%DB%8C%D8%AA%DB%8C-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AD%D8%B1%D9%85-%D8%A7%D9%85%D8%A7%D9%85-%D8%B1%D8%B6%D8%A7-%D8%B9-%D8%A7%D9%87%D8%AF%D8%A7-%DA%A9%D8%B1%D8%AF",
-    "summary": "فردین هدایتی، قهرمان سنگین وزن کشتی فرنگی ایران، امروز با حضور در حرم مطهر امام رضا (ع)، مدال طلای جهانی خود را به آستان قدس رضوی اهدا کرد.",
-    "published": "Sun, 20 Dec 2026 10:22:00 GMT",
-    "collected_at": "2026-12-20T14:34:16.408121+03:30",
-    "filter_market_score": 13,
-    "market_score": 16,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "طلای جهانی"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "فردین هدایتی، قهرمان سنگین وزن کشتی فرنگی ایران، امروز با حضور در حرم مطهر امام رضا (ع)، مدال طلای جهانی خود را به آستان قدس رضوی اهدا کرد.",
-    "telegram_preview": "📰 فردین هدایتی مدال طلای جهان را به حرم امام رضا(ع) اهدا کرد\n\nفردین هدایتی، قهرمان سنگین وزن کشتی فرنگی ایران، امروز با حضور در حرم مطهر امام رضا (ع)، مدال طلای جهانی خود را به آستان قدس رضوی اهدا کرد.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1860734/%D9%81%D8%B1%D8%AF%DB%8C%D9%86-%D9%87%D8%AF%D8%A7%DB%8C%D8%AA%DB%8C-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AD%D8%B1%D9%85-%D8%A7%D9%85%D8%A7%D9%85-%D8%B1%D8%B6%D8%A7-%D8%B9-%D8%A7%D9%87%D8%AF%D8%A7-%DA%A9%D8%B1%D8%AF"
-  },
-  {
-    "source": "تابناک",
-    "title": "اهدای مدال طلای جهان این ورزشکار به حرم امام رضا(ع)",
-    "link": "https://tabnak.ir/fa/news/4209501/%D8%A7%D9%87%D8%AF%D8%A7%DB%8C-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%DB%8C%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AD%D8%B1%D9%85-%D8%A7%D9%85%D8%A7%D9%85-%D8%B1%D8%B6%D8%A7%D8%B9",
-    "summary": "فردین هدایتی، قهرمان سنگین وزن کشتی فرنگی ایران، امروز با حضور در حرم مطهر امام رضا (ع) ، مدال طلای جهانی خود را به آستان قدس رضوی اهدا کرد.",
-    "published": "Sun, 20 Dec 2026 10:39:27 +0000",
-    "collected_at": "2026-12-20T14:34:05.441124+03:30",
-    "filter_market_score": 13,
-    "market_score": 16,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "طلای جهانی"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "فردین هدایتی، قهرمان سنگین وزن کشتی فرنگی ایران، امروز با حضور در حرم مطهر امام رضا (ع) ، مدال طلای جهانی خود را به آستان قدس رضوی اهدا کرد.",
-    "telegram_preview": "📰 اهدای مدال طلای جهان این ورزشکار به حرم امام رضا(ع)\n\nفردین هدایتی، قهرمان سنگین وزن کشتی فرنگی ایران، امروز با حضور در حرم مطهر امام رضا (ع) ، مدال طلای جهانی خود را به آستان قدس رضوی اهدا کرد.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209501/%D8%A7%D9%87%D8%AF%D8%A7%DB%8C-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%DB%8C%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AD%D8%B1%D9%85-%D8%A7%D9%85%D8%A7%D9%85-%D8%B1%D8%B6%D8%A7%D8%B9"
-  },
-  {
     "source": "تابناک",
     "title": "یک راننده دارد اتوبوس حامل چهل آیت الله را ته دره می اندازد!",
     "link": "https://tabnak.ir/fa/news/4209605/%DB%8C%DA%A9-%D8%B1%D8%A7%D9%86%D9%86%D8%AF%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%A7%D8%AA%D9%88%D8%A8%D9%88%D8%B3-%D8%AD%D8%A7%D9%85%D9%84-%DA%86%D9%87%D9%84-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%B1%D8%A7-%D8%AA%D9%87-%D8%AF%D8%B1%D9%87-%D9%85%DB%8C%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D8%AF",
@@ -5886,57 +5973,6 @@
     "duplicate_count": 1,
     "full_text": "سازمان بورس اعلام کرد بورس ها فردا اول دی تعطیل هستند.",
     "telegram_preview": "📰 خبر مهم برای سهامداران؛ بورس فردا سه شنبه اول دی تعطیل شد\n\nسازمان بورس اعلام کرد بورس ها فردا اول دی تعطیل هستند.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/news/2317646/%D8%AE%D8%A8%D8%B1-%D9%85%D9%87%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D9%87%D8%A7%D9%85%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF"
-  },
-  {
-    "source": "مهر",
-    "title": "خالی فروشی؛ چالش جدی بازار آنلاین طلای کشور",
-    "link": "https://www.mehrnews.com/news/7049155/%D8%AE%D8%A7%D9%84%DB%8C-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%DA%86%D8%A7%D9%84%D8%B4-%D8%AC%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
-    "summary": "یک مقام صنفی، خالی فروشی را یکی از مشکلات جدی پلتفرم های فروش آنلاین طلا دانست و گفت: فروش طلا بدون امکان تحویل آن می تواند خسارت های سنگینی به مردم وارد کند.",
-    "published": "Sun, 20 Dec 2026 15:51:41 GMT",
-    "collected_at": "2026-12-20T19:33:19.968081+03:30",
-    "filter_market_score": 10,
-    "market_score": 14,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "یک مقام صنفی، خالی فروشی را یکی از مشکلات جدی پلتفرم های فروش آنلاین طلا دانست و گفت: فروش طلا بدون امکان تحویل آن می تواند خسارت های سنگینی به مردم وارد کند.",
-    "telegram_preview": "📰 خالی فروشی؛ چالش جدی بازار آنلاین طلای کشور\n\nیک مقام صنفی، خالی فروشی را یکی از مشکلات جدی پلتفرم های فروش آنلاین طلا دانست و گفت: فروش طلا بدون امکان تحویل آن می تواند خسارت های سنگینی به مردم وارد کند.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7049155/%D8%AE%D8%A7%D9%84%DB%8C-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%DA%86%D8%A7%D9%84%D8%B4-%D8%AC%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1"
   },
   {
     "source": "مشرق",
@@ -6760,55 +6796,6 @@
   },
   {
     "source": "تابناک",
-    "title": "واقعیت ناگفته صنعت دارو؛ هزینه های آزاد، قیمت های دستوری",
-    "link": "https://tabnak.ir/fa/news/4209482/%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%86%D8%A7%DA%AF%D9%81%D8%AA%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AF%D8%A7%D8%B1%D9%88-%D9%87%D8%B2%DB%8C%D9%86%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%82%DB%8C%D9%85%D8%AA%D9%87%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%DB%8C",
-    "summary": "مدیرعامل داروسازی بهوزان از تأمین مواد اولیه با ارز غیرترجیحی و پیامدهای تعلل در اصلاح قیمت دارو میگوید.",
-    "published": "Sun, 20 Dec 2026 09:33:47 +0000",
-    "collected_at": "2026-12-20T14:34:05.441237+03:30",
-    "filter_market_score": 5,
-    "market_score": 8,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "low",
-    "filter_score_bonus": 5,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "مدیرعامل داروسازی بهوزان از تأمین مواد اولیه با ارز غیرترجیحی و پیامدهای تعلل در اصلاح قیمت دارو میگوید.",
-    "telegram_preview": "📰 واقعیت ناگفته صنعت دارو؛ هزینه های آزاد، قیمت های دستوری\n\nمدیرعامل داروسازی بهوزان از تأمین مواد اولیه با ارز غیرترجیحی و پیامدهای تعلل در اصلاح قیمت دارو میگوید.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4209482/%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%86%D8%A7%DA%AF%D9%81%D8%AA%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AF%D8%A7%D8%B1%D9%88-%D9%87%D8%B2%DB%8C%D9%86%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%82%DB%8C%D9%85%D8%AA%D9%87%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%DB%8C"
-  },
-  {
-    "source": "تابناک",
     "title": "کلینت ایستوود در ۹۶ سالگی درگذشت؛ پایان زندگی مردی که سینما را از دو سوی دوربین فتح کرد",
     "link": "https://tabnak.ir/fa/news/4210010/%DA%A9%D9%84%DB%8C%D9%86%D8%AA-%D8%A7%DB%8C%D8%B3%D8%AA%D9%88%D9%88%D8%AF-%D8%AF%D8%B1-%DB%B9%DB%B6-%D8%B3%D8%A7%D9%84%DA%AF%DB%8C-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D9%85%D8%B1%D8%AF%DB%8C-%DA%A9%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%AF%D9%88-%D8%B3%D9%88%DB%8C-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D8%AA%D8%AD-%DA%A9%D8%B1%D8%AF",
     "summary": "کلینت ایستوود، بازیگر، کارگردان و تهیه کننده سرشناس سینمای آمریکا که با نقش آفرینی در فیلم های وسترن و مجموعه «هری کثیف» به شهرت جهانی رسید و بعدها با ساخت آثاری چون «نابخشوده» و «دختر میلیون دلاری» نام خود را در تاریخ سینما ماندگار کرد، در ۹۶ سالگی درگذشت. مرگ او پایانی بر زندگی هنرمندی است که بیش از هفت دهه در سینما حضور داشت و حتی در سال های پایانی عمر نیز از فیلمسازی فاصله نگرفت.",
@@ -6947,52 +6934,5 @@
     "duplicate_count": 1,
     "full_text": "۱۹ دسامبر ۱۹۹۷، فیلم «تایتانیک» به کارگردانی جیمز کامرون روی پرده سینماها رفت؛ اثری که با روایت یک داستان عاشقانه در بستر یکی از مرگبارترین حوادث دریایی تاریخ، به پدیده ای جهانی تبدیل شد. این فیلم لئوناردو دی کاپریو و کیت وینسلت را به شهرتی کم سابقه رساند، ۱۱ جایزه اسکار گرفت و با هزینه ای بیش از ۲۰۰ میلیون دلار، یکی از پرهزینه ترین پروژه های سینمایی زمان خود بود.",
     "telegram_preview": "📰 ۲۹ سال پیش، فیلم تایتانیک روی پرده سینماها رفت\n\n۱۹ دسامبر ۱۹۹۷، فیلم «تایتانیک» به کارگردانی جیمز کامرون روی پرده سینماها رفت؛ اثری که با روایت یک داستان عاشقانه در بستر یکی از مرگبارترین حوادث دریایی تاریخ، به پدیده ای جهانی تبدیل شد. این فیلم لئوناردو دی کاپریو و کیت وینسلت را به شهرتی کم سابقه رساند، ۱۱ جایزه اسکار گرفت و با هزینه ای بیش از ۲۰۰ میلیون دلار، یکی از پرهزینه ترین پروژه های سینمایی زمان خود بود.\n\n📌 منبع: ایسنا\n\n🔗 https://www.isna.ir/news/1405100100178/%DB%B2%DB%B9-%D8%B3%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D9%81%DB%8C%D9%84%D9%85-%D8%AA%D8%A7%DB%8C%D8%AA%D8%A7%D9%86%DB%8C%DA%A9-%D8%B1%D9%88%DB%8C-%D9%BE%D8%B1%D8%AF%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D9%87%D8%A7-%D8%B1%D9%81%D8%AA"
-  },
-  {
-    "source": "مهر",
-    "title": "عزیزی: ۲۳ ماینر غیرمجاز در شیروان کشف و ۹ متهم دستگیر شدند",
-    "link": "https://www.mehrnews.com/news/7049149/%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%DB%B2%DB%B3-%D9%85%D8%A7%DB%8C%D9%86%D8%B1-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%AF%D8%B1-%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D8%B4%D9%81-%D9%88-%DB%B9-%D9%85%D8%AA%D9%87%D9%85-%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
-    "summary": "شیروان- فرمانده انتظامی شیروان از انهدام شبکه استخراج غیرمجاز ارز دیجیتال، کشف ۲۳ دستگاه ماینر به ارزش تقریبی ۴۶ میلیارد ریال و دستگیری ۹ متهم خبر داد.",
-    "published": "Sun, 20 Dec 2026 15:29:22 GMT",
-    "collected_at": "2026-12-20T19:33:19.968358+03:30",
-    "filter_market_score": 4,
-    "market_score": 8,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "low",
-    "filter_score_bonus": 4,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "شیروان- فرمانده انتظامی شیروان از انهدام شبکه استخراج غیرمجاز ارز دیجیتال، کشف ۲۳ دستگاه ماینر به ارزش تقریبی ۴۶ میلیارد ریال و دستگیری ۹ متهم خبر داد.",
-    "telegram_preview": "📰 عزیزی: ۲۳ ماینر غیرمجاز در شیروان کشف و ۹ متهم دستگیر شدند\n\nشیروان- فرمانده انتظامی شیروان از انهدام شبکه استخراج غیرمجاز ارز دیجیتال، کشف ۲۳ دستگاه ماینر به ارزش تقریبی ۴۶ میلیارد ریال و دستگیری ۹ متهم خبر داد.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7049149/%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%DB%B2%DB%B3-%D9%85%D8%A7%DB%8C%D9%86%D8%B1-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%AF%D8%B1-%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D8%B4%D9%81-%D9%88-%DB%B9-%D9%85%D8%AA%D9%87%D9%85-%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF"
   }
 ]
