@@ -111263,10 +111263,10 @@
     "content_signature": "1cb80f39d9e2f17022a6f5d27fe95b820da9016e00cca78810535e3c64c02123",
     "first_seen_at": "2026-12-25T17:59:23.198443+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      5268
     ],
     "errors": [
       {
@@ -111284,7 +111284,7 @@
     ],
     "eitaa_last_success_at": "2026-12-25T17:59:24.915795+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-25T17:59:24.987821+03:30",
+    "eitaa_sent_at": "2026-12-25T23:34:09.697730+03:30",
     "eitaa_message_id": 189124774,
     "group_parts_sent": [
       true
@@ -111294,8 +111294,13 @@
     ],
     "group_last_success_at": "2026-12-25T17:59:25.620130+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-25T17:59:25.692177+03:30",
-    "group_message_id": 5025
+    "group_sent_at": "2026-12-25T23:34:09.770123+03:30",
+    "group_message_id": 5025,
+    "telegram_last_success_at": "2026-12-25T23:34:09.554766+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-25T23:34:09.626133+03:30",
+    "telegram_message_id": 5268,
+    "published_at": "2026-12-25T23:34:09.844580+03:30"
   },
   "https://t.me/PayamElyaskordi/27005": {
     "item": {
@@ -111365,5 +111370,329 @@
     "group_sent_at": "2026-12-25T17:59:28.232662+03:30",
     "group_message_id": 5026,
     "published_at": "2026-12-25T17:59:28.303827+03:30"
+  },
+  "https://t.me/PayamElyaskordi/27009": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "گوجه کیلویی ۵۳۰ هزار و پیاز ۳۲۲ هزار تومان؛ رشد یک‌ساله‌شون به‌ترتیب ۶۵۷ و ۷۰۵ درصده؛ یعنی حدود ۹ تا ۱۰ برابر رشد طلا",
+      "summary": "گوجه کیلویی ۵۳۰ هزار و پیاز ۳۲۲ هزار تومان؛ رشد یک‌ساله‌شون به‌ترتیب ۶۵۷ و ۷۰۵ درصده؛ یعنی حدود ۹ تا ۱۰ برابر رشد طلا\n\n تریدرها دنبال سقف و کف تاریخی طلا و بیت‌کوین، غافل از اینکه گوجه و پیاز وارد محدوده کشف قیمت شدن و قدرت خرید مردم کف تاریخی زده ، تورم هم که استاپ‌لاس نداره \n\n @payamelyaskordi ✅",
+      "full_text": "گوجه کیلویی ۵۳۰ هزار و پیاز ۳۲۲ هزار تومان؛ رشد یک‌ساله‌شون به‌ترتیب ۶۵۷ و ۷۰۵ درصده؛ یعنی حدود ۹ تا ۱۰ برابر رشد طلا\n\n تریدرها دنبال سقف و کف تاریخی طلا و بیت‌کوین، غافل از اینکه گوجه و پیاز وارد محدوده کشف قیمت شدن و قدرت خرید مردم کف تاریخی زده ، تورم هم که استاپ‌لاس نداره \n\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/27009",
+      "analysis_score": 22,
+      "market_matches": [
+        "طلا",
+        "تورم",
+        "بیت کوین",
+        "بیت‌کوین"
+      ],
+      "analysis_matches": [
+        "رشد",
+        "خرید",
+        "قیمت",
+        "محدوده"
+      ],
+      "market_groups": [
+        "gold",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 298,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-25T23:33:37.585231+03:30"
+    },
+    "content_signature": "793b60f67bbfa2dd6c2ae45f9073055e66eb81e76c52924fe43512ecb257cc07",
+    "first_seen_at": "2026-12-25T23:34:06.203132+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5267
+    ],
+    "telegram_last_success_at": "2026-12-25T23:34:06.784470+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-25T23:34:06.859626+03:30",
+    "telegram_message_id": 5267,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      189174182
+    ],
+    "eitaa_last_success_at": "2026-12-25T23:34:07.640450+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-25T23:34:07.712944+03:30",
+    "eitaa_message_id": 189174182,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5032
+    ],
+    "group_last_success_at": "2026-12-25T23:34:08.468046+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-25T23:34:08.540847+03:30",
+    "group_message_id": 5032,
+    "published_at": "2026-12-25T23:34:08.614311+03:30"
+  },
+  "https://t.me/drarashamini/7766": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "🟢 ٪۴۳ سود سالانه، با صندوق فیروزا",
+      "summary": "🟢 ٪۴۳ سود سالانه، با صندوق فیروزا \n\nنرخ بازدهی صندوق درآمد ثابت فیروزا به ۴۳ درصد رسید. این نرخ که به‌صورت موثر و سالانه است، رقابتی‌ترین نرخ صندوق‌های درآمد ثابت بازار سرمایه ایران به شمار می‌رود. \n\n 💸 با فیروزا چه قدر سود می‌کنم؟‌\n\n۱۰۰ میلیون ⬅️ ۴۳ میلیون \n۱ میلیارد ‌ ⬅️ ۴۳۰ میلیون تومان\n۱۰ میلیارد ⬅️ ۴ میلیارد و ۳۰۰ میلیون \n۱۰۰ میلیارد‌‌ ⬅️ ۴۳ میلیارد تومان\n\n 🟢 معاف از مالیات | سرمایه‌گذاری با حداقل سرمایه (۵۰۰ هزار تومان)\n\nسرمایه‌گذاری: نماد فیروزا در تمامی کارگزاری‌ها - ۸:۳۰ تا ۱۸\nخرید آسان، امن و سریع در اپلیکیشن فیروزه \n\n 🔙 مشاوره تخصصی و رایگان سرمایه‌گذاری \n 🔜 +982179672000 💎 @firouzeh",
+      "full_text": "🟢 ٪۴۳ سود سالانه، با صندوق فیروزا \n\nنرخ بازدهی صندوق درآمد ثابت فیروزا به ۴۳ درصد رسید. این نرخ که به‌صورت موثر و سالانه است، رقابتی‌ترین نرخ صندوق‌های درآمد ثابت بازار سرمایه ایران به شمار می‌رود. \n\n 💸 با فیروزا چه قدر سود می‌کنم؟‌\n\n۱۰۰ میلیون ⬅️ ۴۳ میلیون \n۱ میلیارد ‌ ⬅️ ۴۳۰ میلیون تومان\n۱۰ میلیارد ⬅️ ۴ میلیارد و ۳۰۰ میلیون \n۱۰۰ میلیارد‌‌ ⬅️ ۴۳ میلیارد تومان\n\n 🟢 معاف از مالیات | سرمایه‌گذاری با حداقل سرمایه (۵۰۰ هزار تومان)\n\nسرمایه‌گذاری: نماد فیروزا در تمامی کارگزاری‌ها - ۸:۳۰ تا ۱۸\nخرید آسان، امن و سریع در اپلیکیشن فیروزه \n\n 🔙 مشاوره تخصصی و رایگان سرمایه‌گذاری \n 🔜 +982179672000 💎 @firouzeh",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7766",
+      "analysis_score": 15,
+      "market_matches": [
+        "بازار سرمایه",
+        "نماد",
+        "بازدهی"
+      ],
+      "analysis_matches": [
+        "خرید",
+        "بازده",
+        "نرخ"
+      ],
+      "market_groups": [
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی"
+      ],
+      "priority": "high",
+      "content_length": 601,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-25T23:33:38.589854+03:30"
+    },
+    "content_signature": "1d3e1744e82ac600aee8de7e0bc7e294acdd2f27a32b444b9285aac5c02e0f42",
+    "first_seen_at": "2026-12-25T23:34:09.920459+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5269
+    ],
+    "telegram_last_success_at": "2026-12-25T23:34:10.548139+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-25T23:34:10.619762+03:30",
+    "telegram_message_id": 5269,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      189174189
+    ],
+    "eitaa_last_success_at": "2026-12-25T23:34:11.421253+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-25T23:34:11.492358+03:30",
+    "eitaa_message_id": 189174189,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5033
+    ],
+    "group_last_success_at": "2026-12-25T23:34:12.157508+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-25T23:34:12.229152+03:30",
+    "group_message_id": 5033,
+    "published_at": "2026-12-25T23:34:12.301094+03:30"
+  },
+  "https://t.me/PayamElyaskordi/27011": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "ترسناک‌ترین پیش‌بینی اقتصادی برای سال ۲۰۳۵ این مستند میگه که چطور هوش مصنوعی و ربات‌ها ممکنه رشد اقتصادی رو به اوج بر...",
+      "summary": "ترسناک‌ترین پیش‌بینی اقتصادی برای سال ۲۰۳۵ این مستند میگه که چطور هوش مصنوعی و ربات‌ها ممکنه رشد اقتصادی رو به اوج برسونن ، اما میلیون‌ها نفر رو بیکار کنن ، تا جایی که دولت‌ها مجبور بشن حتی به آدم‌هایی که کار نمی‌کنن، درآمد بدن تا چرخه اقتصاد از حرکت نایسته…",
+      "full_text": "ترسناک‌ترین پیش‌بینی اقتصادی برای سال ۲۰۳۵ این مستند میگه که چطور هوش مصنوعی و ربات‌ها ممکنه رشد اقتصادی رو به اوج برسونن ، اما میلیون‌ها نفر رو بیکار کنن ، تا جایی که دولت‌ها مجبور بشن حتی به آدم‌هایی که کار نمی‌کنن، درآمد بدن تا چرخه اقتصاد از حرکت نایسته…",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/27011",
+      "analysis_score": 11,
+      "market_matches": [
+        "رشد اقتصادی"
+      ],
+      "analysis_matches": [
+        "پیش بینی",
+        "پیش‌بینی",
+        "رشد"
+      ],
+      "market_groups": [],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 258,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-25T23:33:37.586883+03:30"
+    },
+    "content_signature": "7b3c5c5a64ed694756e34e152364618e534da0fd1d65512a6e8fccdf139940a0",
+    "first_seen_at": "2026-12-25T23:34:12.380121+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5270
+    ],
+    "telegram_last_success_at": "2026-12-25T23:34:13.022956+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-25T23:34:13.095790+03:30",
+    "telegram_message_id": 5270,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      189174194
+    ],
+    "eitaa_last_success_at": "2026-12-25T23:34:13.885972+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-25T23:34:13.958572+03:30",
+    "eitaa_message_id": 189174194,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5034
+    ],
+    "group_last_success_at": "2026-12-25T23:34:14.653635+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-25T23:34:14.725005+03:30",
+    "group_message_id": 5034,
+    "published_at": "2026-12-25T23:34:14.796180+03:30"
+  },
+  "https://t.me/drarashamini/7770": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "گادی آیزنکوت:",
+      "summary": "گادی آیزنکوت:\n\nدر هفته‌ های آینده، ما عمیق‌تر به بررسی همه جبهه‌‌های جنگ خواهیم پرداخت و به اهدافی که تعیین شده اما هنوز محقق نشده‌اند بازخواهیم گشت!\n\nپ.ن: آیزنکوت هم برگشت به تنظیمات کارخانه سیاست اسرائیل.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "گادی آیزنکوت:\n\nدر هفته‌ های آینده، ما عمیق‌تر به بررسی همه جبهه‌‌های جنگ خواهیم پرداخت و به اهدافی که تعیین شده اما هنوز محقق نشده‌اند بازخواهیم گشت!\n\nپ.ن: آیزنکوت هم برگشت به تنظیمات کارخانه سیاست اسرائیل.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7770",
+      "analysis_score": 8,
+      "market_matches": [
+        "طلا"
+      ],
+      "analysis_matches": [
+        "اهداف"
+      ],
+      "market_groups": [
+        "gold"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای استدلال"
+      ],
+      "priority": "medium",
+      "content_length": 331,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-25T23:33:38.592671+03:30"
+    },
+    "content_signature": "1cbd6a134d89bf2baf8079d5e418e5675a3803d516ad44265237dca254c23126",
+    "first_seen_at": "2026-12-25T23:34:14.870400+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5271
+    ],
+    "telegram_last_success_at": "2026-12-25T23:34:15.494096+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-25T23:34:15.565653+03:30",
+    "telegram_message_id": 5271,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      189174197
+    ],
+    "eitaa_last_success_at": "2026-12-25T23:34:16.354256+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-25T23:34:16.425964+03:30",
+    "eitaa_message_id": 189174197,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5035
+    ],
+    "group_last_success_at": "2026-12-25T23:34:17.076293+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-25T23:34:17.147516+03:30",
+    "group_message_id": 5035,
+    "published_at": "2026-12-25T23:34:17.219084+03:30"
+  },
+  "https://t.me/drarashamini/7771": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "سال ۱۹۷۷ ایران بزرگ‌ترین اقتصاد خاورمیانه بود.امروز کجای این رقابت ایستاده‌ است؟",
+      "summary": "سال ۱۹۷۷ ایران بزرگ‌ترین اقتصاد خاورمیانه بود.امروز کجای این رقابت ایستاده‌ است؟\n ۵۶ سال رقابت اقتصادی خاورمیانه در ۵۶ ثانیه\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "سال ۱۹۷۷ ایران بزرگ‌ترین اقتصاد خاورمیانه بود.امروز کجای این رقابت ایستاده‌ است؟\n ۵۶ سال رقابت اقتصادی خاورمیانه در ۵۶ ثانیه\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7771",
+      "analysis_score": 7,
+      "market_matches": [
+        "طلا"
+      ],
+      "analysis_matches": [],
+      "market_groups": [
+        "gold"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای داده عددی",
+        "دارای استدلال"
+      ],
+      "priority": "medium",
+      "content_length": 249,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-25T23:33:38.594014+03:30"
+    },
+    "content_signature": "40f3f78fd3e4edbd2adacf708433ef250e28e054411e894103e44866327dd480",
+    "first_seen_at": "2026-12-25T23:34:17.293741+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5272
+    ],
+    "telegram_last_success_at": "2026-12-25T23:34:18.532635+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-25T23:34:18.605674+03:30",
+    "telegram_message_id": 5272,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      189174201
+    ],
+    "eitaa_last_success_at": "2026-12-25T23:34:19.405280+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-25T23:34:19.476998+03:30",
+    "eitaa_message_id": 189174201,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5036
+    ],
+    "group_last_success_at": "2026-12-25T23:34:20.185668+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-25T23:34:20.257303+03:30",
+    "group_message_id": 5036,
+    "published_at": "2026-12-25T23:34:20.328833+03:30"
   }
 }
