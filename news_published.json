@@ -65750,5 +65750,125 @@
     "group_message_id": 5010,
     "fully_published": true,
     "last_checked_at": "2026-12-25T00:32:14.874008+00:00"
+  },
+  "f9b6dc469cffbf4a6d9957e23aa3ca22f5419bb257de127f4408014cce706bc0": {
+    "title": "طلا با افزایش قیمت به تعطیلات کریسمس رفت",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405100401363/%D8%B7%D9%84%D8%A7-%D8%A8%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A8%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%B1%D9%81%D8%AA",
+    "telegram_message_ids": [
+      5250
+    ],
+    "eitaa_message_ids": [
+      189063459
+    ],
+    "group_message_ids": [
+      5014
+    ],
+    "content_hash": "a5c39b6ec1bfeb96bbc5eff66a546589cfeb7be230cd0d71a2f22b39392327a9",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T06:46:44.286522+00:00",
+    "telegram_message_id": 5250,
+    "eitaa_last_sent_at": "2026-12-25T06:46:45.430649+00:00",
+    "eitaa_message_id": 189063459,
+    "group_last_sent_at": "2026-12-25T06:46:47.539563+00:00",
+    "group_message_id": 5014,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T06:46:47.642336+00:00"
+  },
+  "e291db55ef981dcd57094842b19f2ffb5a96568887656f67c905ea61703971b4": {
+    "title": "قیمت جهانی نفت امروز ۴ دی ماه؛ هر بشکه برنت ۹۰ دلار و ۸۰ سنت",
+    "source": "مهر",
+    "link": "https://www.mehrnews.com/news/7052670/%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D9%86%D9%81%D8%AA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B4-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D9%87%D8%B1-%D8%A8%D8%B4%DA%A9%D9%87-%D8%A8%D8%B1%D9%86%D8%AA-%DB%B9%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D9%88-%DB%B8%DB%B0-%D8%B3%D9%86%D8%AA",
+    "telegram_message_ids": [
+      5251
+    ],
+    "eitaa_message_ids": [
+      189063468
+    ],
+    "group_message_ids": [
+      5015
+    ],
+    "content_hash": "c09388fb70ce4af7e16c42936793ffcd90f5ce7d89568b0d7a19041144aad4fe",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T06:46:49.400364+00:00",
+    "telegram_message_id": 5251,
+    "eitaa_last_sent_at": "2026-12-25T06:46:52.841693+00:00",
+    "eitaa_message_id": 189063468,
+    "group_last_sent_at": "2026-12-25T06:46:54.484787+00:00",
+    "group_message_id": 5015,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T06:46:54.588039+00:00"
+  },
+  "4a60758282c8d1aaf8e1ee3fdb88b2ef85d5cd111d6b2f08d973ea3e4747fa74": {
+    "title": "قیمت سکه امروز ۴ دی ۱۴۰۵ در بازار/ نیم سکه به قیمت ۱۳۰ میلیون و ۶۰۰ هزار تومان فروخته شد + جدول",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/news/2318784/%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B4-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DB%B1%DB%B3%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
+    "telegram_message_ids": [
+      5252
+    ],
+    "eitaa_message_ids": [
+      189063479
+    ],
+    "group_message_ids": [
+      5016
+    ],
+    "content_hash": "04db62461f0520dc0acb90649ae3e3d349304c0570ffef15b5686bf963a9f27b",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T06:46:56.373474+00:00",
+    "telegram_message_id": 5252,
+    "eitaa_last_sent_at": "2026-12-25T06:46:58.109901+00:00",
+    "eitaa_message_id": 189063479,
+    "group_last_sent_at": "2026-12-25T06:46:59.735779+00:00",
+    "group_message_id": 5016,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T06:46:59.839187+00:00"
+  },
+  "6ab6f2080e367478a7db5ed475ff62b2fca07e1dafcc52e41762e3dbd63ddb40": {
+    "title": "طرح سه فوریتی اقتصاد مقاومتی؛ نسخه مجلس برای مهار سفته بازی ارزی",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4210307/%D8%B7%D8%B1%D8%AD-%D8%B3%D9%87%D9%81%D9%88%D8%B1%DB%8C%D8%AA%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA%DB%8C-%D9%86%D8%B3%D8%AE%D9%87-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D9%87%D8%A7%D8%B1-%D8%B3%D9%81%D8%AA%D9%87%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B1%D8%B2%DB%8C",
+    "telegram_message_ids": [
+      5253
+    ],
+    "eitaa_message_ids": [
+      189063491
+    ],
+    "group_message_ids": [
+      5017
+    ],
+    "content_hash": "e360e68e375cf3231125ddfba67e0bb35c825ef59b6cc41b2a6a385a5e55f210",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T06:47:01.669544+00:00",
+    "telegram_message_id": 5253,
+    "eitaa_last_sent_at": "2026-12-25T06:47:02.763397+00:00",
+    "eitaa_message_id": 189063491,
+    "group_last_sent_at": "2026-12-25T06:47:04.385354+00:00",
+    "group_message_id": 5017,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T06:47:04.488880+00:00"
+  },
+  "af57aa9861bfc54a7ab993d1a100c65914a42c358131fa0a2470ee77b8f52714": {
+    "title": "تصاویر برجی که سازنده پلاسکو در اسرائیل ساخت",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4210333/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%A8%D8%B1%D8%AC%DB%8C-%DA%A9%D9%87-%D8%B3%D8%A7%D8%B2%D9%86%D8%AF%D9%87-%D9%BE%D9%84%D8%A7%D8%B3%DA%A9%D9%88-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA",
+    "telegram_message_ids": [
+      5254
+    ],
+    "eitaa_message_ids": [
+      189063502
+    ],
+    "group_message_ids": [
+      5018
+    ],
+    "content_hash": "64b011f36bba861b5740ad0c0383f6ef711a8c3c889e61fecdae16463b5e34c1",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T06:47:06.249409+00:00",
+    "telegram_message_id": 5254,
+    "eitaa_last_sent_at": "2026-12-25T06:47:07.285401+00:00",
+    "eitaa_message_id": 189063502,
+    "group_last_sent_at": "2026-12-25T06:47:08.918577+00:00",
+    "group_message_id": 5018,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T06:47:09.022797+00:00"
   }
 }
