@@ -65399,13 +65399,21 @@
       5232
     ],
     "eitaa_message_ids": [
-      null
+      189036322
     ],
-    "group_message_ids": [],
+    "group_message_ids": [
+      5003
+    ],
     "content_hash": "fadb7945ef2b5cf03d5c3124f9d97627230f20d587bb288019abddb6d4bf44e0",
     "expected_parts": 1,
     "telegram_last_sent_at": "2026-12-24T20:19:08.194034+00:00",
-    "telegram_message_id": 5232
+    "telegram_message_id": 5232,
+    "eitaa_last_sent_at": "2026-12-25T00:31:40.850307+00:00",
+    "eitaa_message_id": 189036322,
+    "group_last_sent_at": "2026-12-25T00:31:42.689991+00:00",
+    "group_message_id": 5003,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T00:31:42.755495+00:00"
   },
   "85dd6781d7c1b58c47fd23f05c08ed8c1b89964283a7e393e69216631f099338": {
     "title": "محکومیت آمریکا درقبال ایران/ ایالات متحده باید بیش از 200 میلیون دلار غرامت بدهد",
@@ -65574,5 +65582,173 @@
     "group_message_id": 5002,
     "fully_published": true,
     "last_checked_at": "2026-12-24T20:19:47.611187+00:00"
+  },
+  "57aa4917cc1514e71d682fd7a67c20b30f3883796344dfab704fcb0fbc2f670c": {
+    "title": "جهش ۳۲ درصدی نرخ حمل بار هوایی در جهان",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405100301319/%D8%AC%D9%87%D8%B4-%DB%B3%DB%B2-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D9%86%D8%B1%D8%AE-%D8%AD%D9%85%D9%84-%D8%A8%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D9%87%D8%A7%D9%86",
+    "telegram_message_ids": [
+      5240
+    ],
+    "eitaa_message_ids": [
+      189036326
+    ],
+    "group_message_ids": [
+      5004
+    ],
+    "content_hash": "bd281d27f8bb632f431875b15fcc0637be21ba7a1c7c0a1f151b93bb56f5f820",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T00:31:44.656894+00:00",
+    "telegram_message_id": 5240,
+    "eitaa_last_sent_at": "2026-12-25T00:31:45.435649+00:00",
+    "eitaa_message_id": 189036326,
+    "group_last_sent_at": "2026-12-25T00:31:47.236109+00:00",
+    "group_message_id": 5004,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T00:31:47.301081+00:00"
+  },
+  "c85b6c7f2161b3735a390cfe5509c1a73b166e4e103673a179a81f1e74f45b31": {
+    "title": "«دی ۸» به دنبال رونق تجارت با توسعه کریدورها",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405100301316/%D8%AF%DB%8C-%DB%B8-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%B1%D9%88%D9%86%D9%82-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D8%A8%D8%A7-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%DA%A9%D8%B1%DB%8C%D8%AF%D9%88%D8%B1%D9%87%D8%A7",
+    "telegram_message_ids": [
+      5241
+    ],
+    "eitaa_message_ids": [
+      189036328
+    ],
+    "group_message_ids": [
+      5005
+    ],
+    "content_hash": "73f1d72b0269ede784566737310142937864deb47a776325c97bf1177ce14712",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T00:31:49.215531+00:00",
+    "telegram_message_id": 5241,
+    "eitaa_last_sent_at": "2026-12-25T00:31:49.996656+00:00",
+    "eitaa_message_id": 189036328,
+    "group_last_sent_at": "2026-12-25T00:31:51.959162+00:00",
+    "group_message_id": 5005,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T00:31:52.023941+00:00"
+  },
+  "e6a2559896183cc00e25a3647d75f53d4e3dbf21ef13ee152d769283d023d5cc": {
+    "title": "خودرو در ایران چند برابر افغانستان قیمت دارد؟",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316601-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%DA%86%D9%86%D8%AF-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D8%A7%D8%B1%D8%AF",
+    "telegram_message_ids": [
+      5242
+    ],
+    "eitaa_message_ids": [
+      189036329
+    ],
+    "group_message_ids": [
+      5006
+    ],
+    "content_hash": "28c7eb754d43da279fd4b5db5c7daf18fc1197dfd3063672a71290d413401a6a",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T00:31:53.886123+00:00",
+    "telegram_message_id": 5242,
+    "eitaa_last_sent_at": "2026-12-25T00:31:54.677110+00:00",
+    "eitaa_message_id": 189036329,
+    "group_last_sent_at": "2026-12-25T00:31:56.478374+00:00",
+    "group_message_id": 5006,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T00:31:56.543609+00:00"
+  },
+  "8bea38506838409f68754c12cc8445591c4fe3d0fbaee346ec4f242ed23fff37": {
+    "title": "۲۲ مکان برای مخفی کردن طلا از چشم سارقان",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4210283/%DB%B2%DB%B2-%D9%85%DA%A9%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B7%D9%84%D8%A7-%D8%A7%D8%B2-%DA%86%D8%B4%D9%85-%D8%B3%D8%A7%D8%B1%D9%82%D8%A7%D9%86",
+    "telegram_message_ids": [
+      5243
+    ],
+    "eitaa_message_ids": [
+      189036333
+    ],
+    "group_message_ids": [
+      5007
+    ],
+    "content_hash": "e26945279d82fe17dbb9060deac919b9d566ea89f4d776504c20c1d542b92163",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T00:31:58.417727+00:00",
+    "telegram_message_id": 5243,
+    "eitaa_last_sent_at": "2026-12-25T00:31:59.202098+00:00",
+    "eitaa_message_id": 189036333,
+    "group_last_sent_at": "2026-12-25T00:32:01.002594+00:00",
+    "group_message_id": 5007,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T00:32:01.067485+00:00"
+  },
+  "434e0e17c52e4d1a2280f41dd9a07e616d66af5a79515c551a9d7a0ec0a027e8": {
+    "title": "تصاویر درگیری در فرودگاه بانکوک پس از لغو پرواز هما",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4210323/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D8%A8%D8%A7%D9%86%DA%A9%D9%88%DA%A9-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%84%D8%BA%D9%88-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D9%87%D9%85%D8%A7",
+    "telegram_message_ids": [
+      5244
+    ],
+    "eitaa_message_ids": [
+      189036337
+    ],
+    "group_message_ids": [
+      5008
+    ],
+    "content_hash": "983d47434997cc021954598e6535188062a676d8eee8e34fa5afeaba53add1b6",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T00:32:02.942605+00:00",
+    "telegram_message_id": 5244,
+    "eitaa_last_sent_at": "2026-12-25T00:32:03.722535+00:00",
+    "eitaa_message_id": 189036337,
+    "group_last_sent_at": "2026-12-25T00:32:05.532373+00:00",
+    "group_message_id": 5008,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T00:32:05.597644+00:00"
+  },
+  "0329c956764c214bfa657b35154fed2a4ab80994b836e0a5bd924a1657a780d8": {
+    "title": "پدیده عجیب در سیلیکون ولی؛ چرا غول های هوش مصنوعی به فالگیر و ستاره شناس پناه برده اند؟",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4210310/%D9%BE%D8%AF%DB%8C%D8%AF%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AF%D8%B1-%D8%B3%DB%8C%D9%84%DB%8C%DA%A9%D9%88%D9%86%D9%88%D9%84%DB%8C-%DA%86%D8%B1%D8%A7-%D8%BA%D9%88%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D9%87-%D9%81%D8%A7%D9%84%DA%AF%DB%8C%D8%B1-%D9%88-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87%D8%B4%D9%86%D8%A7%D8%B3-%D9%BE%D9%86%D8%A7%D9%87-%D8%A8%D8%B1%D8%AF%D9%87%D8%A7%D9%86%D8%AF",
+    "telegram_message_ids": [
+      5245
+    ],
+    "eitaa_message_ids": [
+      189036340
+    ],
+    "group_message_ids": [
+      5009
+    ],
+    "content_hash": "f4bc92327e3af8a78a0a3fd9615cb40c250bfcbe79ffb77fa89ccb2772a92499",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T00:32:07.674178+00:00",
+    "telegram_message_id": 5245,
+    "eitaa_last_sent_at": "2026-12-25T00:32:08.455514+00:00",
+    "eitaa_message_id": 189036340,
+    "group_last_sent_at": "2026-12-25T00:32:10.264216+00:00",
+    "group_message_id": 5009,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T00:32:10.329357+00:00"
+  },
+  "83c362435ce5c55f9461bc77a444de0607dc1bec54eb547895cdb32978173260": {
+    "title": "تلاش دوباره نیسان برای نجات",
+    "source": "مشرق",
+    "link": "https://www.mashreghnews.ir/news/1861477/%D8%AA%D9%84%D8%A7%D8%B4-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%AC%D8%A7%D8%AA",
+    "telegram_message_ids": [
+      5246
+    ],
+    "eitaa_message_ids": [
+      189036345
+    ],
+    "group_message_ids": [
+      5010
+    ],
+    "content_hash": "f9f9298a69f91dccdf62a8ef0777ca8035ec82a6f4bdf458dd7ad02977d14e1a",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-25T00:32:12.224216+00:00",
+    "telegram_message_id": 5246,
+    "eitaa_last_sent_at": "2026-12-25T00:32:13.007110+00:00",
+    "eitaa_message_id": 189036345,
+    "group_last_sent_at": "2026-12-25T00:32:14.808657+00:00",
+    "group_message_id": 5010,
+    "fully_published": true,
+    "last_checked_at": "2026-12-25T00:32:14.874008+00:00"
   }
 }

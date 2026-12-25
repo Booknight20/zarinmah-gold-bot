@@ -3050,71 +3050,6 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "عوامل خروج 12 همت از بورس",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4315893-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%AE%D8%B1%D9%88%D8%AC-%D9%87%D9%85%D8%AA-%D8%A7%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3",
-    "summary": "بورس تهران دیروز یکی از روزهای عجیب خود را پشت سر گذاشت و ورق معاملات این بازار برگشت. افزایش فشار عرضه و عقب نشینی شاخص های سهامی،فضای بازار را تحت تاثیر قرار داد و به خروج قابل توجه پول حقیقی ها از تالار شیشه ای انجامید. این اتفاق در شرایطی رقم خورد که بازار سهام طی هفته های گذشته مسیر صعودی پرشتابی را پیمود و بازدهی آن از ابتدای سال تا روز شنبه به ۱۸۶درصد رسید. یکی از مهم ترین اتفاقات معاملات روز یکشنبه، عبور ارزش معاملات خرد از مرز ۱۰۰همت بود. این متغیر برای نخستین بار به محدوده ۱۰۷همت رسید.",
-    "published": "Sun, 20 Dec 2026 20:30:00 +0000",
-    "collected_at": "2026-12-21T02:32:50.074513+03:30",
-    "filter_market_score": 24,
-    "market_score": 26,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "ارزش معاملات",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "ارزش معاملات",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "صعود",
-      "معاملات",
-      "عرضه",
-      "بازدهی"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "ارزش معاملات",
-      "سهام",
-      "بازار سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "تابناک",
     "title": "قیمت دلار امروز پنجشنبه ۳ دی ماه ۱۴۰۵؛ نرخ جدید حواله در مرکز مبادله",
     "link": "https://tabnak.ir/fa/news/4210231/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B3-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%86%D8%B1%D8%AE-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AD%D9%88%D8%A7%D9%84%D9%87-%D8%AF%D8%B1-%D9%85%D8%B1%DA%A9%D8%B2-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D9%87",
@@ -3298,71 +3233,6 @@
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "بیت کوین بیشتر از طلا ریخت",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%84-%D8%A7%D8%B1%D8%B2-116/4315900-%D8%A8%DB%8C%D8%AA-%DA%A9%D9%88%DB%8C%D9%86-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7-%D8%B1%DB%8C%D8%AE%D8%AA",
-    "summary": "بیت کوین در ۲۰۲۶ با افت 47.53درصدی، بیش از 2.5برابر طلای جهانی کاهش ارزش را تجربه کرد. خروج سرمایه گذاران مشهور در کنار عوامل کلانی مانند افزایش نرخ بهره آمریکا از دلایل اصلی این ریزش به شمار می روند.",
-    "published": "Sun, 20 Dec 2026 20:30:00 +0000",
-    "collected_at": "2026-12-21T02:32:50.074471+03:30",
-    "filter_market_score": 20,
-    "market_score": 26,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای جهانی"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "نرخ بهره"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "کاهش",
-      "افت",
-      "ریزش",
-      "نرخ",
-      "روند"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "طلای جهانی"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "نرخ بهره"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
@@ -4347,69 +4217,6 @@
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
       "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "جهش ۱۱۱ درصدی قیمت ریالی کالاهای صادراتی ایران در یک سال؛ افت شدید رابطه مبادله تجاری",
-    "link": "https://www.khabaronline.ir/live/2317172/%D8%AC%D9%87%D8%B4-%DB%B1%DB%B1%DB%B1-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B1%DB%8C%D8%A7%D9%84%DB%8C-%DA%A9%D8%A7%D9%84%D8%A7%D9%87%D8%A7%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DB%8C%DA%A9-%D8%B3%D8%A7%D9%84-%D8%A7%D9%81%D8%AA",
-    "summary": "تازه ترین گزارش مرکز آمار ایران از شاخص قیمت کالاهای صادراتی نشان می دهد تورم نقطه به نقطه کالاهای صادراتی کشور در تابستان ۱۴۰۵ به ۱۱۱.۹ درصد رسیده است. این در حالی است که افزایش قیمت همین کالاها بر مبنای دلار در مدت مشابه تنها ۷.۳ درصد بوده است. همچنین بررسی شاخص رابطه مبادله تجاری نشان می دهد این شاخص در بخش ریالی به ۰.۱۳ و در بخش دلاری به ۰.۵ رسیده که بیانگر تداوم افت قدرت مبادله ای کالاهای صادراتی ایران در برابر کالاهای وارداتی است.",
-    "published": "Sun, 20 Dec 2026 20:26:00 GMT",
-    "collected_at": "2026-12-21T02:33:00.261374+03:30",
-    "filter_market_score": 15,
-    "market_score": 22,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "تورم",
-      "واردات",
-      "صادرات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افت",
-      "جهش",
-      "قیمت",
-      "افزایش",
-      "آمار",
-      "گزارش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "تورم"
-    ],
-    "medium_impact_matches": [
-      "صادرات",
-      "واردات"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "عامل اقتصادی",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -5893,55 +5700,49 @@
   },
   {
     "source": "تابناک",
-    "title": "یک راننده دارد اتوبوس حامل چهل آیت الله را ته دره می اندازد!",
-    "link": "https://tabnak.ir/fa/news/4209605/%DB%8C%DA%A9-%D8%B1%D8%A7%D9%86%D9%86%D8%AF%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%A7%D8%AA%D9%88%D8%A8%D9%88%D8%B3-%D8%AD%D8%A7%D9%85%D9%84-%DA%86%D9%87%D9%84-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%B1%D8%A7-%D8%AA%D9%87-%D8%AF%D8%B1%D9%87-%D9%85%DB%8C%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D8%AF",
-    "summary": "حجت الاسلام سید عباس موسوی مطلق کارشناس مذهبی و موسس و هیات مدیره صندوق قرض الحسنه امیرالمومنین در ویدیویی که با کپشن «یکی نیست بزنه تو دهن همتی آقای همتی و خانم سخنگو با روح و روان مردم رسما بازی می کنند» منتشر شده، حسابی به عبدالناصر همتی رئیس بانک مرکزی بابت رشد سریع نرخ ارز و فاطمه مهاجرانی سخنگوی دولت بابت نوع توجیهات و اظهارنظرهایش تاخت و تاکید کرد که او دارد نظام را بی خطر می اندازد. موسوی مطلق همتی را «بی همت» خواند و در توصیف اوضاع گفت: «یک راننده خل و چل دارد اتوبوس حامل چهل آیت الله را ته دره می برد!» تعابیر قابل تامل این روحانی را ببینید و بشنوید و نظرتان را با ما در میان بگذارید.",
-    "published": "Sun, 20 Dec 2026 19:16:00 +0000",
-    "collected_at": "2026-12-21T02:33:05.180553+03:30",
-    "filter_market_score": 11,
+    "title": "۲۲ مکان برای مخفی کردن طلا از چشم سارقان",
+    "link": "https://tabnak.ir/fa/news/4210283/%DB%B2%DB%B2-%D9%85%DA%A9%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B7%D9%84%D8%A7-%D8%A7%D8%B2-%DA%86%D8%B4%D9%85-%D8%B3%D8%A7%D8%B1%D9%82%D8%A7%D9%86",
+    "summary": "مقاله نگهداری طلا راهکارهایی ساده اما حیرت آور و کمک کننده را به شما بازگو می کند تا بتوانید از طلا و جواهرات خود به راحتی نگهداری کنید و آن ها را دور ازچشم افراد نهان کنید. ما با بیان روش های نگهداری طلا به آسوده بودن شما کمک خواهیم کرد.",
+    "published": "Thu, 24 Dec 2026 22:30:07 +0000",
+    "collected_at": "2026-12-25T04:01:15.486039+03:30",
+    "filter_market_score": 10,
     "market_score": 16,
     "market_matches": {
-      "currency": [
-        "نرخ ارز",
-        "ارز"
+      "gold": [
+        "طلا"
       ]
     },
-    "title_market_matches": {},
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
     "summary_market_matches": {
-      "currency": [
-        "نرخ ارز",
-        "ارز"
+      "gold": [
+        "طلا"
       ]
     },
     "full_text_market_matches": {},
-    "driver_matches": [
-      "بانک مرکزی"
-    ],
+    "driver_matches": [],
     "major_event_matches": [],
-    "signal_matches": [
-      "رشد",
-      "نرخ"
-    ],
+    "signal_matches": [],
     "filter_reason": "relevant_market_news",
     "filter_applied": true,
     "priority": "medium",
     "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "نرخ ارز",
-      "ارز"
+    "gold_matches": [
+      "طلا"
     ],
+    "currency_matches": [],
     "stock_matches": [],
-    "high_impact_matches": [
-      "بانک مرکزی"
-    ],
+    "high_impact_matches": [],
     "medium_impact_matches": [],
-    "has_numeric_evidence": false,
+    "has_numeric_evidence": true,
     "market_count": 1,
     "ranking_reasons": [
+      "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
@@ -6337,6 +6138,58 @@
     "ranking_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "جهش ۳۲ درصدی نرخ حمل بار هوایی در جهان",
+    "link": "https://www.isna.ir/news/1405100301319/%D8%AC%D9%87%D8%B4-%DB%B3%DB%B2-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D9%86%D8%B1%D8%AE-%D8%AD%D9%85%D9%84-%D8%A8%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D9%87%D8%A7%D9%86",
+    "summary": "نرخ حمل بار هوایی در جهان طی نوامبر، با وجود کاهش سرعت رشد سالانه تقاضا از ۶ به سه درصد، نسبت به مدت مشابه سال گذشته، ۳۲ درصد افزایش یافت و به طور میانگین به ۳.۵ دلار به ازای هر کیلوگرم رسید.",
+    "published": "Thu, 24 Dec 2026 23:30:00 GMT",
+    "collected_at": "2026-12-25T04:00:52.050789+03:30",
+    "filter_market_score": 9,
+    "market_score": 14,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "جهش",
+      "نرخ",
+      "افزایش",
+      "کاهش",
+      "رشد",
+      "تقاضا"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "مشرق",
     "title": "افزایش بدهی های آمریکا سرعت گرفت؛ هر ساعت ۲۹۰ میلیون دلار!",
     "link": "https://www.mashreghnews.ir/news/1861220/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D8%AF%D9%87%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B3%D8%B1%D8%B9%D8%AA-%DA%AF%D8%B1%D9%81%D8%AA-%D9%87%D8%B1-%D8%B3%D8%A7%D8%B9%D8%AA-%DB%B2%DB%B9%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1",
@@ -6637,6 +6490,55 @@
     "ranking_applied": true
   },
   {
+    "source": "مشرق",
+    "title": "تلاش دوباره نیسان برای نجات",
+    "link": "https://www.mashreghnews.ir/news/1861477/%D8%AA%D9%84%D8%A7%D8%B4-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%AC%D8%A7%D8%AA",
+    "summary": "سهام نیسان موتور پس از انتشار گزارش هایی مبنی بر ازسرگیری مذاکرات این خودروساز بحران زده برای ادغام با هوندا موتور و تلاش برای دستیابی به توافقی با تویوتا در زمینه تامین موتور، بیشترین جهش خود در بیش از یک سال گذشته را تجربه کرد.",
+    "published": "Thu, 24 Dec 2026 23:00:00 GMT",
+    "collected_at": "2026-12-25T04:01:23.801782+03:30",
+    "filter_market_score": 8,
+    "market_score": 12,
+    "market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "جهش",
+      "مذاکرات",
+      "توافق",
+      "گزارش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "سهام"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "دنیای اقتصاد",
     "title": "نفرین بنزین ارزان",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%86%D9%81%D8%AA-126/4316146-%D9%86%D9%81%D8%B1%DB%8C%D9%86-%D8%A8%D9%86%D8%B2%DB%8C%D9%86-%D8%A7%D8%B1%D8%B2%D8%A7%D9%86",
@@ -6875,31 +6777,30 @@
     "ranking_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "پیش نیازهای مشارکت کارکنان در سود",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-100/4315930-%D9%BE%DB%8C%D8%B4-%D9%86%DB%8C%D8%A7%D8%B2%D9%87%D8%A7%DB%8C-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D9%88%D8%AF",
-    "summary": "مرکز پژوهش های مجلس در گزارشی، امکان اجرای طرح سهیم سازی کارگران در سود بنگاه ها را بررسی و اشاره کرده که اجرای سراسری و اجباری آن را در شرایط کنونی اقتصاد ایران توصیه نمی کند. بر اساس این گزارش، مشارکت در سود می تواند با همسوسازی منافع کارگر و کارفرما، انگیزه بهره وری و کیفیت تولید را افزایش دهد و به توزیع عادلانه تر درآمد کمک کند. با این حال، نوسانات اقتصادی، ناترازی انرژی و وابستگی بخش مهمی از سود شرکت ها به رانت منابع طبیعی و نوسانات ارزی، این سازوکار را با چالش مواجه می کند. همچنین ضعف شفافیت مالی و زیرساخت های حسابرسی، زمینه اختلاف میان کارگر و کارفرما را فراهم می آورد. تجربه جهانی نیز نشان می دهد مشارکت در سود عمدتا به صورت داوطلبانه و در سطح بنگاه اجرا شده است. گزارش تاکید می کند هرگونه اجرای این طرح در ایران باید به ثبات اقتصاد کلان، حسابرسی مستقل، شفافیت مالی، تقویت تشکل های کارگری و حفظ حداقل دستمزد ثابت مشروط باشد.",
-    "published": "Sun, 20 Dec 2026 20:30:00 +0000",
-    "collected_at": "2026-12-21T02:32:50.074458+03:30",
-    "filter_market_score": 8,
-    "market_score": 10,
+    "source": "ایسنا",
+    "title": "«دی ۸» به دنبال رونق تجارت با توسعه کریدورها",
+    "link": "https://www.isna.ir/news/1405100301316/%D8%AF%DB%8C-%DB%B8-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%B1%D9%88%D9%86%D9%82-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D8%A8%D8%A7-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%DA%A9%D8%B1%DB%8C%D8%AF%D9%88%D8%B1%D9%87%D8%A7",
+    "summary": "سازمان همکاری اقتصادی هشت کشور در حال توسعه اسلامی، «دی۸» (D۸) خواستار تقویت ارتباطات حمل ونقلی و لجستیکی میان کشورهای عضو شد تا هدف این سازمان برای افزایش تجارت درون گروهی به ۵۰۰ میلیارد دلار تا ۲۰۳۰ محقق شود.",
+    "published": "Thu, 24 Dec 2026 22:55:00 GMT",
+    "collected_at": "2026-12-25T04:00:52.050811+03:30",
+    "filter_market_score": 6,
+    "market_score": 11,
     "market_matches": {
       "currency": [
-        "ارز"
+        "دلار"
       ]
     },
     "title_market_matches": {},
     "summary_market_matches": {
       "currency": [
-        "ارز"
+        "دلار"
       ]
     },
     "full_text_market_matches": {},
     "driver_matches": [],
     "major_event_matches": [],
     "signal_matches": [
-      "افزایش",
-      "گزارش"
+      "افزایش"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true,
@@ -6907,16 +6808,111 @@
     "filter_score_bonus": 6,
     "gold_matches": [],
     "currency_matches": [
-      "ارز"
+      "دلار"
     ],
     "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
-    "has_numeric_evidence": false,
+    "has_numeric_evidence": true,
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "تابناک",
+    "title": "تصاویر درگیری در فرودگاه بانکوک پس از لغو پرواز هما",
+    "link": "https://tabnak.ir/fa/news/4210323/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D8%A8%D8%A7%D9%86%DA%A9%D9%88%DA%A9-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%84%D8%BA%D9%88-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D9%87%D9%85%D8%A7",
+    "summary": "پرواز هما یک بار دیگر طی هفته های اخیر در فرودگاه بانکوک تایلند لغو شده که این بار به درگیری بسیار شدید بین مسافران ایرانی و استیشن مربوط به هما انجامیده است. ظاهراً مسافران روش جایگزین شان استفاده از پرواز ترکیش ایرلاینز است که از بانکوک به استانبول و سپس از استانبول به تهران بلیت 1700 دلاری پیش روی آنها قرار داده است. این در حالی است که این مسیر با ماهان 180 میلیون تومان بوده است. چهار ویدیو از این درگیری و توضیح یکی از مسافران را می بینید و می شنوید.",
+    "published": "Thu, 24 Dec 2026 20:55:00 +0000",
+    "collected_at": "2026-12-25T04:01:15.486105+03:30",
+    "filter_market_score": 5,
+    "market_score": 10,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "داده"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 5,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "خودرو در ایران چند برابر افغانستان قیمت دارد؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316601-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%DA%86%D9%86%D8%AF-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D8%A7%D8%B1%D8%AF",
+    "summary": "بررسی آگهی های فروش ۱۰ مدل خودرو در بازار ایران و افغانستان نشان می دهد که قیمت دلاری خودروهای مورد بررسی در ایران، بین ۲٫۶ تا ۶٫۹ برابر نمونه های مشابه در افغانستان است.",
+    "published": "Thu, 24 Dec 2026 23:45:00 +0000",
+    "collected_at": "2026-12-25T04:01:08.460327+03:30",
+    "filter_market_score": 5,
+    "market_score": 10,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 5,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
@@ -7058,6 +7054,52 @@
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "تابناک",
+    "title": "پدیده عجیب در سیلیکون ولی؛ چرا غول های هوش مصنوعی به فالگیر و ستاره شناس پناه برده اند؟",
+    "link": "https://tabnak.ir/fa/news/4210310/%D9%BE%D8%AF%DB%8C%D8%AF%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AF%D8%B1-%D8%B3%DB%8C%D9%84%DB%8C%DA%A9%D9%88%D9%86%D9%88%D9%84%DB%8C-%DA%86%D8%B1%D8%A7-%D8%BA%D9%88%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D9%87-%D9%81%D8%A7%D9%84%DA%AF%DB%8C%D8%B1-%D9%88-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87%D8%B4%D9%86%D8%A7%D8%B3-%D9%BE%D9%86%D8%A7%D9%87-%D8%A8%D8%B1%D8%AF%D9%87%D8%A7%D9%86%D8%AF",
+    "summary": "در سیلیکون ولی، جایی که مهندسان برای ساخت ماشین هایی تلاش می کنند که بتوانند مانند انسان فکر کنند، سرمایه گذاران میلیاردها دلار روی آینده ای شرط می بندند که هنوز کسی نمی داند دقیقاً چه شکلی خواهد بود و مدیران شرکت های هوش مصنوعی درباره احتمال پایان تمدن بشری هشدار می دهند، اتفاق عجیبی در حال رخ دادن است: بعضی از همین آدم ها برای تصمیم گیری های کاری به سراغ جادوگران، فالگیرها، ستاره شناسان و مشاوران امور ماورایی رفته اند!",
+    "published": "Thu, 24 Dec 2026 19:17:31 +0000",
+    "collected_at": "2026-12-25T04:01:15.486215+03:30",
+    "filter_market_score": 7,
+    "market_score": 9,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "تصمیم"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
