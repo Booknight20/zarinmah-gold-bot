@@ -1,9 +1,9 @@
 {
-  "gold18": 24931400,
-  "dollar": 289890,
-  "coin": 251620000,
-  "half": 130530000,
-  "quarter": 72270000,
+  "gold18": 24658600,
+  "dollar": 286200,
+  "coin": 248730000,
+  "half": 129740000,
+  "quarter": 70870000,
   "_sources": {
     "gold18": "tgju",
     "dollar": "tgju",
@@ -11,14 +11,14 @@
     "half": "tgju",
     "quarter": "tgju"
   },
-  "_saved_at": "2026-12-24T19:11:29.283818+03:30",
-  "_daily_date": "2026-12-24",
+  "_saved_at": "2026-12-26T19:50:42.256461+03:30",
+  "_daily_date": "2026-12-26",
   "_daily_prices": {
-    "gold18": 25046600,
-    "coin": 252065000,
-    "half": 131000000,
-    "quarter": 72060000,
-    "dollar": 289750
+    "gold18": 24931400,
+    "coin": 251620000,
+    "half": 130530000,
+    "quarter": 72270000,
+    "dollar": 289890
   },
   "_daily_sources": {
     "gold18": "tgju",
