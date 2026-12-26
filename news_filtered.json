@@ -761,57 +761,6 @@
     "filter_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت طلا امروز اول دی ۱۴۰۵ در زمان بسته شدن بازار/ مثقال طلا به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید + جدول",
-    "link": "https://www.khabaronline.ir/news/2318051/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%D8%AB%D9%82%D8%A7%D9%84-%D8%B7%D9%84%D8%A7",
-    "summary": "قیمت طلا در بازار تهران اول دی ۱۴۰۵ اعلام شد و هر گرم طلای ۱۸عیار ۲۴ میلیون و ۹۸۵ هزار تومان قیمت خورد. هر مثقال طلا هم به قیمت ۱۰۸ میلیون و ۲۳۰ هزار تومان رسید.",
-    "published": "Tue, 22 Dec 2026 19:00:00 GMT",
-    "collected_at": "2026-12-23T00:30:25.148473+03:30",
-    "filter_market_score": 28,
-    "market_score": 28,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "گرم طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "گرم طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا",
-        "مثقال طلا",
-        "گرم طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "ایسنا",
     "title": "طلا با افزایش قیمت به تعطیلات کریسمس رفت",
     "link": "https://www.isna.ir/news/1405100401363/%D8%B7%D9%84%D8%A7-%D8%A8%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A8%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%B1%D9%81%D8%AA",
@@ -864,6 +813,59 @@
       "نرخ",
       "معاملات",
       "روند"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
+    "source": "مشرق",
+    "title": "سومین صندوق ارزی با هدف جذب دلارهای خانگی از راه رسید",
+    "link": "https://www.mashreghnews.ir/news/1861880/%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%87%D8%AF%D9%81-%D8%AC%D8%B0%D8%A8-%D8%AF%D9%84%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AE%D8%A7%D9%86%DA%AF%DB%8C-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%B1%D8%B3%DB%8C%D8%AF",
+    "summary": "سومین صندوق ارزی بازار سرمایه با بازدهی پیش بینی شده ۵ درصدی و تسویه دلاری راه اندازی می شود.",
+    "published": "Sat, 26 Dec 2026 14:10:00 GMT",
+    "collected_at": "2026-12-26T20:16:57.480320+03:30",
+    "filter_market_score": 26,
+    "market_score": 26,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ],
+      "stock": [
+        "بازار سرمایه"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ],
+      "stock": [
+        "بازار سرمایه"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ],
+      "stock": [
+        "بازار سرمایه"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "هدف",
+      "پیش‌بینی",
+      "پیش بینی",
+      "بازدهی"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -1064,52 +1066,6 @@
   },
   {
     "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت دلار، یورو و انواع ارزها امروز اول دی ۱۴۰۵ در زمان بسته شدن بازار/ دلار ۲۸۹ هزار و ۵۰۰ تومان فروش رفت + جدول",
-    "link": "https://www.khabaronline.ir/news/2318054/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87",
-    "summary": "قیمت دلار، یورو و سایر ارزها اول دی ماه ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۹ هزار و ۵۰۰ تومان قیمت خورد. یورو نیز به قیمت ۳۱۰ هزار و ۷۰۰ تومان فروخته شد.",
-    "published": "Tue, 22 Dec 2026 18:30:00 GMT",
-    "collected_at": "2026-12-23T00:30:25.148487+03:30",
-    "filter_market_score": 26,
-    "market_score": 26,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
     "title": "کوچ سرمایه ها از طلا و دلار به مسکن / پیش بینی تازه از بازار ملک تا پایان سال ۱۴۰۵",
     "link": "https://www.khabaronline.ir/news/2318672/%DA%A9%D9%88%DA%86-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7-%D9%88-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%D9%85%D8%B3%DA%A9%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%AA%D8%A7%D8%B2%D9%87-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
     "summary": "با کاهش جذابیت طلا و ارز، سرمایه ها بار دیگر به سمت بازار مسکن حرکت کرده اند؛ بازاری که به گفته یک کارشناس، تا پایان سال با کاهش قیمت روبه رو نخواهد شد.",
@@ -1208,58 +1164,6 @@
       "افت",
       "نرخ",
       "معامله"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "بیت کوین در محدوده ۴۵ هزار دلار متوقف شد / افت سهام تراشه سازان آسیایی بازار رمزارزها را تحت فشار قرار داد",
-    "link": "https://www.khabaronline.ir/news/2317873/%D8%A8%DB%8C%D8%AA-%DA%A9%D9%88%DB%8C%D9%86-%D8%AF%D8%B1-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%D9%87-%DB%B4%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D9%81-%D8%B4%D8%AF-%D8%A7%D9%81%D8%AA-%D8%B3%D9%87%D8%A7%D9%85-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B3%D8%A7%D8%B2%D8%A7%D9%86",
-    "summary": "بیت کوین در محدوده ۴۵ هزار و ۵۰۰ دلار متوقف شد؛ هم زمان با افت سهام تراشه سازان آسیایی و کاهش نقدینگی، بازار رمزارزها در انتظار محرک تازه ماند.",
-    "published": "Tue, 22 Dec 2026 20:00:00 GMT",
-    "collected_at": "2026-12-23T00:30:25.148428+03:30",
-    "filter_market_score": 24,
-    "market_score": 24,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام"
-      ]
-    },
-    "driver_matches": [
-      "نقدینگی"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افت",
-      "کاهش"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -1545,50 +1449,6 @@
       "معامله",
       "معاملات",
       "تغییر"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "کارشناس اقتصادی: عمده درخواست های بیمه بیکاری تا بهار، ناشی از شوک نرخ ارز بود نه آثار جنگ/۶۰۰ هزار شاغل صنعتی بیکار شدند و واردات خودرو رکورد زد",
-    "link": "https://www.khabaronline.ir/news/2317947/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%B9%D9%85%D8%AF%D9%87-%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A8%DB%8C%D9%85%D9%87-%D8%A8%DB%8C%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AA%D8%A7-%D8%A8%D9%87%D8%A7%D8%B1-%D9%86%D8%A7%D8%B4%DB%8C-%D8%A7%D8%B2",
-    "summary": "یک کارشناس اقتصاد صنعتی با اشاره به تشدید رکود تولید می گوید طی یک سال حدود ۶۰۰ هزار نفر از اشتغال صنعتی خارج شده اند؛ هم زمان واردات خودرو به رکورد تاریخی رسیده است.",
-    "published": "Tue, 22 Dec 2026 17:00:00 GMT",
-    "collected_at": "2026-12-23T00:30:25.148545+03:30",
-    "filter_market_score": 21,
-    "market_score": 21,
-    "market_matches": {
-      "currency": [
-        "ارز",
-        "نرخ ارز"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز",
-        "نرخ ارز"
-      ]
-    },
-    "summary_market_matches": {},
-    "full_text_market_matches": {
-      "currency": [
-        "ارز",
-        "نرخ ارز"
-      ]
-    },
-    "driver_matches": [
-      "رکود",
-      "واردات"
-    ],
-    "major_event_matches": [
-      "جنگ"
-    ],
-    "signal_matches": [
-      "رکورد",
-      "نرخ",
-      "واردات",
-      "تولید"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -2002,6 +1862,48 @@
       "رشد",
       "صعود",
       "روند"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "صنعت برق می تواند به یکی از صنایع پیشتاز بورس تبدیل شود؟ +فیلم",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316908-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A8%D8%B1%D9%82-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%A8%D9%87-%DB%8C%DA%A9%DB%8C-%D8%A7%D8%B2-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%BE%DB%8C%D8%B4%D8%AA%D8%A7%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%B4%D9%88%D8%AF-%D9%81%DB%8C%D9%84%D9%85",
+    "summary": "با عبور ارزش معاملات برق در بورس انرژی از مرز ۱۰۰ همت و فاصله گرفتن تدریجی از قیمت گذاری دستوری، صنعت نیروگاهی در کانون توجه سرمایه گذاران قرار گرفته است.",
+    "published": "Sat, 26 Dec 2026 15:46:10 +0000",
+    "collected_at": "2026-12-26T20:16:28.534366+03:30",
+    "filter_market_score": 16,
+    "market_score": 16,
+    "market_matches": {
+      "stock": [
+        "بورس",
+        "ارزش معاملات"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس",
+        "ارزش معاملات"
+      ]
+    },
+    "full_text_market_matches": {
+      "stock": [
+        "بورس",
+        "ارزش معاملات"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "معاملات",
+      "ارزش معاملات"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -2505,6 +2407,45 @@
     "filter_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "یونسکو ۲۷۰ هزار دلار برای حمایت از آسیب دیدگان جنگ در ایران اختصاص داد",
+    "link": "https://www.isna.ir/news/1405100502427/%DB%8C%D9%88%D9%86%D8%B3%DA%A9%D9%88-%DB%B2%DB%B7%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5",
+    "summary": "دبیرکل کمیسیون ملی یونسکو در ایران، از اختصاص ۲۷۰ هزار دلار اعتبار از سوی یونسکو برای اجرای برنامه های حفاظت اضطراری از میراث فرهنگی، ارتقای ایمنی موزه ها و حمایت روانی ـ اجتماعی از آسیب دیدگان جنگ خبر داد و جزئیات طرح ها و نحوه تخصیص این اعتبارات را تشریح کرد.",
+    "published": "Sat, 26 Dec 2026 16:42:08 GMT",
+    "collected_at": "2026-12-26T20:16:12.051692+03:30",
+    "filter_market_score": 13,
+    "market_score": 13,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [
+      "جنگ"
+    ],
+    "signal_matches": [
+      "حمایت"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "تابناک",
     "title": "تصاویر برجی که سازنده پلاسکو در اسرائیل ساخت",
     "link": "https://tabnak.ir/fa/news/4210333/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%A8%D8%B1%D8%AC%DB%8C-%DA%A9%D9%87-%D8%B3%D8%A7%D8%B2%D9%86%D8%AF%D9%87-%D9%BE%D9%84%D8%A7%D8%B3%DA%A9%D9%88-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA",
@@ -2583,45 +2524,6 @@
       "کاهش",
       "قیمت",
       "افزایش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "انتقاد یک کارشناس اقتصادی از تناقض سیاست های ارزی / برای غذای حیوان و زین اسب ارز داریم، برای کالای اساسی نه!",
-    "link": "https://www.khabaronline.ir/news/2317931/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%DB%8C%DA%A9-%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%AA%D9%86%D8%A7%D9%82%D8%B6-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%BA%D8%B0%D8%A7%DB%8C",
-    "summary": "یک کارشناس اقتصادی با انتقاد از تغییرات مکرر سیاست های ارزی و وارداتی کشور گفت: در شرایط محدودیت منابع ارزی، در حالیکه برای واردات کالای اساسی و دارو با مشکل تامین ارز مواجه هستیم، بازار از کالاهای خارجی و وارداتی غیرضروری از خودروی لوکس گرفته تا غذای حیوان و زین اسب پرُ شده است.",
-    "published": "Tue, 22 Dec 2026 17:30:00 GMT",
-    "collected_at": "2026-12-23T00:30:25.148528+03:30",
-    "filter_market_score": 13,
-    "market_score": 13,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "driver_matches": [
-      "واردات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "واردات"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -3402,42 +3304,6 @@
     "filter_applied": true
   },
   {
-    "source": "ایسنا",
-    "title": "تلاش آمریکا برای افزایش ۴۰ هزار بشکه ای ظرفیت تولید سوخت",
-    "link": "https://www.isna.ir/news/1405100100411/%D8%AA%D9%84%D8%A7%D8%B4-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B4%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%A8%D8%B4%DA%A9%D9%87-%D8%A7%DB%8C-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%B3%D9%88%D8%AE%D8%AA",
-    "summary": "دولت ترامپ در مواجهه با اختلالات در زنجیره تامین پس از تجاوز به ایران، در نظر دارد میلیون ها دلار از بودجه فدرال را به هفت پالایشگاه در ایالات متحده اختصاص دهد تا ظرفیت تولید سوخت را به میزان ۴۰ هزار بشکه در روز افزایش دهد.",
-    "published": "Tue, 22 Dec 2026 22:00:00 GMT",
-    "collected_at": "2026-12-23T04:27:52.291762+03:30",
-    "filter_market_score": 8,
-    "market_score": 8,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "driver_matches": [
-      "بودجه"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "تولید"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "تابناک",
     "title": "پدیده عجیب در سیلیکون ولی؛ چرا غول های هوش مصنوعی به فالگیر و ستاره شناس پناه برده اند؟",
     "link": "https://tabnak.ir/fa/news/4210310/%D9%BE%D8%AF%DB%8C%D8%AF%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AF%D8%B1-%D8%B3%DB%8C%D9%84%DB%8C%DA%A9%D9%88%D9%86%D9%88%D9%84%DB%8C-%DA%86%D8%B1%D8%A7-%D8%BA%D9%88%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D9%87-%D9%81%D8%A7%D9%84%DA%AF%DB%8C%D8%B1-%D9%88-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87%D8%B4%D9%86%D8%A7%D8%B3-%D9%BE%D9%86%D8%A7%D9%87-%D8%A8%D8%B1%D8%AF%D9%87%D8%A7%D9%86%D8%AF",
@@ -3954,27 +3820,27 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "حکم سنگین فیفا علیه باشگاه ترکیه ای",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316321-%D8%AD%DA%A9%D9%85-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D9%81%DB%8C%D9%81%D8%A7-%D8%B9%D9%84%DB%8C%D9%87-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A7%DB%8C",
-    "summary": "فیفا باشگاه کایسری اسپور ترکیه را محکوم کرد تا به مجید حسینی، مدافع ایرانی، ۴۱۲ هزار و ۵۰۰ یورو بابت مطالبات قراردادی پرداخت کند.",
-    "published": "Tue, 22 Dec 2026 17:54:55 +0000",
-    "collected_at": "2026-12-23T00:30:15.043284+03:30",
-    "filter_market_score": 4,
-    "market_score": 4,
+    "title": "گران تر شدن کالا نسبت به خدمات چه معنایی دارد؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4316925-%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1-%D8%B4%D8%AF%D9%86-%DA%A9%D8%A7%D9%84%D8%A7-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%DA%86%D9%87-%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF",
+    "summary": "دنیای اقتصاد: چرا کالاها سریع تر از خدمات گران می شوند؟ نقش دلار در این گرانی چیست؟",
+    "published": "Sat, 26 Dec 2026 16:13:50 +0000",
+    "collected_at": "2026-12-26T20:16:28.534325+03:30",
+    "filter_market_score": 3,
+    "market_score": 3,
     "market_matches": {
       "currency": [
-        "یورو"
+        "دلار"
       ]
     },
     "title_market_matches": {},
     "summary_market_matches": {
       "currency": [
-        "یورو"
+        "دلار"
       ]
     },
     "full_text_market_matches": {
       "currency": [
-        "یورو"
+        "دلار"
       ]
     },
     "driver_matches": [],
