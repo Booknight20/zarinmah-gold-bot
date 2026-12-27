@@ -66710,5 +66710,101 @@
     "group_message_id": 5083,
     "fully_published": true,
     "last_checked_at": "2026-12-26T20:41:47.902896+00:00"
+  },
+  "035770db7346f46fd87b5614fb822d3607147b2b2cadafed1784dc15c2a9e5ce": {
+    "title": "طلای آبشده بدون شناسنامه نخرید/راهکاری برای بازگشت مردم به بازار مصنوعات طلا",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405100502465/%D8%B7%D9%84%D8%A7%DB%8C-%D8%A2%D8%A8%D8%B4%D8%AF%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%D8%B4%D9%86%D8%A7%D8%B3%D9%86%D8%A7%D9%85%D9%87-%D9%86%D8%AE%D8%B1%DB%8C%D8%AF-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+    "telegram_message_ids": [
+      5322
+    ],
+    "eitaa_message_ids": [
+      189390410
+    ],
+    "group_message_ids": [
+      5086
+    ],
+    "content_hash": "a7a3af97704114825c7cb7ff6c60e33558bdf5e39cfe038e0b35c40432d1ea02",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-27T00:17:25.016480+00:00",
+    "telegram_message_id": 5322,
+    "eitaa_last_sent_at": "2026-12-27T00:17:26.573976+00:00",
+    "eitaa_message_id": 189390410,
+    "group_last_sent_at": "2026-12-27T00:17:28.292307+00:00",
+    "group_message_id": 5086,
+    "fully_published": true,
+    "last_checked_at": "2026-12-27T00:17:28.349163+00:00"
+  },
+  "e168e1ae6e5ee172c6beb53390272481dc9c15e8c16a8921e8fba4b5f2b55d19": {
+    "title": "دیون سوریه به ایران؛ از الزام به پرداخت تا مسئولیت جبران خسارت ناشی از تأخیر",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405100602539/%D8%AF%DB%8C%D9%88%D9%86-%D8%B3%D9%88%D8%B1%DB%8C%D9%87-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%84%D8%B2%D8%A7%D9%85-%D8%A8%D9%87-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AA%D8%A7-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D8%AC%D8%A8%D8%B1%D8%A7%D9%86-%D8%AE%D8%B3%D8%A7%D8%B1%D8%AA",
+    "telegram_message_ids": [
+      5323
+    ],
+    "eitaa_message_ids": [
+      189390412
+    ],
+    "group_message_ids": [
+      5087
+    ],
+    "content_hash": "7b59a1f131f77e11b0e3c24dc3765038e2d830cbc0816309a915c1c300cf6a46",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-27T00:17:30.086429+00:00",
+    "telegram_message_id": 5323,
+    "eitaa_last_sent_at": "2026-12-27T00:17:31.411000+00:00",
+    "eitaa_message_id": 189390412,
+    "group_last_sent_at": "2026-12-27T00:17:33.083781+00:00",
+    "group_message_id": 5087,
+    "fully_published": true,
+    "last_checked_at": "2026-12-27T00:17:33.141530+00:00"
+  },
+  "f9a14cd077729b15f1446908db039c64b564fbac4eb1e0378844a0bb13c497bc": {
+    "title": "هزینه عجیب جنگ ایران برای صنعت هوایی: ۱۲۰ میلیارد دلار!",
+    "source": "مشرق",
+    "link": "https://www.mashreghnews.ir/news/1861718/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AC%D9%86%DA%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%DB%B1%DB%B2%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1",
+    "telegram_message_ids": [
+      5324
+    ],
+    "eitaa_message_ids": [
+      189390413
+    ],
+    "group_message_ids": [
+      5088
+    ],
+    "content_hash": "8407abd18983509fd3ce89d7e9d49411615cc602db3da8420cf248aa32b0fbf9",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-27T00:17:34.879818+00:00",
+    "telegram_message_id": 5324,
+    "eitaa_last_sent_at": "2026-12-27T00:17:36.057632+00:00",
+    "eitaa_message_id": 189390413,
+    "group_last_sent_at": "2026-12-27T00:17:37.736754+00:00",
+    "group_message_id": 5088,
+    "fully_published": true,
+    "last_checked_at": "2026-12-27T00:17:37.794443+00:00"
+  },
+  "9ac7793c6076edfb6cd8449e19810bc0c3d694588c9f2cc01bbc9f061203db8c": {
+    "title": "فایننشال تایمز: بحران انرژی ۶۸۰ میلیارد دلار خرج روی دست کشورها گذاشت",
+    "source": "مشرق",
+    "link": "https://www.mashreghnews.ir/news/1861756/%D9%81%D8%A7%DB%8C%D9%86%D9%86%D8%B4%D8%A7%D9%84-%D8%AA%D8%A7%DB%8C%D9%85%D8%B2-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%DB%B6%DB%B8%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AE%D8%B1%D8%AC-%D8%B1%D9%88%DB%8C-%D8%AF%D8%B3%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7",
+    "telegram_message_ids": [
+      5325
+    ],
+    "eitaa_message_ids": [
+      189390414
+    ],
+    "group_message_ids": [
+      5089
+    ],
+    "content_hash": "4441f226d12fe612ff21b3bf380e9c74b97669ca2e018c58d46d0db21359489f",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-27T00:17:39.543331+00:00",
+    "telegram_message_id": 5325,
+    "eitaa_last_sent_at": "2026-12-27T00:17:40.856846+00:00",
+    "eitaa_message_id": 189390414,
+    "group_last_sent_at": "2026-12-27T00:17:42.539262+00:00",
+    "group_message_id": 5089,
+    "fully_published": true,
+    "last_checked_at": "2026-12-27T00:17:42.600023+00:00"
   }
 }

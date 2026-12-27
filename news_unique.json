@@ -1943,71 +1943,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "نرخ تسعیر ارز در بودجه سال آینده 28500 تومان تعیین شد+ جزئیات",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316421-%D9%86%D8%B1%D8%AE-%D8%AA%D8%B3%D8%B9%DB%8C%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%AF%D8%B1-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%B4%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA",
-    "summary": "نرخ تسعیر ارز حاصل از صادرات نفت و میعانات گازی در محاسبات درآمدی لایحه بودجه 1406 معادل 28 هزار و 500 تومان در نظر گرفته شده است.",
-    "published": "Wed, 23 Dec 2026 13:54:52 +0000",
-    "collected_at": "2026-12-23T18:05:47.340996+03:30",
-    "filter_market_score": 20,
-    "market_score": 25,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "نفت",
-      "صادرات نفت",
-      "بودجه",
-      "صادرات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "صادرات نفت"
-    ],
-    "medium_impact_matches": [
-      "بودجه",
-      "صادرات"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "قیمت طلا امروز پنجشنبه ۳ دی ۱۴۰۵/ افزایش قیمت طلا",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316497-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
     "summary": "قیمت طلا امروز با افزایش 2 دلاری نسبت به روز گذشته، 3,616 (سه هزار و ششصد و شانزده) دلار نرخ گذاری شد.",
@@ -2194,6 +2129,65 @@
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "ایسنا",
+    "title": "طلای آبشده بدون شناسنامه نخرید/راهکاری برای بازگشت مردم به بازار مصنوعات طلا",
+    "link": "https://www.isna.ir/news/1405100502465/%D8%B7%D9%84%D8%A7%DB%8C-%D8%A2%D8%A8%D8%B4%D8%AF%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%D8%B4%D9%86%D8%A7%D8%B3%D9%86%D8%A7%D9%85%D9%87-%D9%86%D8%AE%D8%B1%DB%8C%D8%AF-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+    "summary": "دبیر اتحادیه طلا و جواهر تهران با هشدار نسبت به خرید و فروش طلای آب شده بدون شناسنامه و مشخصات فنی معتبر، از مخاطرات این معاملات برای سرمایه مردم گفت و در عین حال، پیشنهاد داد: با تولید رسمی و ضابطه مند مصنوعات طلا با عیارهای پایین تر، ضمن کاهش هزینه خرید، زمینه بازگشت اقشار مختلف جامعه به بازار مصنوعات طلا فراهم شود.",
+    "published": "Sat, 26 Dec 2026 23:44:00 GMT",
+    "collected_at": "2026-12-27T03:46:47.403073+03:30",
+    "filter_market_score": 23,
+    "market_score": 24,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "آبشده",
+        "طلای آبشده"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "آبشده",
+        "طلای آبشده"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "کاهش",
+      "معاملات"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا",
+      "آبشده",
+      "طلای آبشده"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true,
@@ -2754,6 +2748,65 @@
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "مشرق",
+    "title": "هزینه عجیب جنگ ایران برای صنعت هوایی: ۱۲۰ میلیارد دلار!",
+    "link": "https://www.mashreghnews.ir/news/1861718/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AC%D9%86%DA%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%DB%B1%DB%B2%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1",
+    "summary": "به گزارش فایننشال تایمز، هزینه سالانه سوخت صنعت هوایی در پی حمله علیه ایران، به ۱۲۰ میلیارد دلار افزایش یافته است.",
+    "published": "Sun, 27 Dec 2026 00:00:00 GMT",
+    "collected_at": "2026-12-27T03:47:10.889887+03:30",
+    "filter_market_score": 14,
+    "market_score": 22,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [
+      "جنگ"
+    ],
+    "signal_matches": [
+      "افزایش",
+      "گزارش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "جنگ"
+    ],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -4128,6 +4181,56 @@
     "duplicate_count": 1
   },
   {
+    "source": "مشرق",
+    "title": "فایننشال تایمز: بحران انرژی ۶۸۰ میلیارد دلار خرج روی دست کشورها گذاشت",
+    "link": "https://www.mashreghnews.ir/news/1861756/%D9%81%D8%A7%DB%8C%D9%86%D9%86%D8%B4%D8%A7%D9%84-%D8%AA%D8%A7%DB%8C%D9%85%D8%B2-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%DB%B6%DB%B8%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AE%D8%B1%D8%AC-%D8%B1%D9%88%DB%8C-%D8%AF%D8%B3%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7",
+    "summary": "روزنامه فایننشال تایمز اعلام کرد بحران انرژی در سال ۲۰۲۶، ۶۸۰ میلیارد دلار هزینه اضافی به کشورهای واردکننده جهان تحمیل کرده است.",
+    "published": "Sat, 26 Dec 2026 23:00:00 GMT",
+    "collected_at": "2026-12-27T03:47:10.889923+03:30",
+    "filter_market_score": 11,
+    "market_score": 16,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
     "source": "ایسنا",
     "title": "نخست وزیر اوکراین: بیش از ۱.۴ میلیارد دلار از بانک جهانی دریافت کردیم",
     "link": "https://www.isna.ir/news/1405100401716/%D9%86%D8%AE%D8%B3%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B1-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B2-%D8%A8%D8%A7%D9%86%DA%A9-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA",
@@ -4695,55 +4798,6 @@
   },
   {
     "source": "مشرق",
-    "title": "افزایش بدهی های آمریکا سرعت گرفت؛ هر ساعت ۲۹۰ میلیون دلار!",
-    "link": "https://www.mashreghnews.ir/news/1861220/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D8%AF%D9%87%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B3%D8%B1%D8%B9%D8%AA-%DA%AF%D8%B1%D9%81%D8%AA-%D9%87%D8%B1-%D8%B3%D8%A7%D8%B9%D8%AA-%DB%B2%DB%B9%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1",
-    "summary": "آمارهای وزارت خزانه داری آمریکا از افزایش سریع بدهی های این کشور در هر ساعت حکایت دارد.",
-    "published": "Wed, 23 Dec 2026 05:00:00 GMT",
-    "collected_at": "2026-12-23T10:18:20.510727+03:30",
-    "filter_market_score": 7,
-    "market_score": 14,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {},
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "آمار"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "مشرق",
     "title": "تلاش دوباره نیسان برای نجات",
     "link": "https://www.mashreghnews.ir/news/1861477/%D8%AA%D9%84%D8%A7%D8%B4-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%AC%D8%A7%D8%AA",
     "summary": "سهام نیسان موتور پس از انتشار گزارش هایی مبنی بر ازسرگیری مذاکرات این خودروساز بحران زده برای ادغام با هوندا موتور و تلاش برای دستیابی به توافقی با تویوتا در زمینه تامین موتور، بیشترین جهش خود در بیش از یک سال گذشته را تجربه کرد.",
@@ -4915,6 +4969,54 @@
     "filter_applied": true,
     "priority": "medium",
     "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "ایسنا",
+    "title": "دیون سوریه به ایران؛ از الزام به پرداخت تا مسئولیت جبران خسارت ناشی از تأخیر",
+    "link": "https://www.isna.ir/news/1405100602539/%D8%AF%DB%8C%D9%88%D9%86-%D8%B3%D9%88%D8%B1%DB%8C%D9%87-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%84%D8%B2%D8%A7%D9%85-%D8%A8%D9%87-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AA%D8%A7-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D8%AC%D8%A8%D8%B1%D8%A7%D9%86-%D8%AE%D8%B3%D8%A7%D8%B1%D8%AA",
+    "summary": "در حالی که گزارش سال ۲۰۲۵ بانک جهانی، بدهی های معوق سوریه به ایران را حدود ۱۷ میلیارد دلار اعلام کرده، دو حقوقدان در سرمقاله ای، ضمن تبیین مبانی حقوقی استمرار این تعهدات، از پیشنهاد توسعه قلمرو مطالبات ایران از اصل دیون به مطالبه خسارات ناشی از تأخیر در پرداخت و انکار ناموجه خبر می دهند و بر ضرورت آمادگی حقوقی همه جانبه کشور در برابر دعاوی احتمالی سوریه تأکید می کنند.",
+    "published": "Sat, 26 Dec 2026 22:04:10 GMT",
+    "collected_at": "2026-12-27T03:46:47.403155+03:30",
+    "filter_market_score": 5,
+    "market_score": 10,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "گزارش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 5,
     "gold_matches": [],
     "currency_matches": [
       "دلار"
