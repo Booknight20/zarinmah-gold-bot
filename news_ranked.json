@@ -338,6 +338,86 @@
     "ranking_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "اختصاص ۴۴.۵ همت از مازاد نرخ ارز به منابع یارانه ها",
+    "link": "https://www.isna.ir/news/1405100603161/%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%DB%B4%DB%B4-%DB%B5-%D9%87%D9%85%D8%AA-%D8%A7%D8%B2-%D9%85%D8%A7%D8%B2%D8%A7%D8%AF-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
+    "summary": "در جدول تغییرات منابع لایحه بودجه سال ۱۴۰۶ کل کشور، در بخش «سایر منابع هدفمندسازی یارانه ها» با عنوان «منابع حاصل از مازاد ۲۸ هزار و ۵۰۰ تومان نرخ ارز از سهم دولت از صادرات نفت خام، میعانات گازی و خالص صادرات گاز و منابع ریالی حاصل از خطوط اعتباری (تسعیر به نرخ روز مرکز مبادله طلا و ارز)» به میزان ۴۴.۵ همت تعیین شده است.",
+    "published": "Sun, 27 Dec 2026 13:27:49 GMT",
+    "collected_at": "2026-12-27T17:17:59.761362+03:30",
+    "filter_market_score": 36,
+    "market_score": 39,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "نرخ ارز",
+        "ارز",
+        "مرکز مبادله"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "نرخ ارز",
+        "ارز"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "نرخ ارز",
+        "ارز",
+        "مرکز مبادله"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "نفت",
+      "صادرات نفت",
+      "بودجه",
+      "صادرات"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "نرخ"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [
+      "نرخ ارز",
+      "ارز",
+      "مرکز مبادله"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "صادرات نفت"
+    ],
+    "medium_impact_matches": [
+      "بودجه",
+      "صادرات"
+    ],
+    "has_numeric_evidence": true,
+    "market_count": 2,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "عامل اقتصادی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "طلا با افزایش قیمت به پیشواز کریسمس رفت؛ اونس طلا ۳۶۵۳ دلار شد/ قیمت جدید طلای جهانی امروز ۳ دی ۱۴۰۵",
     "link": "https://www.khabaronline.ir/news/2318427/%D8%B7%D9%84%D8%A7-%D8%A8%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%A8%D9%87-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7%D8%B2-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%B1%D9%81%D8%AA-%D8%A7%D9%88%D9%86%D8%B3-%D8%B7%D9%84%D8%A7-%DB%B3%DB%B6%DB%B5%DB%B3-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B4%D8%AF",
@@ -1023,69 +1103,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "پیش بینی قیمت طلا در زمستان ۱۴۰۵ / طلای ۱۸ عیار در آستانه ورود به کانال ۲۸ میلیون تومان؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316436-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86",
-    "summary": "طلای ۱۸ عیار زمستان ۱۴۰۵ را با نرخ ۲۴ میلیون و ۹۲۹ هزار تومان آغاز کرده و سه محرک اصلی می توانند قیمت آن را تا کانال ۲۸ میلیون تومان بالا ببرند.",
-    "published": "Wed, 23 Dec 2026 16:22:17 +0000",
-    "collected_at": "2026-12-23T23:40:25.123807+03:30",
-    "filter_market_score": 28,
-    "market_score": 32,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "پیش‌بینی",
-      "پیش بینی",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "قیمت طلا و سکه امروز پنجشنبه ۳ دی ۱۴۰۵ /کاهش قیمت طلا و سکه",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316495-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
     "summary": "طلای 18 عیار افت کرد و قیمت سکه امامی امروز با کاهش، در نرخ 251 میلیون و 700 هزار تومان در معامله بود.",
@@ -1331,6 +1348,68 @@
       "ربع سکه",
       "طلا",
       "سکه امامی"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "برای سرمایه گذاری سکه بخریم، طلای دست دوم یا شمش طلای ۲۴ عیار؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4317097-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B3%DA%A9%D9%87-%D8%A8%D8%AE%D8%B1%DB%8C%D9%85-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%AF%D9%88%D9%85-%DB%8C%D8%A7-%D8%B4%D9%85%D8%B4-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1",
+    "summary": "سکه بانکی، طلای آب شده، طلای دست دوم یا شمش طلا؟ هرکدام چه مزایا و معایبی دارند و تفاوت آن ها هنگام فروش چقدر اهمیت پیدا می کند؟ در این گزارش هزینه خرید، اصالت، نقدشوندگی و ریسک های هر چهار گزینه را بررسی می کنیم.",
+    "published": "Sun, 27 Dec 2026 11:38:00 +0000",
+    "collected_at": "2026-12-27T17:18:15.302376+03:30",
+    "filter_market_score": 21,
+    "market_score": 31,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "سکه",
+        "طلای ۲۴ عیار",
+        "طلای 24 عیار"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "سکه",
+        "طلای ۲۴ عیار",
+        "طلای 24 عیار"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا",
+        "سکه"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "گزارش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا",
+      "سکه",
+      "طلای ۲۴ عیار",
+      "طلای 24 عیار"
     ],
     "currency_matches": [],
     "stock_matches": [],
@@ -1676,6 +1755,66 @@
   },
   {
     "source": "دنیای اقتصاد",
+    "title": "قیمت دلار، یورو و درهم امروز یکشنبه ۶دی ۱۴۰۵/ کاهش قیمت دلار",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317062-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
+    "summary": "قیمت دلار در بازار آزاد امروز با کاهش نسبت به نرخ بسته شدن روز گذشته، 286,400 (دویست و هشتاد و شش هزار و چهارصد) تومان نرخ گذاری شد.",
+    "published": "Sun, 27 Dec 2026 10:55:20 +0000",
+    "collected_at": "2026-12-27T17:18:15.302464+03:30",
+    "filter_market_score": 23,
+    "market_score": 27,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "یورو",
+        "درهم"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "یورو",
+        "درهم"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "کاهش",
+      "قیمت",
+      "نرخ"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار",
+      "یورو",
+      "درهم"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
     "title": "قیمت دلار، یورو و درهم امروز پنجشنبه ۳ دی ۱۴۰۵/ افزایش قیمت دلار",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316520-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
     "summary": "قیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 290,490 (دویست و نود هزار و چهارصد و نود) تومان نرخ گذاری شد.",
@@ -1899,65 +2038,6 @@
     "gold_matches": [
       "سکه",
       "نیم سکه",
-      "سکه امامی"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "پیش بینی قیمت سکه امامی در زمستان ۱۴۰۵ / سکه ۲۷۰ میلیونی می شود؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316437-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%DA%A9%D9%87-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-    "summary": "سکه امامی زمستان را با قیمت ۲۵۲ میلیون تومان آغاز کرده و در صورت عبور از مقاومت ۲۶۰ میلیون تومانی، می تواند به سمت کانال ۲۷۰ میلیون تومان حرکت کند.",
-    "published": "Wed, 23 Dec 2026 17:00:23 +0000",
-    "collected_at": "2026-12-23T23:40:25.123763+03:30",
-    "filter_market_score": 14,
-    "market_score": 26,
-    "market_matches": {
-      "gold": [
-        "سکه",
-        "سکه امامی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "سکه",
-        "سکه امامی"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "سکه",
-        "سکه امامی"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "پیش‌بینی",
-      "پیش بینی",
-      "قیمت",
-      "مقاومت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "سکه",
       "سکه امامی"
     ],
     "currency_matches": [],
@@ -2404,67 +2484,6 @@
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
-    "source": "ایسنا",
-    "title": "ایلان ماسک ۲۰۳ میلیارد دلار به ثروتش افزود",
-    "link": "https://www.isna.ir/news/1405100200820/%D8%A7%DB%8C%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%B3%DA%A9-%DB%B2%DB%B0%DB%B3-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AB%D8%B1%D9%88%D8%AA%D8%B4-%D8%A7%D9%81%D8%B2%D9%88%D8%AF",
-    "summary": "نشریه فوربس اعلام کرد ایلان ماسک در سال ۲۰۲۶، با اولین حضور شرکت هوافضای «اسپیس ایکس» در بازار سهام، ۲۰۳ میلیارد دلار به ثروت خود اضافه کرد که بیش از هر میلیاردر دیگری است.",
-    "published": "Wed, 23 Dec 2026 20:55:00 GMT",
-    "collected_at": "2026-12-24T04:06:18.151609+03:30",
-    "filter_market_score": 20,
-    "market_score": 24,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [
-      "سهام",
-      "بازار سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true
@@ -4576,55 +4595,6 @@
     "ranking_applied": true
   },
   {
-    "source": "ایسنا",
-    "title": "اتیوپی خواستار دریافت غرامت ۲۲.۵ میلیارد دلاری از مصر شد",
-    "link": "https://www.isna.ir/news/1405100300885/%D8%A7%D8%AA%DB%8C%D9%88%D9%BE%DB%8C-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D8%BA%D8%B1%D8%A7%D9%85%D8%AA-%DB%B2%DB%B2-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B5%D8%B1-%D8%B4%D8%AF",
-    "summary": "اتیوپی در تازه ترین دور تنش ها بر سر منابع آب رود نیل، خواستار دریافت ۲۲.۵ میلیارد دلار غرامت از مصر شد.",
-    "published": "Wed, 23 Dec 2026 21:38:07 GMT",
-    "collected_at": "2026-12-24T04:06:18.151563+03:30",
-    "filter_market_score": 10,
-    "market_score": 16,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "اولویت های ۱۵ سال پیش صنایع معدنی",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%85%D8%B9%D8%AF%D9%86-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%85%D8%B9%D8%AF%D9%86%DB%8C-4/4316737-%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%85%D8%B9%D8%AF%D9%86%DB%8C",
@@ -4671,6 +4641,58 @@
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در خلاصه",
+      "عامل اقتصادی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "ابهام در تخصیص ارز واردات آیفون ۱۷ از مناطق آزاد/ چهار پرسش درباره رجیستری و عوارض",
+    "link": "https://www.khabaronline.ir/tiny/news-2319526",
+    "summary": "بررسی هانشان می دهد باوجود ممنوعیت ثبت سفارش آیفون۱۷در سرزمین اصلی، واردات این گوشی ازمسیر مناطق آزادبه مرحله تأیید تخصیص ارزرسید.",
+    "published": "Sun, 27 Dec 2026 13:32:43 +0000",
+    "collected_at": "2026-12-27T17:18:24.296909+03:30",
+    "filter_market_score": 10,
+    "market_score": 15,
+    "market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "واردات"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "ممنوعیت"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "ارز"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [
+      "واردات"
+    ],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
       "عامل اقتصادی",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
@@ -4887,6 +4909,56 @@
     "ranking_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "استاندار: افزایش ۷۴ درصدی مجوزهای سرمایه گذاری خارجی در خراسان جنوبی",
+    "link": "https://www.isna.ir/news/1405100603163/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B7%DB%B4-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D9%85%D8%AC%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C",
+    "summary": "استاندار خراسان جنوبی با اشاره به رشد مجوزها و پروژه های سرمایه گذاری خارجی در استان، از افزایش تعداد مجوزها از ۳۸ مورد به بیش از ۶۶ مورد خبر داد و گفت: مجموع سرمایه گذاری پیش بینی شده در این مجوزها به حدود یک میلیارد و ۸۵۰ میلیون دلار رسیده است.",
+    "published": "Sun, 27 Dec 2026 13:32:55 GMT",
+    "collected_at": "2026-12-27T17:17:59.761343+03:30",
+    "filter_market_score": 8,
+    "market_score": 14,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش",
+      "رشد",
+      "پیش‌بینی",
+      "پیش بینی"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "مشرق",
     "title": "تلاش دوباره نیسان برای نجات",
     "link": "https://www.mashreghnews.ir/news/1861477/%D8%AA%D9%84%D8%A7%D8%B4-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%AC%D8%A7%D8%AA",
@@ -4936,6 +5008,50 @@
     "ranking_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "مدال طلای ایران در اسنوکر تیمی آسیا",
+    "link": "https://www.isna.ir/news/1405100603164/%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B3%D9%86%D9%88%DA%A9%D8%B1-%D8%AA%DB%8C%D9%85%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7",
+    "summary": "تیم اسنوکر ایران در رقابت های ۱۵ توپ تیمی آسیا با شکست تیم هند به عنوان قهرمانی این رقابت ها دست یافت.",
+    "published": "Sun, 27 Dec 2026 13:34:20 GMT",
+    "collected_at": "2026-12-27T17:17:59.761332+03:30",
+    "filter_market_score": 6,
+    "market_score": 12,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
     "source": "دنیای اقتصاد",
     "title": "روایت نیویورک تایمز از اسرار افشا شده کاخ سفید/ از پناهگاه ۱۱ سپتامبر تا تالار رقص ۶۰۰ میلیون دلاری",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316578-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9-%D8%AA%D8%A7%DB%8C%D9%85%D8%B2-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A7%D9%81%D8%B4%D8%A7-%D8%B4%D8%AF%D9%87-%DA%A9%D8%A7%D8%AE-%D8%B3%D9%81%DB%8C%D8%AF-%D8%A7%D8%B2-%D9%BE%D9%86%D8%A7%D9%87%DA%AF%D8%A7%D9%87-%D8%B3%D9%BE%D8%AA%D8%A7%D9%85%D8%A8%D8%B1-%D8%AA%D8%A7-%D8%AA%D8%A7%D9%84%D8%A7%D8%B1-%D8%B1%D9%82%D8%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C",
@@ -4974,6 +5090,55 @@
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "تابناک",
+    "title": "سود میلیاردی امارات از نفت عراق",
+    "link": "https://tabnak.ir/fa/news/4210887/%D8%B3%D9%88%D8%AF-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B2-%D9%86%D9%81%D8%AA-%D8%B9%D8%B1%D8%A7%D9%82",
+    "summary": "گزارش های بین المللی از سودجویی امارات در بازار نفت عراق خبر می دهند. ادنوک نفت سومو را حدود ۵۵ دلار می خرد و با عبور قاچاقی از هرمز به مشتری آسیایی تا ۱۲۵ دلار می فروشد.",
+    "published": "Sun, 27 Dec 2026 12:56:42 +0000",
+    "collected_at": "2026-12-27T17:18:33.811096+03:30",
+    "filter_market_score": 8,
+    "market_score": 11,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "نفت"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "گزارش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
@@ -5069,6 +5234,49 @@
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "طنز: فروش گوجه با ضامن معتبر و سند ملکی؛ طلا بخریم یا سالاد شیراز؟",
+    "link": "https://www.khabaronline.ir/tiny/news-2319569",
+    "summary": "دیروز رفتم میوه فروشی محل، دیدم دکور مغازه کلا عوض شده. میوه فروش کت و شلوار ایتالیایی پوشیده، دستکش مخمل سفید دستش کرده و یک لوستر کریستال آویزان کرده بالای سر یک صندوق کوچک!",
+    "published": "Sun, 27 Dec 2026 13:45:52 +0000",
+    "collected_at": "2026-12-27T17:18:24.296846+03:30",
+    "filter_market_score": 6,
+    "market_score": 10,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "طلا"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true

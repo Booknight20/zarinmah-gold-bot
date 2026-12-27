@@ -343,6 +343,65 @@
     "filter_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "اختصاص ۴۴.۵ همت از مازاد نرخ ارز به منابع یارانه ها",
+    "link": "https://www.isna.ir/news/1405100603161/%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%DB%B4%DB%B4-%DB%B5-%D9%87%D9%85%D8%AA-%D8%A7%D8%B2-%D9%85%D8%A7%D8%B2%D8%A7%D8%AF-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
+    "summary": "در جدول تغییرات منابع لایحه بودجه سال ۱۴۰۶ کل کشور، در بخش «سایر منابع هدفمندسازی یارانه ها» با عنوان «منابع حاصل از مازاد ۲۸ هزار و ۵۰۰ تومان نرخ ارز از سهم دولت از صادرات نفت خام، میعانات گازی و خالص صادرات گاز و منابع ریالی حاصل از خطوط اعتباری (تسعیر به نرخ روز مرکز مبادله طلا و ارز)» به میزان ۴۴.۵ همت تعیین شده است.",
+    "published": "Sun, 27 Dec 2026 13:27:49 GMT",
+    "collected_at": "2026-12-27T17:17:59.761362+03:30",
+    "filter_market_score": 36,
+    "market_score": 36,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "ارز",
+        "نرخ ارز",
+        "مرکز مبادله"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "ارز",
+        "نرخ ارز"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "ارز",
+        "نرخ ارز",
+        "مرکز مبادله"
+      ]
+    },
+    "full_text_market_matches": {
+      "gold": [
+        "طلا"
+      ],
+      "currency": [
+        "ارز",
+        "نرخ ارز",
+        "مرکز مبادله"
+      ]
+    },
+    "driver_matches": [
+      "نفت",
+      "صادرات نفت",
+      "بودجه",
+      "صادرات"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "نرخ",
+      "صادرات"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "طلا با افزایش قیمت به پیشواز کریسمس رفت؛ اونس طلا ۳۶۵۳ دلار شد/ قیمت جدید طلای جهانی امروز ۳ دی ۱۴۰۵",
     "link": "https://www.khabaronline.ir/news/2318427/%D8%B7%D9%84%D8%A7-%D8%A8%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%A8%D9%87-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7%D8%B2-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%B1%D9%81%D8%AA-%D8%A7%D9%88%D9%86%D8%B3-%D8%B7%D9%84%D8%A7-%DB%B3%DB%B6%DB%B5%DB%B3-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B4%D8%AF",
@@ -851,54 +910,6 @@
     "filter_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "پیش بینی قیمت طلا در زمستان ۱۴۰۵ / طلای ۱۸ عیار در آستانه ورود به کانال ۲۸ میلیون تومان؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316436-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86",
-    "summary": "طلای ۱۸ عیار زمستان ۱۴۰۵ را با نرخ ۲۴ میلیون و ۹۲۹ هزار تومان آغاز کرده و سه محرک اصلی می توانند قیمت آن را تا کانال ۲۸ میلیون تومان بالا ببرند.",
-    "published": "Wed, 23 Dec 2026 16:22:17 +0000",
-    "collected_at": "2026-12-23T23:40:25.123807+03:30",
-    "filter_market_score": 28,
-    "market_score": 28,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "پیش‌بینی",
-      "پیش بینی",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "خبرآنلاین اقتصادی",
     "title": "قیمت یورو، دلار و انواع ارزها امروز ۶دی ۱۴۰۵ در زمان بازگشایی بازار/ یورو ۳۰۷هزار و ۸۱۰ تومان قیمت خورد + جدول",
     "link": "https://www.khabaronline.ir/tiny/news-2319275",
@@ -1261,6 +1272,51 @@
     "filter_applied": true
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "قیمت دلار، یورو و درهم امروز یکشنبه ۶دی ۱۴۰۵/ کاهش قیمت دلار",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317062-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
+    "summary": "قیمت دلار در بازار آزاد امروز با کاهش نسبت به نرخ بسته شدن روز گذشته، 286,400 (دویست و هشتاد و شش هزار و چهارصد) تومان نرخ گذاری شد.",
+    "published": "Sun, 27 Dec 2026 10:55:20 +0000",
+    "collected_at": "2026-12-27T17:18:15.302464+03:30",
+    "filter_market_score": 23,
+    "market_score": 23,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "یورو",
+        "درهم"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "یورو",
+        "درهم"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار",
+        "یورو",
+        "درهم"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "کاهش",
+      "قیمت",
+      "نرخ"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "تابناک",
     "title": "طلای آبشده را به این شرط بخرید",
     "link": "https://tabnak.ir/fa/news/4210751/%D8%B7%D9%84%D8%A7%DB%8C-%D8%A2%D8%A8%D8%B4%D8%AF%D9%87-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D9%86-%D8%B4%D8%B1%D8%B7-%D8%A8%D8%AE%D8%B1%DB%8C%D8%AF",
@@ -1491,6 +1547,49 @@
   },
   {
     "source": "دنیای اقتصاد",
+    "title": "برای سرمایه گذاری سکه بخریم، طلای دست دوم یا شمش طلای ۲۴ عیار؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4317097-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B3%DA%A9%D9%87-%D8%A8%D8%AE%D8%B1%DB%8C%D9%85-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%AF%D9%88%D9%85-%DB%8C%D8%A7-%D8%B4%D9%85%D8%B4-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1",
+    "summary": "سکه بانکی، طلای آب شده، طلای دست دوم یا شمش طلا؟ هرکدام چه مزایا و معایبی دارند و تفاوت آن ها هنگام فروش چقدر اهمیت پیدا می کند؟ در این گزارش هزینه خرید، اصالت، نقدشوندگی و ریسک های هر چهار گزینه را بررسی می کنیم.",
+    "published": "Sun, 27 Dec 2026 11:38:00 +0000",
+    "collected_at": "2026-12-27T17:18:15.302376+03:30",
+    "filter_market_score": 21,
+    "market_score": 21,
+    "market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۲۴ عیار",
+        "طلای 24 عیار"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۲۴ عیار",
+        "طلای 24 عیار"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {
+      "gold": [
+        "طلا",
+        "طلای ۲۴ عیار",
+        "طلای 24 عیار"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "گزارش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
+    "source": "دنیای اقتصاد",
     "title": "سناریوهای زمستانی بورس",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4316714-%D8%B3%D9%86%D8%A7%D8%B1%DB%8C%D9%88%D9%87%D8%A7%DB%8C-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3",
     "summary": "در حالی که بورس تهران با اختلاف قابل توجهی نسبت به بازارهای دارایی، بهترین بازار 9ماهه1405 از نظر ثبت بازدهی لقب گرفت، اما چشم انداز بازار سرمایه در زمستان به یکی از ابهامات مهم تبدیل شده است. کارشناسان برای هفته های پیش رو دو سناریو را پیش بینی می کنند. در سناریوی نخست، شاخص کل با عبور از مقاومت ۱۰ میلیون و ۷۰۰هزار واحد و تثبیت بالای آن می تواند به سمت اهداف ۱۲ و ۱۴ میلیون واحد حرکت کند. از سویی، افزایش فشار فروش ممکن است شاخص را وارد فاز اصلاحی کند. اگرچه افت مقطعی به معنای پایان صعود نیست.",
@@ -1629,55 +1728,6 @@
       "رکورد",
       "معاملات",
       "بازدهی"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "ایسنا",
-    "title": "ایلان ماسک ۲۰۳ میلیارد دلار به ثروتش افزود",
-    "link": "https://www.isna.ir/news/1405100200820/%D8%A7%DB%8C%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%B3%DA%A9-%DB%B2%DB%B0%DB%B3-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AB%D8%B1%D9%88%D8%AA%D8%B4-%D8%A7%D9%81%D8%B2%D9%88%D8%AF",
-    "summary": "نشریه فوربس اعلام کرد ایلان ماسک در سال ۲۰۲۶، با اولین حضور شرکت هوافضای «اسپیس ایکس» در بازار سهام، ۲۰۳ میلیارد دلار به ثروت خود اضافه کرد که بیش از هر میلیاردر دیگری است.",
-    "published": "Wed, 23 Dec 2026 20:55:00 GMT",
-    "collected_at": "2026-12-24T04:06:18.151609+03:30",
-    "filter_market_score": 20,
-    "market_score": 20,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار"
-      ],
-      "stock": [
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "اعلام کرد"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -2711,46 +2761,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "پیش بینی قیمت سکه امامی در زمستان ۱۴۰۵ / سکه ۲۷۰ میلیونی می شود؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316437-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%DA%A9%D9%87-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-    "summary": "سکه امامی زمستان را با قیمت ۲۵۲ میلیون تومان آغاز کرده و در صورت عبور از مقاومت ۲۶۰ میلیون تومانی، می تواند به سمت کانال ۲۷۰ میلیون تومان حرکت کند.",
-    "published": "Wed, 23 Dec 2026 17:00:23 +0000",
-    "collected_at": "2026-12-23T23:40:25.123763+03:30",
-    "filter_market_score": 14,
-    "market_score": 14,
-    "market_matches": {
-      "gold": [
-        "سکه امامی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "سکه امامی"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "سکه امامی"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "سکه امامی"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "پیش‌بینی",
-      "پیش بینی",
-      "قیمت",
-      "مقاومت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "گره کور ۱۴ ساله صنعت فولاد",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%85%D8%B9%D8%AF%D9%86-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%85%D8%B9%D8%AF%D9%86%DB%8C-4/4316968-%DA%AF%D8%B1%D9%87-%DA%A9%D9%88%D8%B1-%D8%B3%D8%A7%D9%84%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D9%81%D9%88%D9%84%D8%A7%D8%AF",
     "summary": "14 سال پیش وزیر وقت صنعت، معدن و تجارت در سومین همایش چشم انداز صنعت فولاد و معدن ایران به میزبانی گروه رسانه ای «دنیای اقتصاد»، از تولیدکنندگان خواست نگاه خود را از بازار داخلی فراتر ببرند و با افزایش صادرات، ارزآوری بیشتری برای کشور ایجاد کنند. این درخواست در شرایطی مطرح می شد که ارزش صادرات فولاد ایران به یک میلیارد و ۵۰۰ میلیون دلار رسیده بود، اما تراز تجاری این صنعت همچنان منفی بود. فعالان فولادی نیز از تاخیر در اجرای طرح های توسعه ای، کمبود مواد اولیه، دشواری تامین مالی و قیمت گذاری دستوری به عنوان موانع اصلی فعالیت این صنعت انتقاد کردند. حالا در سال ۱۴۰۵ اگرچه صنعت فولاد ایران از نظر حجم تولید و جایگاه جهانی رشد کرده است اما تداوم برخی از همین چالش ها نشان می دهد بخشی از مطالبات آن روزها همچنان بی پاسخ مانده است.",
@@ -3254,6 +3264,42 @@
     "filter_applied": true
   },
   {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "ابهام در تخصیص ارز واردات آیفون ۱۷ از مناطق آزاد/ چهار پرسش درباره رجیستری و عوارض",
+    "link": "https://www.khabaronline.ir/tiny/news-2319526",
+    "summary": "بررسی هانشان می دهد باوجود ممنوعیت ثبت سفارش آیفون۱۷در سرزمین اصلی، واردات این گوشی ازمسیر مناطق آزادبه مرحله تأیید تخصیص ارزرسید.",
+    "published": "Sun, 27 Dec 2026 13:32:43 +0000",
+    "collected_at": "2026-12-27T17:18:24.296909+03:30",
+    "filter_market_score": 10,
+    "market_score": 10,
+    "market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "driver_matches": [
+      "واردات"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "واردات",
+      "ممنوعیت"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "دنیای اقتصاد",
     "title": "بودجه در سایه؛ چرا نگاه ها روی بودجه عمومی است اما پول اصلی در شرکت های دولتی می چرخد؟ | حیاط خلوت ۸ هزار و ۸۹۷ همتی",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317025-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%DB%8C%D9%87-%DA%86%D8%B1%D8%A7-%D9%86%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%B1%D9%88%DB%8C-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A7%D8%B3%D8%AA-%D8%A7%D9%85%D8%A7-%D9%BE%D9%88%D9%84-%D8%A7%D8%B5%D9%84%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AF%D9%88%D9%84%D8%AA%DB%8C-%D9%85%DB%8C-%DA%86%D8%B1%D8%AE%D8%AF-%D8%AD%DB%8C%D8%A7%D8%B7-%D8%AE%D9%84%D9%88%D8%AA-%D9%87%D8%B2%D8%A7%D8%B1-%D9%87%D9%85%D8%AA%DB%8C",
@@ -3403,41 +3449,6 @@
     "summary": "مقررات جدید ترکیه از ۱۱ دی، حداقل ۱۰۰ دلار هزینه اضافه برای ترانزیت هر کامیون ایرانی به همراه دارد؛ هزینه ای که ریشه آن به محدودیت کارنه تیر بازمی گردد.",
     "published": "Thu, 24 Dec 2026 12:30:00 GMT",
     "collected_at": "2026-12-24T18:06:59.248954+03:30",
-    "filter_market_score": 10,
-    "market_score": 10,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "ایسنا",
-    "title": "اتیوپی خواستار دریافت غرامت ۲۲.۵ میلیارد دلاری از مصر شد",
-    "link": "https://www.isna.ir/news/1405100300885/%D8%A7%D8%AA%DB%8C%D9%88%D9%BE%DB%8C-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D8%BA%D8%B1%D8%A7%D9%85%D8%AA-%DB%B2%DB%B2-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B5%D8%B1-%D8%B4%D8%AF",
-    "summary": "اتیوپی در تازه ترین دور تنش ها بر سر منابع آب رود نیل، خواستار دریافت ۲۲.۵ میلیارد دلار غرامت از مصر شد.",
-    "published": "Wed, 23 Dec 2026 21:38:07 GMT",
-    "collected_at": "2026-12-24T04:06:18.151563+03:30",
     "filter_market_score": 10,
     "market_score": 10,
     "market_matches": {
@@ -3651,6 +3662,78 @@
     "filter_applied": true
   },
   {
+    "source": "تابناک",
+    "title": "سود میلیاردی امارات از نفت عراق",
+    "link": "https://tabnak.ir/fa/news/4210887/%D8%B3%D9%88%D8%AF-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B2-%D9%86%D9%81%D8%AA-%D8%B9%D8%B1%D8%A7%D9%82",
+    "summary": "گزارش های بین المللی از سودجویی امارات در بازار نفت عراق خبر می دهند. ادنوک نفت سومو را حدود ۵۵ دلار می خرد و با عبور قاچاقی از هرمز به مشتری آسیایی تا ۱۲۵ دلار می فروشد.",
+    "published": "Sun, 27 Dec 2026 12:56:42 +0000",
+    "collected_at": "2026-12-27T17:18:33.811096+03:30",
+    "filter_market_score": 8,
+    "market_score": 8,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "driver_matches": [
+      "نفت"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "سود",
+      "گزارش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
+    "source": "ایسنا",
+    "title": "استاندار: افزایش ۷۴ درصدی مجوزهای سرمایه گذاری خارجی در خراسان جنوبی",
+    "link": "https://www.isna.ir/news/1405100603163/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B7%DB%B4-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D9%85%D8%AC%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C",
+    "summary": "استاندار خراسان جنوبی با اشاره به رشد مجوزها و پروژه های سرمایه گذاری خارجی در استان، از افزایش تعداد مجوزها از ۳۸ مورد به بیش از ۶۶ مورد خبر داد و گفت: مجموع سرمایه گذاری پیش بینی شده در این مجوزها به حدود یک میلیارد و ۸۵۰ میلیون دلار رسیده است.",
+    "published": "Sun, 27 Dec 2026 13:32:55 GMT",
+    "collected_at": "2026-12-27T17:17:59.761343+03:30",
+    "filter_market_score": 8,
+    "market_score": 8,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش",
+      "رشد",
+      "پیش‌بینی",
+      "پیش بینی"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "مشرق",
     "title": "تلاش دوباره نیسان برای نجات",
     "link": "https://www.mashreghnews.ir/news/1861477/%D8%AA%D9%84%D8%A7%D8%B4-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%AC%D8%A7%D8%AA",
@@ -3718,6 +3801,68 @@
       "تصمیم گیری",
       "تصمیم‌گیری"
     ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "طنز: فروش گوجه با ضامن معتبر و سند ملکی؛ طلا بخریم یا سالاد شیراز؟",
+    "link": "https://www.khabaronline.ir/tiny/news-2319569",
+    "summary": "دیروز رفتم میوه فروشی محل، دیدم دکور مغازه کلا عوض شده. میوه فروش کت و شلوار ایتالیایی پوشیده، دستکش مخمل سفید دستش کرده و یک لوستر کریستال آویزان کرده بالای سر یک صندوق کوچک!",
+    "published": "Sun, 27 Dec 2026 13:45:52 +0000",
+    "collected_at": "2026-12-27T17:18:24.296846+03:30",
+    "filter_market_score": 6,
+    "market_score": 6,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
+    "source": "ایسنا",
+    "title": "مدال طلای ایران در اسنوکر تیمی آسیا",
+    "link": "https://www.isna.ir/news/1405100603164/%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B3%D9%86%D9%88%DA%A9%D8%B1-%D8%AA%DB%8C%D9%85%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7",
+    "summary": "تیم اسنوکر ایران در رقابت های ۱۵ توپ تیمی آسیا با شکست تیم هند به عنوان قهرمانی این رقابت ها دست یافت.",
+    "published": "Sun, 27 Dec 2026 13:34:20 GMT",
+    "collected_at": "2026-12-27T17:17:59.761332+03:30",
+    "filter_market_score": 6,
+    "market_score": 6,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
   },
