@@ -67502,5 +67502,341 @@
     "group_message_id": 5136,
     "fully_published": true,
     "last_checked_at": "2026-12-27T22:49:17.837414+00:00"
+  },
+  "fa35ceb8777836a9b2f2943b0741ff6f3620490beb17bf83d1a525476168ba73": {
+    "title": "بورس 11میلیونی شد",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4317265-%D8%A8%D9%88%D8%B1%D8%B3-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D8%B4%D8%AF",
+    "telegram_message_ids": [
+      5374
+    ],
+    "eitaa_message_ids": [
+      189677240
+    ],
+    "group_message_ids": [
+      5138
+    ],
+    "content_hash": "4ecf53332c62db37cb0164aff8713ba5bbe4d7cd1261f141539823f8f5b0bae4",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:17:43.969255+00:00",
+    "telegram_message_id": 5374,
+    "eitaa_last_sent_at": "2026-12-28T10:17:45.599945+00:00",
+    "eitaa_message_id": 189677240,
+    "group_last_sent_at": "2026-12-28T10:17:47.618745+00:00",
+    "group_message_id": 5138,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:17:47.724412+00:00"
+  },
+  "759c99d0ff75aacaea37b3f3a35e419214635a3ad4d8d49a68ccb5a1bffea24b": {
+    "title": "نرخ دلار، طلا و یورو امروز دوشنبه ۷ دی ۱۴۰۵ / کاهش قیمت طلا و سکه",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317282-%D9%86%D8%B1%D8%AE-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7-%DB%8C%D9%88%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
+    "telegram_message_ids": [
+      5375
+    ],
+    "eitaa_message_ids": [
+      189677255
+    ],
+    "group_message_ids": [
+      5139
+    ],
+    "content_hash": "731bc01c65ebba939ff5adc73ba311296cc273da398d5f3ebe78b1d2b17cd19b",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:17:49.657547+00:00",
+    "telegram_message_id": 5375,
+    "eitaa_last_sent_at": "2026-12-28T10:17:50.938555+00:00",
+    "eitaa_message_id": 189677255,
+    "group_last_sent_at": "2026-12-28T10:17:52.799950+00:00",
+    "group_message_id": 5139,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:17:52.906278+00:00"
+  },
+  "1663b2a47ca3933224858f950fd549df008325aa054d7f931470085a1047bf9e": {
+    "title": "قیمت سکه، نیم سکه و ربع سکه امروز دوشنبه ۷ دی ۱۴۰۵ / کاهش قیمت سکه",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317280-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87",
+    "telegram_message_ids": [
+      5376
+    ],
+    "eitaa_message_ids": [
+      189677274
+    ],
+    "group_message_ids": [
+      5140
+    ],
+    "content_hash": "c6a94711e5256f6a472f032e9ef8a71768cb41e3baf1cdd8b4d6c9dd4f3129b3",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:17:54.860119+00:00",
+    "telegram_message_id": 5376,
+    "eitaa_last_sent_at": "2026-12-28T10:17:56.414692+00:00",
+    "eitaa_message_id": 189677274,
+    "group_last_sent_at": "2026-12-28T10:17:58.247881+00:00",
+    "group_message_id": 5140,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:17:58.352942+00:00"
+  },
+  "e38b269c2368ab9ec23a8e723111ff9d19298fa3efe46dc61edf94b539a64f7c": {
+    "title": "قیمت طلا امروز دوشنبه ۷دی ۱۴۰۵ / کاهش قیمت طلا",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317253-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
+    "telegram_message_ids": [
+      5377
+    ],
+    "eitaa_message_ids": [
+      189677290
+    ],
+    "group_message_ids": [
+      5141
+    ],
+    "content_hash": "1853368c51fe9e0ac053eca7137d4acfe43cd5b728ae871bb262370db031d870",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:00.323608+00:00",
+    "telegram_message_id": 5377,
+    "eitaa_last_sent_at": "2026-12-28T10:18:01.911640+00:00",
+    "eitaa_message_id": 189677290,
+    "group_last_sent_at": "2026-12-28T10:18:03.726399+00:00",
+    "group_message_id": 5141,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:03.832744+00:00"
+  },
+  "82ad97aa7b20823f946e3febb0386b7f37d72ce9727635e94a619ea119147890": {
+    "title": "قیمت طلا ۱۸ عیار امروز دوشنبه ۷ دی۱۴۰۵ / کاهش قیمت طلا",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317252-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
+    "telegram_message_ids": [
+      5378
+    ],
+    "eitaa_message_ids": [
+      189677315
+    ],
+    "group_message_ids": [
+      5142
+    ],
+    "content_hash": "cbf0f3633e4dd3faecbbab9a4715d22d8a3aaa02fc87d5a3dfdde2f8af0949d4",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:05.779498+00:00",
+    "telegram_message_id": 5378,
+    "eitaa_last_sent_at": "2026-12-28T10:18:07.389621+00:00",
+    "eitaa_message_id": 189677315,
+    "group_last_sent_at": "2026-12-28T10:18:09.227071+00:00",
+    "group_message_id": 5142,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:09.333128+00:00"
+  },
+  "a42466dbcb8e1974ea468003dc8d68b12ac94dee3fb9f2db516ff33a5387bda4": {
+    "title": "قیمت طلا و سکه امروز دوشنبه ۷ دی ۱۴۰۵ /کاهش قیمت طلا و سکه",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317251-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
+    "telegram_message_ids": [
+      5379
+    ],
+    "eitaa_message_ids": [
+      189677329
+    ],
+    "group_message_ids": [
+      5143
+    ],
+    "content_hash": "a88ab808d80569e39d62faae36c449de85dac85cc66e9d2927848dcc357f61e0",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:11.307770+00:00",
+    "telegram_message_id": 5379,
+    "eitaa_last_sent_at": "2026-12-28T10:18:12.133089+00:00",
+    "eitaa_message_id": 189677329,
+    "group_last_sent_at": "2026-12-28T10:18:13.950417+00:00",
+    "group_message_id": 5143,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:14.059686+00:00"
+  },
+  "9dbf160df227a172bf0233ae39c29d97e124f8ade5657397bcaef1749d46af46": {
+    "title": "عراق رقیب استقلال شد؛ پیشنهاد 1 میلیون دلاری از بصره رسید",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/tiny/news-2319885",
+    "telegram_message_ids": [
+      5380
+    ],
+    "eitaa_message_ids": [
+      189677358
+    ],
+    "group_message_ids": [
+      5144
+    ],
+    "content_hash": "2ed282a8471709e318997cea9322efc0fc70622fea2bb83ca006a92bf6d7d2a8",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:15.986662+00:00",
+    "telegram_message_id": 5380,
+    "eitaa_last_sent_at": "2026-12-28T10:18:17.796483+00:00",
+    "eitaa_message_id": 189677358,
+    "group_last_sent_at": "2026-12-28T10:18:19.625904+00:00",
+    "group_message_id": 5144,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:19.731719+00:00"
+  },
+  "f1291f22abb3e4aab085d48344c55cc0d5415862de650d408ddce4b8c073ab36": {
+    "title": "حکم شرعی کسب سود از نوسانات ارز دیجیتال و معاملات فیوچرز",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/tiny/news-2319687",
+    "telegram_message_ids": [
+      5381
+    ],
+    "eitaa_message_ids": [
+      189677372
+    ],
+    "group_message_ids": [
+      5145
+    ],
+    "content_hash": "f58a5c9d86133289c1248b19c79d12dcfa51a1485215acceac88ed313576362f",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:21.682882+00:00",
+    "telegram_message_id": 5381,
+    "eitaa_last_sent_at": "2026-12-28T10:18:22.973416+00:00",
+    "eitaa_message_id": 189677372,
+    "group_last_sent_at": "2026-12-28T10:18:24.859001+00:00",
+    "group_message_id": 5145,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:24.965115+00:00"
+  },
+  "9fd9139f0d99ec53fe19bab0234e71c1185fbe3ec53c16526a9c83d5c818c071": {
+    "title": "سرنوشت عجیب تراول های ایران در هرات/ ارزش ایران چک ها سقوط کرد/ مسیر تراول ها معکوس شد",
+    "source": "خبرآنلاین اقتصادی",
+    "link": "https://www.khabaronline.ir/tiny/news-2319749",
+    "telegram_message_ids": [
+      5382
+    ],
+    "eitaa_message_ids": [
+      189677390
+    ],
+    "group_message_ids": [
+      5146
+    ],
+    "content_hash": "92b87c76a625d2e510b28019057629804877d55917cf2a5f6e682e0f0ed1689e",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:26.886579+00:00",
+    "telegram_message_id": 5382,
+    "eitaa_last_sent_at": "2026-12-28T10:18:28.464598+00:00",
+    "eitaa_message_id": 189677390,
+    "group_last_sent_at": "2026-12-28T10:18:30.321947+00:00",
+    "group_message_id": 5146,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:30.428324+00:00"
+  },
+  "a214526e611aff066aec3dfef3aaab319f2edaf7e8d8d6c46d323fd3ce1545c0": {
+    "title": "ترامپ: فدرال رزرو بزرگ ترین دشمن آمریکاست؛ سقوط بیت کوین زیر فشار افزایش نرخ بهره آمریکا",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4211070/%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D9%81%D8%AF%D8%B1%D8%A7%D9%84-%D8%B1%D8%B2%D8%B1%D9%88-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%B3%D8%AA-%D8%B3%D9%82%D9%88%D8%B7-%D8%A8%DB%8C%D8%AA%DA%A9%D9%88%DB%8C%D9%86-%D8%B2%DB%8C%D8%B1-%D9%81%D8%B4%D8%A7%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%D8%B1%D8%AE-%D8%A8%D9%87%D8%B1%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7",
+    "telegram_message_ids": [
+      5383
+    ],
+    "eitaa_message_ids": [
+      189677410
+    ],
+    "group_message_ids": [
+      5147
+    ],
+    "content_hash": "3e787e15588696de61614f2e1db13a3a97946914c32ab97f06c21ac070bae562",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:32.427907+00:00",
+    "telegram_message_id": 5383,
+    "eitaa_last_sent_at": "2026-12-28T10:18:33.718169+00:00",
+    "eitaa_message_id": 189677410,
+    "group_last_sent_at": "2026-12-28T10:18:35.524467+00:00",
+    "group_message_id": 5147,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:35.629728+00:00"
+  },
+  "58419c01474e2487485c5b8e6ec71f44b0e88d660edda1775b49c11fe3fd0bfc": {
+    "title": "رکورد تاریخی بورس با لیدری نفت و بانک/ شاخص کل مرز ۱۱ میلیون واحد را هم رد کرد",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4211067/%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D8%A7-%D9%84%DB%8C%D8%AF%D8%B1%DB%8C-%D9%86%D9%81%D8%AA-%D9%88-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D9%85%D8%B1%D8%B2-%DB%B1%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B1%D8%A7-%D9%87%D9%85-%D8%B1%D8%AF-%DA%A9%D8%B1%D8%AF",
+    "telegram_message_ids": [
+      5384
+    ],
+    "eitaa_message_ids": [
+      189677432
+    ],
+    "group_message_ids": [
+      5148
+    ],
+    "content_hash": "524a5c5264bbafca69679577e943c72453a7b859e49a236cff9b3e4f49de7dd4",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:37.620355+00:00",
+    "telegram_message_id": 5384,
+    "eitaa_last_sent_at": "2026-12-28T10:18:38.446725+00:00",
+    "eitaa_message_id": 189677432,
+    "group_last_sent_at": "2026-12-28T10:18:40.277810+00:00",
+    "group_message_id": 5148,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:40.383080+00:00"
+  },
+  "acd2f563aa7bdd1614a4cf4b6c942a5a45ac4c361d00551d1ccda52542c93be6": {
+    "title": "قیمت طلا و سکه امروز ۷ دی ۱۴۰۵؛ طلای ۱۸ عیار و سکه در بازار چند؟",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4211052/%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B7-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B7%D9%84%D8%A7%DB%8C-%DB%B1%DB%B8-%D8%B9%DB%8C%D8%A7%D8%B1-%D9%88-%D8%B3%DA%A9%D9%87-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%DA%86%D9%86%D8%AF",
+    "telegram_message_ids": [
+      5385
+    ],
+    "eitaa_message_ids": [
+      189677454
+    ],
+    "group_message_ids": [
+      5149
+    ],
+    "content_hash": "f18facf8f3430f094149cc649361243b8db4fc82758a2ddfa03f1676bb009959",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:42.324770+00:00",
+    "telegram_message_id": 5385,
+    "eitaa_last_sent_at": "2026-12-28T10:18:43.151246+00:00",
+    "eitaa_message_id": 189677454,
+    "group_last_sent_at": "2026-12-28T10:18:44.966997+00:00",
+    "group_message_id": 5149,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:45.073680+00:00"
+  },
+  "63df60fd787790fc379ee74a8b59111b9faa321ddc57f18d279bb9ec5b9a22a5": {
+    "title": "قیمت دلار امروز دوشنبه ۷ دی ۱۴۰۵؛ نرخ حواله دلار، یورو و درهم افزایش یافت",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4211027/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%DB%B7-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%86%D8%B1%D8%AE-%D8%AD%D9%88%D8%A7%D9%84%D9%87-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA",
+    "telegram_message_ids": [
+      5386
+    ],
+    "eitaa_message_ids": [
+      189677473
+    ],
+    "group_message_ids": [
+      5150
+    ],
+    "content_hash": "a31e714248381e97acbef0433d6078a39dee525a616c6806156eddb36eb16526",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:46.997033+00:00",
+    "telegram_message_id": 5386,
+    "eitaa_last_sent_at": "2026-12-28T10:18:48.716425+00:00",
+    "eitaa_message_id": 189677473,
+    "group_last_sent_at": "2026-12-28T10:18:50.678766+00:00",
+    "group_message_id": 5150,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:50.784528+00:00"
+  },
+  "0cb7aeaa734c5e67417d3db7b3648ff48cb5a2dc4cfe525b2d26474f79c9ee73": {
+    "title": "شاخص بورس کانال ۱۱ میلیون واحدی را فتح کرد",
+    "source": "مشرق",
+    "link": "https://www.mashreghnews.ir/news/1862273/%D8%B4%D8%A7%D8%AE%D8%B5-%D8%A8%D9%88%D8%B1%D8%B3-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%DB%B1%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF%DB%8C-%D8%B1%D8%A7-%D9%81%D8%AA%D8%AD-%DA%A9%D8%B1%D8%AF",
+    "telegram_message_ids": [
+      5387
+    ],
+    "eitaa_message_ids": [
+      189677484
+    ],
+    "group_message_ids": [
+      5151
+    ],
+    "content_hash": "6879bf0f699a58fa66491603f6e07b8965253f15007d18ce72472a7b3ca305a1",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-28T10:18:52.732175+00:00",
+    "telegram_message_id": 5387,
+    "eitaa_last_sent_at": "2026-12-28T10:18:54.243724+00:00",
+    "eitaa_message_id": 189677484,
+    "group_last_sent_at": "2026-12-28T10:18:56.047067+00:00",
+    "group_message_id": 5151,
+    "fully_published": true,
+    "last_checked_at": "2026-12-28T10:18:56.155094+00:00"
   }
 }
