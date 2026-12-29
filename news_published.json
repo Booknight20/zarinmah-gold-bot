@@ -68102,5 +68102,53 @@
     "group_message_id": 5176,
     "fully_published": true,
     "last_checked_at": "2026-12-28T21:03:23.457133+00:00"
+  },
+  "678c75f0128b2f056e8b7652c2f6a7301ae57e08d21a2303b790d04a27a7e14f": {
+    "title": "انتقاد رئیس سازمان بورس از هجوم منابع به صندوق های طلا و درآمد ثابت",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317453-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A7%D8%B2-%D9%87%D8%AC%D9%88%D9%85-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D8%A8%D9%87-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%87%D8%A7%DB%8C-%D8%B7%D9%84%D8%A7-%D9%88-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%AB%D8%A7%D8%A8%D8%AA",
+    "telegram_message_ids": [
+      5427
+    ],
+    "eitaa_message_ids": [
+      189802524
+    ],
+    "group_message_ids": [
+      5190
+    ],
+    "content_hash": "d70a25ffab490f796997d81f5c02787350af4c1a91d3b3f18c1ab48ed26ac3af",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-29T03:28:54.263259+00:00",
+    "telegram_message_id": 5427,
+    "eitaa_last_sent_at": "2026-12-29T03:28:56.227741+00:00",
+    "eitaa_message_id": 189802524,
+    "group_last_sent_at": "2026-12-29T03:28:58.161859+00:00",
+    "group_message_id": 5190,
+    "fully_published": true,
+    "last_checked_at": "2026-12-29T03:28:58.239394+00:00"
+  },
+  "50b951b0d7068f6dfd99db27c09d52e546503f14cf423b64bdf8f4f83638d00e": {
+    "title": "ظرفیت های تجاری همدان در پیچ وخم بازارشناسی و موانع ارزی/ همدان تولید می کند، دیگران صادر می کنند!",
+    "source": "تابناک",
+    "link": "https://tabnak.ir/fa/news/4206136/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%DB%8C%DA%86%D9%88%D8%AE%D9%85-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D9%88-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%A7%D8%B1%D8%B2%DB%8C-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D9%85%DB%8C%DA%A9%D9%86%D8%AF-%D8%AF%DB%8C%DA%AF%D8%B1%D8%A7%D9%86-%D8%B5%D8%A7%D8%AF%D8%B1-%D9%85%DB%8C%DA%A9%D9%86%D9%86%D8%AF",
+    "telegram_message_ids": [
+      5428
+    ],
+    "eitaa_message_ids": [
+      189802530
+    ],
+    "group_message_ids": [
+      5191
+    ],
+    "content_hash": "847e50413d829ef49108c4ccf07174fdb6437944cea525d60e49515eb8c2e797",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-29T03:29:00.172398+00:00",
+    "telegram_message_id": 5428,
+    "eitaa_last_sent_at": "2026-12-29T03:29:01.021325+00:00",
+    "eitaa_message_id": 189802530,
+    "group_last_sent_at": "2026-12-29T03:29:02.859608+00:00",
+    "group_message_id": 5191,
+    "fully_published": true,
+    "last_checked_at": "2026-12-29T03:29:02.936724+00:00"
   }
 }

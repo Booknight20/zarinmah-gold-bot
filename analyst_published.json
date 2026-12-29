@@ -116015,7 +116015,7 @@
     ],
     "telegram_last_success_at": "2026-12-29T00:33:46.997582+03:30",
     "telegram_sent": true,
-    "telegram_sent_at": "2026-12-29T00:33:47.090384+03:30",
+    "telegram_sent_at": "2026-12-29T06:59:03.221109+03:30",
     "telegram_message_id": 5421,
     "eitaa_parts_sent": [
       true
@@ -116025,13 +116025,13 @@
     ],
     "eitaa_last_success_at": "2026-12-29T00:33:47.766906+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-29T00:33:47.866411+03:30",
+    "eitaa_sent_at": "2026-12-29T06:59:03.325555+03:30",
     "eitaa_message_id": 189783217,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
+      5192
     ],
     "errors": [
       {
@@ -116040,7 +116040,12 @@
         "time": "2026-12-29T00:33:48.521862+03:30",
         "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       }
-    ]
+    ],
+    "group_last_success_at": "2026-12-29T06:59:03.989547+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-29T06:59:04.096568+03:30",
+    "group_message_id": 5192,
+    "published_at": "2026-12-29T06:59:04.202257+03:30"
   },
   "https://t.me/drarashamini/7787": {
     "item": {
@@ -116366,5 +116371,71 @@
     "group_sent_at": "2026-12-29T00:34:00.877670+03:30",
     "group_message_id": 5189,
     "published_at": "2026-12-29T00:34:00.971142+03:30"
+  },
+  "https://t.me/drarashamini/7788": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "حباب چند صندوق بزرگ طلا به حدود 3 تا 4 درصد منفی رسیده و این نمیتونه برای مدت زیادی ادامه داشته باشه.",
+      "summary": "حباب چند صندوق بزرگ طلا به حدود 3 تا 4 درصد منفی رسیده و این نمیتونه برای مدت زیادی ادامه داشته باشه.\n\nامروز تحرکات بازار طلا هم قابل توجه بود و باید کم کم دیگه طلا رو خیلی بیشتر در واچ لیست خودمون داشته باشیم.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "حباب چند صندوق بزرگ طلا به حدود 3 تا 4 درصد منفی رسیده و این نمیتونه برای مدت زیادی ادامه داشته باشه.\n\nامروز تحرکات بازار طلا هم قابل توجه بود و باید کم کم دیگه طلا رو خیلی بیشتر در واچ لیست خودمون داشته باشیم.\n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7788",
+      "analysis_score": 13,
+      "market_matches": [
+        "طلا"
+      ],
+      "analysis_matches": [
+        "حباب"
+      ],
+      "market_groups": [
+        "gold",
+        "stock"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "دارای استدلال",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 335,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-29T06:58:50.114131+03:30"
+    },
+    "content_signature": "d6720fb33eb57601cb609ca445eed36f2f1d33040ea339ccb0a70ead89c9f4b0",
+    "first_seen_at": "2026-12-29T06:59:04.331199+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5429
+    ],
+    "telegram_last_success_at": "2026-12-29T06:59:04.903052+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-29T06:59:05.005277+03:30",
+    "telegram_message_id": 5429,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      189802536
+    ],
+    "eitaa_last_success_at": "2026-12-29T06:59:06.622166+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-29T06:59:06.832826+03:30",
+    "eitaa_message_id": 189802536,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5193
+    ],
+    "group_last_success_at": "2026-12-29T06:59:07.517132+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-29T06:59:07.619646+03:30",
+    "group_message_id": 5193,
+    "published_at": "2026-12-29T06:59:07.724248+03:30"
   }
 }
