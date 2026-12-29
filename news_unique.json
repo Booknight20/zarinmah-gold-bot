@@ -173,89 +173,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "نرخ دلار، طلا و یورو امروز شنبه ۵ دی ۱۴۰۵ / افزایش قیمت طلا و سکه",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316841-%D9%86%D8%B1%D8%AE-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7-%DB%8C%D9%88%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
-    "summary": "طبق اعلام سایت اتحادیه طلا و جواهر، بازار امروز شاهد افزایش قیمت طلای ۱۸ عیار و قیمت سکه امامی نسبت به قیمت بسته شده روز گذشته است.",
-    "published": "Sat, 26 Dec 2026 08:08:32 +0000",
-    "collected_at": "2026-12-26T14:18:45.159565+03:30",
-    "filter_market_score": 39,
-    "market_score": 47,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ],
-      "currency": [
-        "دلار",
-        "نرخ دلار",
-        "یورو"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه"
-      ],
-      "currency": [
-        "دلار",
-        "نرخ دلار",
-        "یورو"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "سکه",
-      "سکه امامی",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار"
-    ],
-    "currency_matches": [
-      "دلار",
-      "نرخ دلار",
-      "یورو"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "هزینه بودجه برای بورس",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4317164-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3",
     "summary": "لایحه بودجه۱۴۰۶ در شرایطی به مجلس ارائه شده که محدودیت صادرات نفت و کمبود منابع ارزی، دست دولت را در تامین هزینه ها بسته است. بررسی احکام بودجه نشان می دهد صنایع بورسی در سال آینده با فرصت ها و تهدیدهای متفاوتی مواجه خواهند بود. افزایش هزینه حامل های انرژی، فشار مالیاتی، رشد محدود اعتبارات عمرانی و رقابت دولت و بخش خصوصی بر سر منابع مالی از مهم ترین چالش های بنگاه ها محسوب می شوند. در مقابل، تداوم رابطه کلاسیک نرخ ارز و بازار سهام می تواند زمینه ساز رشد درآمد شرکت های بورسی باشد. برآیند این عوامل، چشم انداز سودآوری صنایع را ترسیم خواهد کرد.",
@@ -982,6 +899,71 @@
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "قیمت لحظه ای سکه امامی، نیم سکه و ربع سکه امروز ۸ دی ۱۴۰۵ + جدول تغییرات بازار",
+    "link": "https://www.khabaronline.ir/tiny/news-2320118",
+    "summary": "قیمت سکه در بازار تهران ۸ دی ماه ۱۴۰۵ اعلام شد و در زمان بسته شدن بازار، سکه امامی به قیمت ۲۵۳ میلیون و ۳۰۰ هزار تومان فروش رفت. نیم سکه به قیمت ۱۳۱ میلیون و ۲۰۰ هزار تومان فروخته شد.",
+    "published": "Tue, 29 Dec 2026 18:26:49 +0000",
+    "collected_at": "2026-12-29T22:35:05.744546+03:30",
+    "filter_market_score": 24,
+    "market_score": 34,
+    "market_matches": {
+      "gold": [
+        "سکه",
+        "سکه امامی",
+        "نیم سکه",
+        "ربع سکه"
+      ]
+    },
+    "title_market_matches": {
+      "gold": [
+        "سکه",
+        "سکه امامی",
+        "نیم سکه",
+        "ربع سکه"
+      ]
+    },
+    "summary_market_matches": {
+      "gold": [
+        "سکه",
+        "سکه امامی",
+        "نیم سکه"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "قیمت",
+      "اعلام شد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [
+      "سکه",
+      "سکه امامی",
+      "نیم سکه",
+      "ربع سکه"
+    ],
+    "currency_matches": [],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true,
@@ -2817,70 +2799,6 @@
     "duplicate_count": 1
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت طلا امروز شنبه ۵ دی ۱۴۰۵",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316811-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C",
-    "summary": "قیمت طلا امروز بدون تغییر نسبت به روز گذشته، 3,637 (سه هزار و ششصد و سی و هفت) دلار نرخ گذاری شد.",
-    "published": "Sat, 26 Dec 2026 07:56:08 +0000",
-    "collected_at": "2026-12-26T14:18:45.159602+03:30",
-    "filter_market_score": 18,
-    "market_score": 25,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "نرخ",
-      "تغییر"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
     "source": "تابناک",
     "title": "طلای آبشده را به این شرط بخرید",
     "link": "https://tabnak.ir/fa/news/4210751/%D8%B7%D9%84%D8%A7%DB%8C-%D8%A2%D8%A8%D8%B4%D8%AF%D9%87-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D9%86-%D8%B4%D8%B1%D8%B7-%D8%A8%D8%AE%D8%B1%DB%8C%D8%AF",
@@ -3245,6 +3163,133 @@
     "duplicate_count": 1
   },
   {
+    "source": "ایسنا",
+    "title": "جنگ بیش از ۱۶ میلیارد دلار هزینه اضافی به انگلیسی ها تحمیل کرد",
+    "link": "https://www.isna.ir/news/1405100804843/%D8%AC%D9%86%DA%AF-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B1%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%A7%D8%B6%D8%A7%D9%81%DB%8C-%D8%A8%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C-%D9%87%D8%A7-%D8%AA%D8%AD%D9%85%DB%8C%D9%84-%DA%A9%D8%B1%D8%AF",
+    "summary": "تحلیل جدیدی که روز سه شنبه منتشر شد، نشان می دهد رانندگان و کسب وکارها در انگلیس در سال جاری، به دلیل تجاوز نظامی آمریکا به ایران، بیش از ۱۳.۱ میلیارد پوند (۱۶.۷ میلیارد دلار) بابت هزینه های اضافی سوخت پرداخت کرده اند.",
+    "published": "Tue, 29 Dec 2026 18:45:00 GMT",
+    "collected_at": "2026-12-29T22:34:27.733182+03:30",
+    "filter_market_score": 17,
+    "market_score": 23,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "پوند"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار",
+        "پوند"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [
+      "جنگ"
+    ],
+    "signal_matches": [
+      "تحلیل"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار",
+      "پوند"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "جنگ"
+    ],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "دنیای اقتصاد",
+    "title": "پیش بینی بورس فردا چهارشنبه ۹ دی ماه ۱۴۰۵/ عرضه صف های خرید نشانه چیست؟",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317622-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%DB%B9-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B9%D8%B1%D8%B6%D9%87-%D8%B5%D9%81-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%DB%8C%D8%AF-%D9%86%D8%B4%D8%A7%D9%86%D9%87-%DA%86%DB%8C%D8%B3%D8%AA",
+    "summary": "انتظار غالب برای چهارشنبه همچنان مثبت است. ممکن است شاخص کل نتواند به اندازه رشد ۴۰۸ هزار واحدی امروز افزایش پیدا کند، اما تا زمانی که تقاضا در بازار حضور داشته باشد و ارزش معاملات در سطح مناسبی حفظ شود، نمی توان از اختلال جدی در روند صعودی صحبت کرد.",
+    "published": "Tue, 29 Dec 2026 18:28:26 +0000",
+    "collected_at": "2026-12-29T22:34:52.314171+03:30",
+    "filter_market_score": 19,
+    "market_score": 22,
+    "market_matches": {
+      "stock": [
+        "بورس",
+        "شاخص کل",
+        "ارزش معاملات"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "شاخص کل",
+        "ارزش معاملات"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "پیش‌بینی",
+      "پیش بینی",
+      "عرضه",
+      "افزایش",
+      "رشد",
+      "صعود",
+      "معاملات",
+      "تقاضا",
+      "روند"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس",
+      "شاخص کل",
+      "ارزش معاملات"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
     "source": "دنیای اقتصاد",
     "title": "کاهش شکاف ارزی",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%84-%D8%A7%D8%B1%D8%B2-116/4316944-%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%DA%A9%D8%A7%D9%81-%D8%A7%D8%B1%D8%B2%DB%8C",
@@ -3550,6 +3595,69 @@
     "duplicate_count": 1
   },
   {
+    "source": "دنیای اقتصاد",
+    "title": "ورود ۳۱ همت پول حقیقی در ۴ روز؛ بودجه ۱۴۰۶ چه پیامی برای بازار سرمایه دارد؟ +فیلم",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317574-%D9%88%D8%B1%D9%88%D8%AF-%DB%B3%DB%B1-%D9%87%D9%85%D8%AA-%D9%BE%D9%88%D9%84-%D8%AD%D9%82%DB%8C%D9%82%DB%8C-%D8%AF%D8%B1-%DB%B4-%D8%B1%D9%88%D8%B2-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%DA%86%D9%87-%D9%BE%DB%8C%D8%A7%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%A7%D8%B1%D8%AF-%D9%81%DB%8C%D9%84%D9%85",
+    "summary": "در برنامه نبض بورس، جهش ۴۰۹ هزار واحدی شاخص کل، سبزپوشی ۹۱ درصد نمادها و ورود ۳۱ همت پول حقیقی در روزهای ابتدایی زمستان بررسی شد.",
+    "published": "Tue, 29 Dec 2026 15:39:45 +0000",
+    "collected_at": "2026-12-29T22:34:52.314501+03:30",
+    "filter_market_score": 17,
+    "market_score": 21,
+    "market_matches": {
+      "stock": [
+        "بازار سرمایه",
+        "بورس",
+        "شاخص کل"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بازار سرمایه"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس",
+        "شاخص کل"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "بودجه"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [
+      "جهش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بازار سرمایه",
+      "بورس",
+      "شاخص کل"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [
+      "بودجه"
+    ],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل اقتصادی",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
     "source": "ایسنا",
     "title": "یونسکو ۲۷۰ هزار دلار برای حمایت از آسیب دیدگان جنگ در ایران اختصاص داد",
     "link": "https://www.isna.ir/news/1405100502427/%DB%8C%D9%88%D9%86%D8%B3%DA%A9%D9%88-%DB%B2%DB%B7%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5",
@@ -3773,61 +3881,6 @@
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
       "عامل پراثر اقتصادی یا سیاسی",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "بورس پرواز کرد",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4316837-%D8%A8%D9%88%D8%B1%D8%B3-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%DA%A9%D8%B1%D8%AF",
-    "summary": "دنیای اقتصاد: بورس تهران نخستین روز معاملاتی زمستان را درحالی آغاز کرد که پس از دو سال دامنه نوسان بورس به 5درصد افزایش یافت.",
-    "published": "Sat, 26 Dec 2026 07:45:53 +0000",
-    "collected_at": "2026-12-26T14:18:45.159626+03:30",
-    "filter_market_score": 16,
-    "market_score": 19,
-    "market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "نوسان",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
     ],
@@ -4555,59 +4608,6 @@
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
       "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "ایسنا",
-    "title": "تشدید الزامات ترانزیتی ترکیه/ صدور سند ترانزیتی جدید برای هر کامیون ۱۰۰ دلار",
-    "link": "https://www.isna.ir/news/1405100502183/%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%D8%A7%D9%84%D8%B2%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%AA%DB%8C-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%B5%D8%AF%D9%88%D8%B1-%D8%B3%D9%86%D8%AF-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%AA%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%87%D8%B1",
-    "summary": "رئیس هیات مدیره انجمن شرکت های حمل ونقل بین المللی از افزایش الزامات گمرکی ترکیه برای کامیون های ایرانی خبر داد و اعلام کرد: کامیون هایی که فاقد کارنه تیر هستند برای ورود و انجام عملیات ترانزیتی در خاک ترکیه باید از اسناد ترانزیتی جایگزین از جمله سند T1، استفاده کنند. سندی که هزینه تهیه آن در شرایط فعلی از حداقل ۱۰۰ دلار آغاز می شود.",
-    "published": "Sat, 26 Dec 2026 10:18:47 GMT",
-    "collected_at": "2026-12-26T14:18:20.896206+03:30",
-    "filter_market_score": 12,
-    "market_score": 17,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "امتیاز کمکی مرحله فیلتر"
@@ -5575,6 +5575,54 @@
     "market_count": 1,
     "ranking_reasons": [
       "ارتباط بازار در خلاصه",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "شرط بندی های پرریسک شرکت ترامپ برای بقا/ شبکه اجتماعی Truth Social در سرازیری سقوط است؟",
+    "link": "https://www.khabaronline.ir/tiny/news-2320510",
+    "summary": "شرکت رسانه ای دونالد ترامپ، مالک شبکه اجتماعی Truth Social، با وجود گسترش فعالیت های خود همچنان با زیان های سنگین و کاهش ارزش سهام روبه رو است. درآمد اندک این شرکت در مقایسه با هزینه ها و سرمایه گذاری های گسترده اش پرسش هایی درباره آینده تجاری آن به میان آورده است.",
+    "published": "Tue, 29 Dec 2026 18:45:00 +0000",
+    "collected_at": "2026-12-29T22:35:05.744442+03:30",
+    "filter_market_score": 7,
+    "market_score": 10,
+    "market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "stock": [
+        "سهام"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "سقوط",
+      "کاهش"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "سهام"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true,
