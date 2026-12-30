@@ -410,6 +410,78 @@
   },
   {
     "source": "دنیای اقتصاد",
+    "title": "موافقت سازمان بورس با افزایش ۱۰۰ درصدی سقف صندوق ارزی «ملی کیمیا» / ظرفیت صندوق به ۲۰ میلیون دلار رسید",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B1-104/4317709-%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%AA-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%D8%A8%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B1%DB%B0%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%B3%D9%82%D9%81-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D8%B1%D8%B2%DB%8C-%D9%85%D9%84%DB%8C-%DA%A9%DB%8C%D9%85%DB%8C%D8%A7-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A8%D9%87-%DB%B2%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF",
+    "summary": "سازمان بورس و اوراق بهادار با افزایش ۱۰۰ درصدی سقف صندوق سرمایه گذاری ارزی «ملی کیمیا» موافقت کرد. به این ترتیب، ظرفیت این صندوق از ۱۰ میلیون دلار به ۲۰ میلیون دلار افزایش یافت و متقاضیان می توانند با سرمایه گذاری حداقل ۱۰۰ دلار تا حداکثر یک میلیون دلار، از بازدهی سالانه پیش بینی شده ۵ درصد ارزی و معافیت مالیاتی این صندوق بهره مند شوند.",
+    "published": "Wed, 30 Dec 2026 05:08:00 +0000",
+    "collected_at": "2026-12-30T10:32:43.603573+03:30",
+    "filter_market_score": 31,
+    "market_score": 36,
+    "market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ],
+      "stock": [
+        "بورس"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ],
+      "stock": [
+        "بورس"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار",
+        "ارز"
+      ],
+      "stock": [
+        "بورس"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش",
+      "پیش‌بینی",
+      "پیش بینی",
+      "بازدهی"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار",
+      "ارز"
+    ],
+    "stock_matches": [
+      "بورس"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 2,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "ارتباط با چند بازار",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "دنیای اقتصاد",
     "title": "پیش بینی قیمت طلا، سکه و دلار امروز یکشنبه ۶ دی ۱۴۰۵/ نرخ دلار به کدام سمت می رود؟",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317043-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%D9%86%D8%B1%D8%AE-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%DA%A9%D8%AF%D8%A7%D9%85-%D8%B3%D9%85%D8%AA-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF",
     "summary": "در معاملات روز یکشنبه، محدوده ۲۸۶ هزار تا ۲۸۶ هزار و ۵۰۰ تومان نخستین سطح حمایتی دلار آزاد محسوب می شود که این محدوده از نظر تکنیکال اهمیت دارد و می تواند یکی از نقاط تعیین کننده در ارزیابی میزان تقاضای بازار باشد.",
@@ -474,92 +546,6 @@
     "ranking_reasons": [
       "ارتباط بازار در عنوان",
       "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "چرا بیت کوین نتوانست کانال 50 هزار دلاری را حفظ کند؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%84-%D8%A7%D8%B1%D8%B2-116/4316949-%DA%86%D8%B1%D8%A7-%D8%A8%DB%8C%D8%AA-%DA%A9%D9%88%DB%8C%D9%86-%D9%86%D8%AA%D9%88%D8%A7%D9%86%D8%B3%D8%AA-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%B1%D8%A7-%D8%AD%D9%81%D8%B8-%DA%A9%D9%86%D8%AF",
-    "summary": "نوسان های تازه در بازار جهانی رمزارزها که برای بسیاری از سرمایه گذاران خرد ایرانی در کنار بازارهایی مانند طلا و ارز به عنوان یک ابزار پوشش ریسک تورمی دنبال می شود، بار دیگر نشان داد که این دارایی دیجیتال تا چه اندازه در برابر تغییر جهت نقدینگی و خبرهای زیرساختی آسیب پذیر است. درحالی که بخشی از معامله گران در تعطیلات سال نو میلادی انتظار بازگشت پرقدرت بیت کوین به بالای کانال روانی ۵۰ هزار دلار را داشتند، کاهش حجم معاملات، برآیند منفی صندوق های بورسی در دسامبر و دو حادثه امنیتی همزمان باعث شد این رشد بسیار کوتاه مدت باشد.",
-    "published": "Sat, 26 Dec 2026 20:30:00 +0000",
-    "collected_at": "2026-12-27T00:09:56.157617+03:30",
-    "filter_market_score": 31,
-    "market_score": 36,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار",
-        "ارز"
-      ],
-      "stock": [
-        "بورس"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار",
-        "ارز"
-      ],
-      "stock": [
-        "بورس"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "تورم",
-      "نقدینگی"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش",
-      "رشد",
-      "نوسان",
-      "معاملات",
-      "تغییر"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [
-      "دلار",
-      "ارز"
-    ],
-    "stock_matches": [
-      "بورس"
-    ],
-    "high_impact_matches": [
-      "تورم"
-    ],
-    "medium_impact_matches": [
-      "نقدینگی"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 3,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "عامل اقتصادی",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
       "ارتباط با چند بازار",
@@ -637,92 +623,6 @@
       "عامل اقتصادی",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "عقب نشینی ریسک در بازارهای جهانی",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%84-%D8%A7%D8%B1%D8%B2-116/4316939-%D8%B9%D9%82%D8%A8-%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%B1%DB%8C%D8%B3%DA%A9-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C",
-    "summary": "بازارهای جهانی در فاصله ۱۸ تا ۲۵ دسامبر، تحت تاثیر مجموعه ای از عوامل اقتصادی، سیاسی و ژئوپلیتیک، هفته ای همراه با نوسان را پشت سر گذاشتند. تحولات خاورمیانه و نگرانی از اختلال در عرضه انرژی، انتظارات مربوط به افزایش نرخ بهره در سال ۲۰۲۷، تداوم فشارهای تورمی در آمریکا و تحولات روابط تجاری واشنگتن و پکن، از مهم ترین عوامل اثرگذار بر روند بازارها در این دوره بودند. علاوه بر این عوامل، انتشار داده های تورمی آمریکا و تصمیم های بانک های مرکزی اقتصادهای بزرگ نیز بر انتظارات سرمایه گذاران و جهت حرکت بازار ارز، اوراق قرضه و دارایی های ریسک پذیر اثر گذاشت. در این میان، کاهش نسبی تنش های ژئوپلیتیک و تمدید توافق تجاری آمریکا و چین به بهبود فضای ریسک پذیری و رشد نسبی بازارهای سهام و رمزارزها کمک کرد. با این حال، نگرانی از تداوم تورم و احتمال افزایش بیشتر نرخ بهره، بازده اوراق قرضه را در سطوح بالا نگه داشت و به تقویت دلار و تضعیف نسبی برخی ارزهای اصلی منجر شد.",
-    "published": "Sat, 26 Dec 2026 20:30:00 +0000",
-    "collected_at": "2026-12-27T00:09:56.157649+03:30",
-    "filter_market_score": 31,
-    "market_score": 34,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "بازار ارز",
-        "ارز"
-      ],
-      "stock": [
-        "سهام"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "بازار ارز",
-        "ارز"
-      ],
-      "stock": [
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "نرخ بهره",
-      "تورم",
-      "بازده اوراق",
-      "بازده اوراق قرضه"
-    ],
-    "major_event_matches": [
-      "تحولات خاورمیانه"
-    ],
-    "signal_matches": [
-      "افزایش",
-      "کاهش",
-      "رشد",
-      "نوسان",
-      "نرخ",
-      "عرضه",
-      "تصمیم",
-      "توافق",
-      "داده",
-      "روند"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "بازار ارز",
-      "ارز"
-    ],
-    "stock_matches": [
-      "سهام"
-    ],
-    "high_impact_matches": [
-      "نرخ بهره",
-      "تورم"
-    ],
-    "medium_impact_matches": [
-      "بازده اوراق"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true,
@@ -1279,74 +1179,6 @@
       "ارتباط بازار در خلاصه",
       "نشانه اطلاعات کاربردی بازار",
       "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "مشرق",
-    "title": "سومین صندوق ارزی با هدف جذب دلارهای خانگی از راه رسید",
-    "link": "https://www.mashreghnews.ir/news/1861880/%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%87%D8%AF%D9%81-%D8%AC%D8%B0%D8%A8-%D8%AF%D9%84%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AE%D8%A7%D9%86%DA%AF%DB%8C-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%B1%D8%B3%DB%8C%D8%AF",
-    "summary": "سومین صندوق ارزی بازار سرمایه با بازدهی پیش بینی شده ۵ درصدی و تسویه دلاری راه اندازی می شود.",
-    "published": "Sat, 26 Dec 2026 14:10:00 GMT",
-    "collected_at": "2026-12-26T20:16:57.480320+03:30",
-    "filter_market_score": 26,
-    "market_score": 31,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ],
-      "stock": [
-        "بازار سرمایه"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ],
-      "stock": [
-        "بازار سرمایه"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "پیش‌بینی",
-      "پیش بینی",
-      "بازدهی"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "ارز"
-    ],
-    "stock_matches": [
-      "بازار سرمایه"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
       "امتیاز کمکی مرحله فیلتر"
     ],
     "ranking_applied": true,
@@ -1913,6 +1745,68 @@
       "سهام",
       "بازار سهام",
       "شاخص کل"
+    ],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "نشانه اطلاعات کاربردی بازار",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
+    "source": "خبرآنلاین اقتصادی",
+    "title": "بورس معاملات چهارشنبه را صعودی آغاز کرد / شاخص کل به ارتفاع ۱۱ میلیون و ۸۵۴ هزار واحد رسید",
+    "link": "https://www.khabaronline.ir/tiny/news-2320638",
+    "summary": "شاخص کل بورس در معاملات امروز چهارشنبه ۹ دی با رشد ۲۴۷ هزار واحدی به ارتفاع ۱۱ میلیون و ۸۵۴ هزار واحد رسید و شاخص هم وزن نیز صعودی شد.",
+    "published": "Wed, 30 Dec 2026 06:42:19 +0000",
+    "collected_at": "2026-12-30T10:32:58.313996+03:30",
+    "filter_market_score": 26,
+    "market_score": 27,
+    "market_matches": {
+      "stock": [
+        "بورس",
+        "شاخص کل",
+        "شاخص هم وزن"
+      ]
+    },
+    "title_market_matches": {
+      "stock": [
+        "بورس",
+        "شاخص کل"
+      ]
+    },
+    "summary_market_matches": {
+      "stock": [
+        "بورس",
+        "شاخص کل",
+        "شاخص هم وزن"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "صعود",
+      "معاملات",
+      "رشد"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [],
+    "stock_matches": [
+      "بورس",
+      "شاخص کل",
+      "شاخص هم وزن"
     ],
     "high_impact_matches": [],
     "medium_impact_matches": [],
@@ -2927,68 +2821,6 @@
     "duplicate_count": 1
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "آغاز سبز بورس در زمستان",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4316933-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B3%D8%A8%D8%B2-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86",
-    "summary": "بورس تهران زمستان امسال را با ثبت رکوردی تاریخی آغاز کرد. تا پایان معاملات پنجم دی، شاخص کل با رشد 191درصدی از ابتدای سال همراه شده است و رشد پرقدرت نماگرهای سهامی در نخستین روز دی ماه، بازدهی شاخص کل را از تمام رکوردهای سالانه پیشین فراتر برد.",
-    "published": "Sat, 26 Dec 2026 20:30:00 +0000",
-    "collected_at": "2026-12-27T00:09:56.157464+03:30",
-    "filter_market_score": 20,
-    "market_score": 24,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "شاخص کل",
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد",
-      "رکورد",
-      "معاملات",
-      "بازدهی"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "شاخص کل",
-      "سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
     "source": "مشرق",
     "title": "شاخص بورس کانال ۱۱ میلیون واحدی را فتح کرد",
     "link": "https://www.mashreghnews.ir/news/1862273/%D8%B4%D8%A7%D8%AE%D8%B5-%D8%A8%D9%88%D8%B1%D8%B3-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%DB%B1%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF%DB%8C-%D8%B1%D8%A7-%D9%81%D8%AA%D8%AD-%DA%A9%D8%B1%D8%AF",
@@ -3223,69 +3055,6 @@
       "شاخص کل",
       "ارزش معاملات"
     ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "کاهش شکاف ارزی",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%BE%D9%88%D9%84-%D8%A7%D8%B1%D8%B2-116/4316944-%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%DA%A9%D8%A7%D9%81-%D8%A7%D8%B1%D8%B2%DB%8C",
-    "summary": "روز شنبه پنجم دی ماه، نرخ دلار در بازار آزاد با کاهش سه هزارتومانی معادل حدود یک درصد، به ۲۸۶هزار و ۵۰۰تومان رسید. به این ترتیب، اسکناس آمریکایی در نخستین روز معاملاتی هفته، ضمن فاصله گرفتن دوباره از مرز ۲۹۰هزار تومان، به سطح قیمتی ثبت شده در ۲۳آذرماه بازگشت. روز شنبه، فاصله میان قیمت آزاد و قیمت حواله دلار به کمتر از 40 درصد رسید که پایین ترین مقدار از ابتدای آذرماه تاکنون است. نرخ حواله دلار از ابتدای تیر ماه تا کنون در مسیر صعودی قرار دارد و روز گذشته 205 هزار و 594 تومان گزارش شد.",
-    "published": "Sat, 26 Dec 2026 20:30:00 +0000",
-    "collected_at": "2026-12-27T00:09:56.157557+03:30",
-    "filter_market_score": 19,
-    "market_score": 22,
-    "market_matches": {
-      "currency": [
-        "ارز",
-        "دلار",
-        "نرخ دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "نرخ دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش",
-      "صعود",
-      "قیمت",
-      "نرخ",
-      "معاملات",
-      "گزارش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز",
-      "دلار",
-      "نرخ دلار"
-    ],
-    "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": true,
@@ -4338,65 +4107,6 @@
     "medium_impact_matches": [
       "نقدینگی",
       "بودجه"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "گره کور ۱۴ ساله صنعت فولاد",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%85%D8%B9%D8%AF%D9%86-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%85%D8%B9%D8%AF%D9%86%DB%8C-4/4316968-%DA%AF%D8%B1%D9%87-%DA%A9%D9%88%D8%B1-%D8%B3%D8%A7%D9%84%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D9%81%D9%88%D9%84%D8%A7%D8%AF",
-    "summary": "14 سال پیش وزیر وقت صنعت، معدن و تجارت در سومین همایش چشم انداز صنعت فولاد و معدن ایران به میزبانی گروه رسانه ای «دنیای اقتصاد»، از تولیدکنندگان خواست نگاه خود را از بازار داخلی فراتر ببرند و با افزایش صادرات، ارزآوری بیشتری برای کشور ایجاد کنند. این درخواست در شرایطی مطرح می شد که ارزش صادرات فولاد ایران به یک میلیارد و ۵۰۰ میلیون دلار رسیده بود، اما تراز تجاری این صنعت همچنان منفی بود. فعالان فولادی نیز از تاخیر در اجرای طرح های توسعه ای، کمبود مواد اولیه، دشواری تامین مالی و قیمت گذاری دستوری به عنوان موانع اصلی فعالیت این صنعت انتقاد کردند. حالا در سال ۱۴۰۵ اگرچه صنعت فولاد ایران از نظر حجم تولید و جایگاه جهانی رشد کرده است اما تداوم برخی از همین چالش ها نشان می دهد بخشی از مطالبات آن روزها همچنان بی پاسخ مانده است.",
-    "published": "Sat, 26 Dec 2026 20:30:00 +0000",
-    "collected_at": "2026-12-27T00:09:56.157448+03:30",
-    "filter_market_score": 13,
-    "market_score": 18,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "تراز تجاری",
-      "صادرات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "رشد",
-      "چشم‌انداز",
-      "چشم انداز",
-      "قیمت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [
-      "تراز تجاری",
-      "صادرات"
     ],
     "has_numeric_evidence": true,
     "market_count": 1,
@@ -5511,6 +5221,51 @@
     "duplicate_count": 1
   },
   {
+    "source": "تابناک",
+    "title": "شیر ایرانی ۲۰ هزار دلار به جیب زد!",
+    "link": "https://tabnak.ir/fa/news/4211487/%D8%B4%DB%8C%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%DB%B2%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AC%DB%8C%D8%A8-%D8%B2%D8%AF",
+    "summary": "محمد هیبتی ملقب به شیر ایرانی با شکست پاول گاردیف، فایتر هفتم رنکینگ سبک وزن سازمان ACA روسیه، جایزه ۲۰ هزاردلاری بهترین مبارز شب را به دست آورد.",
+    "published": "Wed, 30 Dec 2026 06:36:34 +0000",
+    "collected_at": "2026-12-30T10:33:16.076919+03:30",
+    "filter_market_score": 6,
+    "market_score": 12,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "عراق رقیب استقلال شد؛ پیشنهاد 1 میلیون دلاری از بصره رسید",
     "link": "https://www.khabaronline.ir/tiny/news-2319885",
@@ -6107,96 +5862,6 @@
     "stock_matches": [
       "سهام"
     ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "ایسنا",
-    "title": "آمادگی فارس برای توسعه همکاری های اقتصادی و گردشگری با پاکستان",
-    "link": "https://www.isna.ir/news/1405100502502/%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D9%88-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86",
-    "summary": "استاندار فارس، پیوندهای تاریخی، دینی و عاطفی ایران و پاکستان را ناگسستنی خواند و از آمادگی کامل این استان برای توسعه همکاری های اقتصادی، تجاری، دانشگاهی و گردشگری سلامت در چارچوب هدف گذاری مبادلات ۱۰ میلیارد دلاری دو کشور خبر داد.",
-    "published": "Sat, 26 Dec 2026 19:27:34 GMT",
-    "collected_at": "2026-12-27T00:09:30.083616+03:30",
-    "filter_market_score": 5,
-    "market_score": 9,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 5,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1
-  },
-  {
-    "source": "ایسنا",
-    "title": "مدیرکل آموزش و پرورش: مازندرانی ها در ژیمنازیاد جهان ۱۵ مدال کسب کردند",
-    "link": "https://www.isna.ir/news/1405100502510/%D9%85%D8%AF%DB%8C%D8%B1%DA%A9%D9%84-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88-%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B1-%DA%98%DB%8C%D9%85%D9%86%D8%A7%D8%B2%DB%8C%D8%A7%D8%AF-%D8%AC%D9%87%D8%A7%D9%86-%DB%B1%DB%B5-%D9%85%D8%AF%D8%A7%D9%84",
-    "summary": "مدیرکل آموزش و پرورش مازندران اعلام کرد: دانش آموزان ورزشکار مازندران در بیستمین دوره ژیمنازیاد دانش آموزان زیر ۱۸ سال جهان ۲۰۲۶ در برزیل با کسب ۱۵ مدال شامل ۷ طلا، ۴ نقره و ۴ برنز، پس از تهران رتبه دوم استان های کشور را به دست آوردند.",
-    "published": "Sat, 26 Dec 2026 19:54:55 GMT",
-    "collected_at": "2026-12-27T00:09:30.083502+03:30",
-    "filter_market_score": 5,
-    "market_score": 9,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 5,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
     "high_impact_matches": [],
     "medium_impact_matches": [],
     "has_numeric_evidence": true,
