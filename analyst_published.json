@@ -119140,10 +119140,10 @@
     "content_signature": "7fb0b3b0b436a3000ffd17e2e5bca3aa843a1599bf5197e804bcfe88840c6371",
     "first_seen_at": "2026-12-30T18:24:02.374276+03:30",
     "telegram_parts_sent": [
-      false
+      true
     ],
     "telegram_part_message_ids": [
-      null
+      5535
     ],
     "errors": [
       {
@@ -119161,7 +119161,7 @@
     ],
     "eitaa_last_success_at": "2026-12-30T18:24:07.106291+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-30T18:24:07.183907+03:30",
+    "eitaa_sent_at": "2026-12-31T00:34:19.093592+03:30",
     "eitaa_message_id": 190120711,
     "group_parts_sent": [
       true
@@ -119171,8 +119171,13 @@
     ],
     "group_last_success_at": "2026-12-30T18:24:08.012526+03:30",
     "group_sent": true,
-    "group_sent_at": "2026-12-30T18:24:08.088796+03:30",
-    "group_message_id": 5276
+    "group_sent_at": "2026-12-31T00:34:19.175460+03:30",
+    "group_message_id": 5276,
+    "telegram_last_success_at": "2026-12-31T00:34:18.933433+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-31T00:34:19.014415+03:30",
+    "telegram_message_id": 5535,
+    "published_at": "2026-12-31T00:34:19.255383+03:30"
   },
   "https://t.me/PayamElyaskordi/27089": {
     "item": {
@@ -120202,7 +120207,7 @@
     ],
     "telegram_last_success_at": "2026-12-30T18:24:50.828574+03:30",
     "telegram_sent": true,
-    "telegram_sent_at": "2026-12-30T18:24:50.905656+03:30",
+    "telegram_sent_at": "2026-12-31T00:34:24.548881+03:30",
     "telegram_message_id": 5526,
     "eitaa_parts_sent": [
       true
@@ -120212,13 +120217,13 @@
     ],
     "eitaa_last_success_at": "2026-12-30T18:24:51.755748+03:30",
     "eitaa_sent": true,
-    "eitaa_sent_at": "2026-12-30T18:24:51.832158+03:30",
+    "eitaa_sent_at": "2026-12-31T00:34:24.629025+03:30",
     "eitaa_message_id": 190120820,
     "group_parts_sent": [
-      false
+      true
     ],
     "group_part_message_ids": [
-      null
+      5302
     ],
     "errors": [
       {
@@ -120227,6 +120232,220 @@
         "time": "2026-12-30T18:24:54.761561+03:30",
         "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       }
-    ]
+    ],
+    "group_last_success_at": "2026-12-31T00:34:25.045174+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-31T00:34:25.123265+03:30",
+    "group_message_id": 5302,
+    "published_at": "2026-12-31T00:34:25.201493+03:30"
+  },
+  "https://t.me/PayamElyaskordi/27091": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "امشب ساعت ۲۲:۳۰ نگاه بازار طلای جهانی به فدرال رزرو",
+      "summary": "امشب ساعت ۲۲:۳۰ نگاه بازار طلای جهانی به فدرال رزرو \nصورتجلسه نشست ۹ دسامبر منتشر میشه(جلسه قبلی) و بازار دنبال یه سرنخه: افزایش نرخ بهره در ژانویه (ماه جدید)چقدر جدیه؟\n سیگنال ادامه افزایش نرخ بهره = فشار فروش روی اونس\n سیگنال توقف افزایش نرخ بهره = خبر مثبت برای طلا\n نکته:البته طلای جهانی تو این چند روز که ریزش داشته و به بیانیه فدرال رزرو خوش بین نیست. \n @payamelyaskordi ✅",
+      "full_text": "امشب ساعت ۲۲:۳۰ نگاه بازار طلای جهانی به فدرال رزرو \nصورتجلسه نشست ۹ دسامبر منتشر میشه(جلسه قبلی) و بازار دنبال یه سرنخه: افزایش نرخ بهره در ژانویه (ماه جدید)چقدر جدیه؟\n سیگنال ادامه افزایش نرخ بهره = فشار فروش روی اونس\n سیگنال توقف افزایش نرخ بهره = خبر مثبت برای طلا\n نکته:البته طلای جهانی تو این چند روز که ریزش داشته و به بیانیه فدرال رزرو خوش بین نیست. \n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/27091",
+      "analysis_score": 22,
+      "market_matches": [
+        "طلا",
+        "اونس",
+        "نرخ بهره",
+        "فدرال رزرو"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "ریزش",
+        "فروش",
+        "نرخ"
+      ],
+      "market_groups": [
+        "gold",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 378,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-31T00:33:41.508038+03:30"
+    },
+    "content_signature": "37000912c2311436eab8cc01f8e02d2773cc6e849f1d97a2263df71c5a8ab759",
+    "first_seen_at": "2026-12-31T00:34:19.339510+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5536
+    ],
+    "telegram_last_success_at": "2026-12-31T00:34:19.677318+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-31T00:34:19.756728+03:30",
+    "telegram_message_id": 5536,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      190177239
+    ],
+    "eitaa_last_success_at": "2026-12-31T00:34:20.328322+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-31T00:34:20.406197+03:30",
+    "eitaa_message_id": 190177239,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5299
+    ],
+    "group_last_success_at": "2026-12-31T00:34:20.846890+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-31T00:34:20.925019+03:30",
+    "group_message_id": 5299,
+    "published_at": "2026-12-31T00:34:21.004127+03:30"
+  },
+  "https://t.me/PayamElyaskordi/27093": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "امشب ساعت ۲۲:۳۰ نگاه بازار طلای جهانی به فدرال رزرو صورتجلسه نشست ۹ دسامبر منتشر میشه(جلسه قبلی) و بازار دنبال یه سرن...",
+      "summary": "امشب ساعت ۲۲:۳۰ نگاه بازار طلای جهانی به فدرال رزرو صورتجلسه نشست ۹ دسامبر منتشر میشه(جلسه قبلی) و بازار دنبال یه سرنخه: افزایش نرخ بهره در ژانویه (ماه جدید)چقدر جدیه؟ سیگنال ادامه افزایش نرخ بهره = فشار فروش روی اونس سیگنال توقف افزایش نرخ بهره = خبر مثبت…",
+      "full_text": "امشب ساعت ۲۲:۳۰ نگاه بازار طلای جهانی به فدرال رزرو صورتجلسه نشست ۹ دسامبر منتشر میشه(جلسه قبلی) و بازار دنبال یه سرنخه: افزایش نرخ بهره در ژانویه (ماه جدید)چقدر جدیه؟ سیگنال ادامه افزایش نرخ بهره = فشار فروش روی اونس سیگنال توقف افزایش نرخ بهره = خبر مثبت…",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/27093",
+      "analysis_score": 20,
+      "market_matches": [
+        "طلا",
+        "اونس",
+        "نرخ بهره",
+        "فدرال رزرو"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "فروش",
+        "نرخ"
+      ],
+      "market_groups": [
+        "gold",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 257,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-31T00:33:41.510877+03:30"
+    },
+    "content_signature": "d0a6773845a6a53ebe15343d28ede6724ea31065d27f30453a363cae8f7a8a1f",
+    "first_seen_at": "2026-12-31T00:34:21.085948+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5537
+    ],
+    "telegram_last_success_at": "2026-12-31T00:34:21.420416+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-31T00:34:21.500731+03:30",
+    "telegram_message_id": 5537,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      190177243
+    ],
+    "eitaa_last_success_at": "2026-12-31T00:34:22.085334+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-31T00:34:22.162961+03:30",
+    "eitaa_message_id": 190177243,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5300
+    ],
+    "group_last_success_at": "2026-12-31T00:34:22.566263+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-31T00:34:22.643846+03:30",
+    "group_message_id": 5300,
+    "published_at": "2026-12-31T00:34:22.721550+03:30"
+  },
+  "https://t.me/PayamElyaskordi/27094": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "همتی: کسانی که دلار می خرند با افزایش قیمت فکر میکنند سود می کنند.",
+      "summary": "همتی: کسانی که دلار می خرند با افزایش قیمت فکر میکنند سود می کنند. قیمت دلار متناسب با تورم بالا می رود بنابراین شما فقط ضرر نمی کنید سودی در کار نیست\n\n ما دنبال سود نیستیم آقای همتی، داریم با حقوق امروز برای خرید آرزوهای دیروزمون می‌جنگیم .\n @payamelyaskordi ✅",
+      "full_text": "همتی: کسانی که دلار می خرند با افزایش قیمت فکر میکنند سود می کنند. قیمت دلار متناسب با تورم بالا می رود بنابراین شما فقط ضرر نمی کنید سودی در کار نیست\n\n ما دنبال سود نیستیم آقای همتی، داریم با حقوق امروز برای خرید آرزوهای دیروزمون می‌جنگیم .\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/27094",
+      "analysis_score": 17,
+      "market_matches": [
+        "دلار",
+        "تورم"
+      ],
+      "analysis_matches": [
+        "افزایش",
+        "خرید",
+        "قیمت"
+      ],
+      "market_groups": [
+        "currency",
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای استدلال",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "high",
+      "content_length": 261,
+      "content_complete_from_source": true,
+      "collected_at": "2026-12-31T00:33:41.512283+03:30"
+    },
+    "content_signature": "dcf752b8d25f73ada2b17273a8aa5d649810bf23723dc1f76677b481b4c4d2c8",
+    "first_seen_at": "2026-12-31T00:34:22.802811+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5538
+    ],
+    "telegram_last_success_at": "2026-12-31T00:34:23.150913+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2026-12-31T00:34:23.228360+03:30",
+    "telegram_message_id": 5538,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      190177245
+    ],
+    "eitaa_last_success_at": "2026-12-31T00:34:23.829412+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2026-12-31T00:34:23.906888+03:30",
+    "eitaa_message_id": 190177245,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5301
+    ],
+    "group_last_success_at": "2026-12-31T00:34:24.313900+03:30",
+    "group_sent": true,
+    "group_sent_at": "2026-12-31T00:34:24.392264+03:30",
+    "group_message_id": 5301,
+    "published_at": "2026-12-31T00:34:24.470662+03:30"
   }
 }
