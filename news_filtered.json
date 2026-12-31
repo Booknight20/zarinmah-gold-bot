@@ -502,65 +502,6 @@
     "filter_applied": true
   },
   {
-    "source": "ایسنا",
-    "title": "اختصاص ۴۴.۵ همت از مازاد نرخ ارز به منابع یارانه ها",
-    "link": "https://www.isna.ir/news/1405100603161/%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%DB%B4%DB%B4-%DB%B5-%D9%87%D9%85%D8%AA-%D8%A7%D8%B2-%D9%85%D8%A7%D8%B2%D8%A7%D8%AF-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
-    "summary": "در جدول تغییرات منابع لایحه بودجه سال ۱۴۰۶ کل کشور، در بخش «سایر منابع هدفمندسازی یارانه ها» با عنوان «منابع حاصل از مازاد ۲۸ هزار و ۵۰۰ تومان نرخ ارز از سهم دولت از صادرات نفت خام، میعانات گازی و خالص صادرات گاز و منابع ریالی حاصل از خطوط اعتباری (تسعیر به نرخ روز مرکز مبادله طلا و ارز)» به میزان ۴۴.۵ همت تعیین شده است.",
-    "published": "Sun, 27 Dec 2026 13:27:49 GMT",
-    "collected_at": "2026-12-27T17:17:59.761362+03:30",
-    "filter_market_score": 36,
-    "market_score": 36,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "ارز",
-        "نرخ ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز",
-        "نرخ ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "ارز",
-        "نرخ ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "ارز",
-        "نرخ ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "driver_matches": [
-      "نفت",
-      "صادرات نفت",
-      "بودجه",
-      "صادرات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "نرخ",
-      "صادرات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "مهر",
     "title": "بازار جهانی ارز؛ تقویت موقت یورو و پوند در برابر دلار",
     "link": "https://www.mehrnews.com/news/7057506/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B1%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%85%D9%88%D9%82%D8%AA-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D9%BE%D9%88%D9%86%D8%AF-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1",
@@ -1773,51 +1714,6 @@
     "filter_applied": true
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت دلار، یورو و درهم امروز یکشنبه ۶دی ۱۴۰۵/ کاهش قیمت دلار",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317062-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
-    "summary": "قیمت دلار در بازار آزاد امروز با کاهش نسبت به نرخ بسته شدن روز گذشته، 286,400 (دویست و هشتاد و شش هزار و چهارصد) تومان نرخ گذاری شد.",
-    "published": "Sun, 27 Dec 2026 10:55:20 +0000",
-    "collected_at": "2026-12-27T17:18:15.302464+03:30",
-    "filter_market_score": 23,
-    "market_score": 23,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "مهر",
     "title": "زمان معاملات بازار سهام از امروز ۳۰ دقیقه افزایش می یابد",
     "link": "https://www.mehrnews.com/news/7057517/%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D8%B2-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%AF%D9%82%DB%8C%D9%82%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%85%DB%8C-%DB%8C%D8%A7%D8%A8%D8%AF",
@@ -1902,49 +1798,6 @@
     "signal_matches": [
       "رکورد",
       "آمار"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "برای سرمایه گذاری سکه بخریم، طلای دست دوم یا شمش طلای ۲۴ عیار؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4317097-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B3%DA%A9%D9%87-%D8%A8%D8%AE%D8%B1%DB%8C%D9%85-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%AF%D9%88%D9%85-%DB%8C%D8%A7-%D8%B4%D9%85%D8%B4-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1",
-    "summary": "سکه بانکی، طلای آب شده، طلای دست دوم یا شمش طلا؟ هرکدام چه مزایا و معایبی دارند و تفاوت آن ها هنگام فروش چقدر اهمیت پیدا می کند؟ در این گزارش هزینه خرید، اصالت، نقدشوندگی و ریسک های هر چهار گزینه را بررسی می کنیم.",
-    "published": "Sun, 27 Dec 2026 11:38:00 +0000",
-    "collected_at": "2026-12-27T17:18:15.302376+03:30",
-    "filter_market_score": 21,
-    "market_score": 21,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۲۴ عیار",
-        "طلای 24 عیار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۲۴ عیار",
-        "طلای 24 عیار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا",
-        "طلای ۲۴ عیار",
-        "طلای 24 عیار"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "گزارش"
     ],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
@@ -3461,38 +3314,37 @@
     "filter_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "ابهام در تخصیص ارز واردات آیفون ۱۷ از مناطق آزاد/ چهار پرسش درباره رجیستری و عوارض",
-    "link": "https://www.khabaronline.ir/tiny/news-2319526",
-    "summary": "بررسی هانشان می دهد باوجود ممنوعیت ثبت سفارش آیفون۱۷در سرزمین اصلی، واردات این گوشی ازمسیر مناطق آزادبه مرحله تأیید تخصیص ارزرسید.",
-    "published": "Sun, 27 Dec 2026 13:32:43 +0000",
-    "collected_at": "2026-12-27T17:18:24.296909+03:30",
-    "filter_market_score": 10,
-    "market_score": 10,
+    "source": "مشرق",
+    "title": "محاصره دریایی ایران میلیاردها دلار هزینه روی دست آمریکا گذاشت",
+    "link": "https://www.mashreghnews.ir/news/1862830/%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%D9%87%D8%A7-%D8%AF%D9%84%D8%A7%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D9%88%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
+    "summary": "محاصره دریایی ایران به عملیاتی با میلیاردها دلار هزینه برای آمریکا تبدیل شده است.",
+    "published": "Thu, 31 Dec 2026 00:00:00 GMT",
+    "collected_at": "2026-12-31T05:03:10.780011+03:30",
+    "filter_market_score": 9,
+    "market_score": 9,
     "market_matches": {
       "currency": [
-        "ارز"
+        "دلار"
       ]
     },
     "title_market_matches": {
       "currency": [
-        "ارز"
+        "دلار"
       ]
     },
-    "summary_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
     "full_text_market_matches": {
       "currency": [
-        "ارز"
+        "دلار"
       ]
     },
-    "driver_matches": [
-      "واردات"
-    ],
+    "driver_matches": [],
     "major_event_matches": [],
-    "signal_matches": [
-      "واردات",
-      "ممنوعیت"
-    ],
+    "signal_matches": [],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
   },
@@ -3965,6 +3817,37 @@
     "filter_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "شکست جوکوویچ در فینال ۶ میلیون دلاری تورنمنت عربستان",
+    "link": "https://www.isna.ir/news/1405101005911/%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AC%D9%88%DA%A9%D9%88%D9%88%DB%8C%DA%86-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AA%D9%88%D8%B1%D9%86%D9%85%D9%86%D8%AA-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86",
+    "summary": "نواک جوکوویچ صرب در فینال جذاب و دیدنی تورنمنت ۶ پادشاه در ریاض عربستان مقابل لورنزو موزتی ایتالیایی تن به شکست داد.",
+    "published": "Wed, 30 Dec 2026 21:36:49 GMT",
+    "collected_at": "2026-12-31T05:02:37.114773+03:30",
+    "filter_market_score": 6,
+    "market_score": 6,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "مهر",
     "title": "دو کشتی گیر کردستانی فینالیست رقابت های قهرمانی کشور شدند",
     "link": "https://www.mehrnews.com/news/7059341/%D8%AF%D9%88-%DA%A9%D8%B4%D8%AA%DB%8C-%DA%AF%DB%8C%D8%B1-%DA%A9%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D9%81%DB%8C%D9%86%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
@@ -4116,37 +3999,6 @@
     "full_text_market_matches": {
       "currency": [
         "دلار"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "طنز: فروش گوجه با ضامن معتبر و سند ملکی؛ طلا بخریم یا سالاد شیراز؟",
-    "link": "https://www.khabaronline.ir/tiny/news-2319569",
-    "summary": "دیروز رفتم میوه فروشی محل، دیدم دکور مغازه کلا عوض شده. میوه فروش کت و شلوار ایتالیایی پوشیده، دستکش مخمل سفید دستش کرده و یک لوستر کریستال آویزان کرده بالای سر یک صندوق کوچک!",
-    "published": "Sun, 27 Dec 2026 13:45:52 +0000",
-    "collected_at": "2026-12-27T17:18:24.296846+03:30",
-    "filter_market_score": 6,
-    "market_score": 6,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {},
-    "full_text_market_matches": {
-      "gold": [
-        "طلا"
       ]
     },
     "driver_matches": [],

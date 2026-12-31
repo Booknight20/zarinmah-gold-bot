@@ -434,89 +434,6 @@
     "telegram_preview": "📰 محک دلاری رونق بورس\n\nارزش معاملات خرد بورس تهران در روز گذشته با ثبت رکوردی تازه به حدود ۱۱۰همت رسید؛ رقمی که با احتساب نرخ دلار ۲۹۴هزار تومانی، معادل ۳۷۳ میلیون دلار است. این میزان ارزش دلاری معاملات، بالاترین سطح از اردیبهشت۱۴۰۲ به شمار می رود و بار دیگر بحث درباره معیار مناسب سنجش رونق بازار سهام را مطرح کرده است. در شرایط تورمی، رشد اعداد ریالی لزوما به معنای افزایش واقعی تحرک بازار نیست و بررسی ارزش دلاری دادوستدها می تواند تصویر دقیق تری از تغییرات فعالیت بورس در گذر زمان ارائه دهد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%A8%D9%88%D8%B1%D8%B3-6/4317803-%D9%85%D8%AD%DA%A9-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%B1%D9%88%D9%86%D9%82-%D8%A8%D9%88%D8%B1%D8%B3"
   },
   {
-    "source": "ایسنا",
-    "title": "اختصاص ۴۴.۵ همت از مازاد نرخ ارز به منابع یارانه ها",
-    "link": "https://www.isna.ir/news/1405100603161/%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%DB%B4%DB%B4-%DB%B5-%D9%87%D9%85%D8%AA-%D8%A7%D8%B2-%D9%85%D8%A7%D8%B2%D8%A7%D8%AF-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
-    "summary": "در جدول تغییرات منابع لایحه بودجه سال ۱۴۰۶ کل کشور، در بخش «سایر منابع هدفمندسازی یارانه ها» با عنوان «منابع حاصل از مازاد ۲۸ هزار و ۵۰۰ تومان نرخ ارز از سهم دولت از صادرات نفت خام، میعانات گازی و خالص صادرات گاز و منابع ریالی حاصل از خطوط اعتباری (تسعیر به نرخ روز مرکز مبادله طلا و ارز)» به میزان ۴۴.۵ همت تعیین شده است.",
-    "published": "Sun, 27 Dec 2026 13:27:49 GMT",
-    "collected_at": "2026-12-27T17:17:59.761362+03:30",
-    "filter_market_score": 36,
-    "market_score": 39,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "نرخ ارز",
-        "ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "نرخ ارز",
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "نرخ ارز",
-        "ارز",
-        "مرکز مبادله"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "نفت",
-      "صادرات نفت",
-      "بودجه",
-      "صادرات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [
-      "نرخ ارز",
-      "ارز",
-      "مرکز مبادله"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "صادرات نفت"
-    ],
-    "medium_impact_matches": [
-      "بودجه",
-      "صادرات"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "در جدول تغییرات منابع لایحه بودجه سال ۱۴۰۶ کل کشور، در بخش «سایر منابع هدفمندسازی یارانه ها» با عنوان «منابع حاصل از مازاد ۲۸ هزار و ۵۰۰ تومان نرخ ارز از سهم دولت از صادرات نفت خام، میعانات گازی و خالص صادرات گاز و منابع ریالی حاصل از خطوط اعتباری (تسعیر به نرخ روز مرکز مبادله طلا و ارز)» به میزان ۴۴.۵ همت تعیین شده است.",
-    "telegram_preview": "📰 اختصاص ۴۴.۵ همت از مازاد نرخ ارز به منابع یارانه ها\n\nدر جدول تغییرات منابع لایحه بودجه سال ۱۴۰۶ کل کشور، در بخش «سایر منابع هدفمندسازی یارانه ها» با عنوان «منابع حاصل از مازاد ۲۸ هزار و ۵۰۰ تومان نرخ ارز از سهم دولت از صادرات نفت خام، میعانات گازی و خالص صادرات گاز و منابع ریالی حاصل از خطوط اعتباری (تسعیر به نرخ روز مرکز مبادله طلا و ارز)» به میزان ۴۴.۵ همت تعیین شده است.\n\n📌 منبع: ایسنا\n\n🔗 https://www.isna.ir/news/1405100603161/%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%DB%B4%DB%B4-%DB%B5-%D9%87%D9%85%D8%AA-%D8%A7%D8%B2-%D9%85%D8%A7%D8%B2%D8%A7%D8%AF-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D9%87%D8%A7"
-  },
-  {
     "source": "تابناک",
     "title": "قیمت دلار امروز دوشنبه ۷ دی ۱۴۰۵؛ نرخ حواله دلار، یورو و درهم افزایش یافت",
     "link": "https://tabnak.ir/fa/news/4211027/%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%DB%B7-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%86%D8%B1%D8%AE-%D8%AD%D9%88%D8%A7%D9%84%D9%87-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA",
@@ -1540,71 +1457,6 @@
     "telegram_preview": "📰 قیمت سکه، نیم سکه و ربع سکه امروز دوشنبه ۷ دی ۱۴۰۵ / کاهش قیمت سکه\n\nدر نرخ 248 میلیون تومان در معامله بود.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317280-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87"
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "برای سرمایه گذاری سکه بخریم، طلای دست دوم یا شمش طلای ۲۴ عیار؟",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4317097-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B3%DA%A9%D9%87-%D8%A8%D8%AE%D8%B1%DB%8C%D9%85-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%AF%D9%88%D9%85-%DB%8C%D8%A7-%D8%B4%D9%85%D8%B4-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1",
-    "summary": "سکه بانکی، طلای آب شده، طلای دست دوم یا شمش طلا؟ هرکدام چه مزایا و معایبی دارند و تفاوت آن ها هنگام فروش چقدر اهمیت پیدا می کند؟ در این گزارش هزینه خرید، اصالت، نقدشوندگی و ریسک های هر چهار گزینه را بررسی می کنیم.",
-    "published": "Sun, 27 Dec 2026 11:38:00 +0000",
-    "collected_at": "2026-12-27T17:18:15.302376+03:30",
-    "filter_market_score": 21,
-    "market_score": 31,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "طلای ۲۴ عیار",
-        "طلای 24 عیار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "طلای ۲۴ عیار",
-        "طلای 24 عیار"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "گزارش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "سکه",
-      "طلای ۲۴ عیار",
-      "طلای 24 عیار"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "سکه بانکی، طلای آب شده، طلای دست دوم یا شمش طلا؟ هرکدام چه مزایا و معایبی دارند و تفاوت آن ها هنگام فروش چقدر اهمیت پیدا می کند؟ در این گزارش هزینه خرید، اصالت، نقدشوندگی و ریسک های هر چهار گزینه را بررسی می کنیم.",
-    "telegram_preview": "📰 برای سرمایه گذاری سکه بخریم، طلای دست دوم یا شمش طلای ۲۴ عیار؟\n\nسکه بانکی، طلای آب شده، طلای دست دوم یا شمش طلا؟ هرکدام چه مزایا و معایبی دارند و تفاوت آن ها هنگام فروش چقدر اهمیت پیدا می کند؟ در این گزارش هزینه خرید، اصالت، نقدشوندگی و ریسک های هر چهار گزینه را بررسی می کنیم.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4317097-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B3%DA%A9%D9%87-%D8%A8%D8%AE%D8%B1%DB%8C%D9%85-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%AF%D9%88%D9%85-%DB%8C%D8%A7-%D8%B4%D9%85%D8%B4-%D8%B7%D9%84%D8%A7%DB%8C-%D8%B9%DB%8C%D8%A7%D8%B1"
-  },
-  {
     "source": "مهر",
     "title": "بازار جهانی ارز؛ تقویت موقت یورو و پوند در برابر دلار",
     "link": "https://www.mehrnews.com/news/7057506/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B1%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%85%D9%88%D9%82%D8%AA-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D9%BE%D9%88%D9%86%D8%AF-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1",
@@ -2054,69 +1906,6 @@
     "duplicate_count": 1,
     "full_text": "قیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 292,600 (دویست و نود و دو هزار و ششصد) تومان نرخ گذاری شد.",
     "telegram_preview": "📰 قیمت دلار، یورو و درهم امروز سه شنبه ۸ دی ۱۴۰۵/ افزایش قیمت دلار\n\nقیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 292,600 (دویست و نود و دو هزار و ششصد) تومان نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317498-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت دلار، یورو و درهم امروز یکشنبه ۶دی ۱۴۰۵/ کاهش قیمت دلار",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317062-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
-    "summary": "قیمت دلار در بازار آزاد امروز با کاهش نسبت به نرخ بسته شدن روز گذشته، 286,400 (دویست و هشتاد و شش هزار و چهارصد) تومان نرخ گذاری شد.",
-    "published": "Sun, 27 Dec 2026 10:55:20 +0000",
-    "collected_at": "2026-12-27T17:18:15.302464+03:30",
-    "filter_market_score": 23,
-    "market_score": 27,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "کاهش",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "یورو",
-      "درهم"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت دلار در بازار آزاد امروز با کاهش نسبت به نرخ بسته شدن روز گذشته، 286,400 (دویست و هشتاد و شش هزار و چهارصد) تومان نرخ گذاری شد.",
-    "telegram_preview": "📰 قیمت دلار، یورو و درهم امروز یکشنبه ۶دی ۱۴۰۵/ کاهش قیمت دلار\n\nقیمت دلار در بازار آزاد امروز با کاهش نسبت به نرخ بسته شدن روز گذشته، 286,400 (دویست و هشتاد و شش هزار و چهارصد) تومان نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317062-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1"
   },
   {
     "source": "دنیای اقتصاد",
@@ -4691,61 +4480,6 @@
     "telegram_preview": "📰 سرنوشت عجیب تراول های ایران در هرات/ ارزش ایران چک ها سقوط کرد/ مسیر تراول ها معکوس شد\n\nماجرای دلارهای تراولی که زمانی در بازار ارز تهران خبرساز شده بود، حالا به فصل تازه ای رسیده است؛ ایران چک هایی که با امید کسب سود از ایران خارج شدند اکنون در هرات با افت ارزش مواجه شده و مسیر استفاده از آن ها تغییر کرده است.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/tiny/news-2319749"
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "ابهام در تخصیص ارز واردات آیفون ۱۷ از مناطق آزاد/ چهار پرسش درباره رجیستری و عوارض",
-    "link": "https://www.khabaronline.ir/tiny/news-2319526",
-    "summary": "بررسی هانشان می دهد باوجود ممنوعیت ثبت سفارش آیفون۱۷در سرزمین اصلی، واردات این گوشی ازمسیر مناطق آزادبه مرحله تأیید تخصیص ارزرسید.",
-    "published": "Sun, 27 Dec 2026 13:32:43 +0000",
-    "collected_at": "2026-12-27T17:18:24.296909+03:30",
-    "filter_market_score": 10,
-    "market_score": 15,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {},
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "واردات"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [
-      "ممنوعیت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [
-      "واردات"
-    ],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "عامل اقتصادی",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "بررسی هانشان می دهد باوجود ممنوعیت ثبت سفارش آیفون۱۷در سرزمین اصلی، واردات این گوشی ازمسیر مناطق آزادبه مرحله تأیید تخصیص ارزرسید.",
-    "telegram_preview": "📰 ابهام در تخصیص ارز واردات آیفون ۱۷ از مناطق آزاد/ چهار پرسش درباره رجیستری و عوارض\n\nبررسی هانشان می دهد باوجود ممنوعیت ثبت سفارش آیفون۱۷در سرزمین اصلی، واردات این گوشی ازمسیر مناطق آزادبه مرحله تأیید تخصیص ارزرسید.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/tiny/news-2319526"
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "معدن 13 سال پس از حضور اروپایی ها",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%85%D8%B9%D8%AF%D9%86-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%85%D8%B9%D8%AF%D9%86%DB%8C-4/4317206-%D9%85%D8%B9%D8%AF%D9%86-%D8%B3%D8%A7%D9%84-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7%DB%8C%DB%8C-%D9%87%D8%A7",
@@ -4955,6 +4689,57 @@
     "duplicate_count": 1,
     "full_text": "عبدالناصر همتی گفت : در صورت خود اظهاری ارزهای مردم و ارائه آن به بانک، بازگشت ارزی آن را تضمین می کنیم.",
     "telegram_preview": "📰 همتی: بازگشت ارزی خوداظهاری ارزهای در اختیار مردم را تضمین می کنیم\n\nعبدالناصر همتی گفت : در صورت خود اظهاری ارزهای مردم و ارائه آن به بانک، بازگشت ارزی آن را تضمین می کنیم.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317510-%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%AE%D9%88%D8%AF%D8%A7%D8%B8%D9%87%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1-%D9%85%D8%B1%D8%AF%D9%85-%D8%B1%D8%A7-%D8%AA%D8%B6%D9%85%DB%8C%D9%86-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85"
+  },
+  {
+    "source": "مشرق",
+    "title": "محاصره دریایی ایران میلیاردها دلار هزینه روی دست آمریکا گذاشت",
+    "link": "https://www.mashreghnews.ir/news/1862830/%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%D9%87%D8%A7-%D8%AF%D9%84%D8%A7%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D9%88%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
+    "summary": "محاصره دریایی ایران به عملیاتی با میلیاردها دلار هزینه برای آمریکا تبدیل شده است.",
+    "published": "Thu, 31 Dec 2026 00:00:00 GMT",
+    "collected_at": "2026-12-31T05:03:10.780011+03:30",
+    "filter_market_score": 9,
+    "market_score": 14,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "محاصره دریایی ایران به عملیاتی با میلیاردها دلار هزینه برای آمریکا تبدیل شده است.",
+    "telegram_preview": "📰 محاصره دریایی ایران میلیاردها دلار هزینه روی دست آمریکا گذاشت\n\nمحاصره دریایی ایران به عملیاتی با میلیاردها دلار هزینه برای آمریکا تبدیل شده است.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1862830/%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%D9%87%D8%A7-%D8%AF%D9%84%D8%A7%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D9%88%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA"
   },
   {
     "source": "دنیای اقتصاد",
@@ -5220,6 +5005,53 @@
     "duplicate_count": 1,
     "full_text": "کریستیانو رونالدو با یک ساعت لاکچری و بسیار گران قیمت در مراسم گلوب ساکر حضور یافت.",
     "telegram_preview": "📰 ساعت یک میلیون و ۱۰۰ هزار دلاری رونالدو؛ شاهکار لوکس جیکوب اند کو\n\nکریستیانو رونالدو با یک ساعت لاکچری و بسیار گران قیمت در مراسم گلوب ساکر حضور یافت.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/tiny/news-2320471"
+  },
+  {
+    "source": "ایسنا",
+    "title": "شکست جوکوویچ در فینال ۶ میلیون دلاری تورنمنت عربستان",
+    "link": "https://www.isna.ir/news/1405101005911/%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AC%D9%88%DA%A9%D9%88%D9%88%DB%8C%DA%86-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AA%D9%88%D8%B1%D9%86%D9%85%D9%86%D8%AA-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86",
+    "summary": "نواک جوکوویچ صرب در فینال جذاب و دیدنی تورنمنت ۶ پادشاه در ریاض عربستان مقابل لورنزو موزتی ایتالیایی تن به شکست داد.",
+    "published": "Wed, 30 Dec 2026 21:36:49 GMT",
+    "collected_at": "2026-12-31T05:02:37.114773+03:30",
+    "filter_market_score": 6,
+    "market_score": 12,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "summary_market_matches": {},
+    "full_text_market_matches": {},
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "medium",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "دلار"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": true,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "وجود عدد در متن",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "نواک جوکوویچ صرب در فینال جذاب و دیدنی تورنمنت ۶ پادشاه در ریاض عربستان مقابل لورنزو موزتی ایتالیایی تن به شکست داد.",
+    "telegram_preview": "📰 شکست جوکوویچ در فینال ۶ میلیون دلاری تورنمنت عربستان\n\nنواک جوکوویچ صرب در فینال جذاب و دیدنی تورنمنت ۶ پادشاه در ریاض عربستان مقابل لورنزو موزتی ایتالیایی تن به شکست داد.\n\n📌 منبع: ایسنا\n\n🔗 https://www.isna.ir/news/1405101005911/%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AC%D9%88%DA%A9%D9%88%D9%88%DB%8C%DA%86-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AA%D9%88%D8%B1%D9%86%D9%85%D9%86%D8%AA-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86"
   },
   {
     "source": "تابناک",
@@ -5712,52 +5544,6 @@
     "duplicate_count": 1,
     "full_text": "شبکه های برق در سراسر جهان همچنان به دلیل ناکارآمدی ها و کم سرمایه گذاری در نوسازی، دچار تلفات انتقال هستند و این مسئله به هدر رفتن مقدار قابل توجهی انرژی در حین انتقال برق منجر می شود.",
     "telegram_preview": "📰 رقابت تریلیون دلاری برای اصلاح شبکه های برق جهان\n\nشبکه های برق در سراسر جهان همچنان به دلیل ناکارآمدی ها و کم سرمایه گذاری در نوسازی، دچار تلفات انتقال هستند و این مسئله به هدر رفتن مقدار قابل توجهی انرژی در حین انتقال برق منجر می شود.\n\n📌 منبع: ایسنا\n\n🔗 https://www.isna.ir/news/1405100805019/%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AA%D8%B1%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%B4%D8%A8%DA%A9%D9%87-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D9%82-%D8%AC%D9%87%D8%A7%D9%86"
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "طنز: فروش گوجه با ضامن معتبر و سند ملکی؛ طلا بخریم یا سالاد شیراز؟",
-    "link": "https://www.khabaronline.ir/tiny/news-2319569",
-    "summary": "دیروز رفتم میوه فروشی محل، دیدم دکور مغازه کلا عوض شده. میوه فروش کت و شلوار ایتالیایی پوشیده، دستکش مخمل سفید دستش کرده و یک لوستر کریستال آویزان کرده بالای سر یک صندوق کوچک!",
-    "published": "Sun, 27 Dec 2026 13:45:52 +0000",
-    "collected_at": "2026-12-27T17:18:24.296846+03:30",
-    "filter_market_score": 6,
-    "market_score": 10,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {},
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "دیروز رفتم میوه فروشی محل، دیدم دکور مغازه کلا عوض شده. میوه فروش کت و شلوار ایتالیایی پوشیده، دستکش مخمل سفید دستش کرده و یک لوستر کریستال آویزان کرده بالای سر یک صندوق کوچک!",
-    "telegram_preview": "📰 طنز: فروش گوجه با ضامن معتبر و سند ملکی؛ طلا بخریم یا سالاد شیراز؟\n\nدیروز رفتم میوه فروشی محل، دیدم دکور مغازه کلا عوض شده. میوه فروش کت و شلوار ایتالیایی پوشیده، دستکش مخمل سفید دستش کرده و یک لوستر کریستال آویزان کرده بالای سر یک صندوق کوچک!\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/tiny/news-2319569"
   },
   {
     "source": "تابناک",
