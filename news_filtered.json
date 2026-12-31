@@ -1100,52 +1100,6 @@
     "filter_applied": true
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "قیمت دلار، یورو و انواع ارزها امروز ۶دی ۱۴۰۵ در زمان بسته شدن بازار/ دلار ۲۸۵ هزار و ۷۷۰تومان قیمت خورد + جدول",
-    "link": "https://www.khabaronline.ir/tiny/news-2319644",
-    "summary": "قیمت دلار، یورو و سایر ارزها ۶ دی ماه ۱۴۰۵ اعلام شد. بر این اساس بهای هر دلار ۲۸۵ هزار و ۷۷۰ تومان قیمت خورد. یورو نیز به قیمت ۳۰۶ هزار و ۱۹۰ تومان فروخته شد.",
-    "published": "Sun, 27 Dec 2026 19:16:08 +0000",
-    "collected_at": "2026-12-28T02:17:54.758972+03:30",
-    "filter_market_score": 26,
-    "market_score": 26,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "قیمت",
-      "اعلام شد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "ریزش ۷ روزه بورس عربستان / بازار سهام سعودی به کف دسامبر رسید",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317682-%D8%B1%DB%8C%D8%B2%D8%B4-%DB%B7-%D8%B1%D9%88%D8%B2%D9%87-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%B3%D8%B9%D9%88%D8%AF%DB%8C-%D8%A8%D9%87-%DA%A9%D9%81-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF",
@@ -3592,6 +3546,42 @@
     "filter_applied": true
   },
   {
+    "source": "ایسنا",
+    "title": "قبض سنگین تغییرات اقلیمی برای چین",
+    "link": "https://www.isna.ir/news/1405101006375/%D9%82%D8%A8%D8%B6-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D8%A7%D9%82%D9%84%DB%8C%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%86%DB%8C%D9%86",
+    "summary": "چین در آستانه سالی دیگر از شرایط جوی شدید و پیامدهای «ال نینو»، برآورد خود از هزینه های سازگاری با تغییرات اقلیمی را به طور قابل توجهی افزایش داده است، به طوری که پیش بینی می شود این هزینه ها سالانه از ۵۰۰ میلیارد دلار فراتر رود.",
+    "published": "Thu, 31 Dec 2026 21:30:00 GMT",
+    "collected_at": "2027-01-01T01:58:40.574687+03:30",
+    "filter_market_score": 8,
+    "market_score": 8,
+    "market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "full_text_market_matches": {
+      "currency": [
+        "دلار"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [
+      "افزایش",
+      "پیش‌بینی",
+      "پیش بینی",
+      "داده"
+    ],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "خبرآنلاین اقتصادی",
     "title": "ضربه به صنعت نفت و گاز آمریکا با آتش گرفتن یک کارخانه مهم فولاد",
     "link": "https://www.khabaronline.ir/tiny/news-2321139",
@@ -3834,39 +3824,6 @@
       "افت",
       "روند"
     ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "تابناک",
-    "title": "ژاپن ۸ جنگنده F-۳۵ A دیگر می خرد؛ بودجه ۱.۳۳ میلیارد دلاری",
-    "link": "https://tabnak.ir/fa/news/4210872/%DA%98%D8%A7%D9%BE%D9%86-%DB%B8-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-f-%DB%B3%DB%B5-a-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%85%DB%8C%D8%AE%D8%B1%D8%AF-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B3%DB%B3-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C",
-    "summary": "توکیو در بودجه دفاعی ۲۰۲۷ برای خرید هشت فروند F-۳۵ A اعتبار ۲۱۴.۵ میلیارد ینی در نظر گرفته است.",
-    "published": "Sun, 27 Dec 2026 20:29:41 +0000",
-    "collected_at": "2026-12-28T02:18:06.329667+03:30",
-    "filter_market_score": 7,
-    "market_score": 7,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "summary_market_matches": {},
-    "full_text_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "driver_matches": [
-      "بودجه"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [],
     "filter_reason": "relevant_market_news",
     "filter_applied": true
   },
@@ -4258,6 +4215,37 @@
     "filter_applied": true
   },
   {
+    "source": "مهر",
+    "title": "محمدمبین عظیمی قهرمان وزن ۹۲ کیلوگرم کشتی آزاد کشور شد",
+    "link": "https://www.mehrnews.com/news/7060076/%D9%85%D8%AD%D9%85%D8%AF%D9%85%D8%A8%DB%8C%D9%86-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D9%88%D8%B2%D9%86-%DB%B9%DB%B2-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D8%AF",
+    "summary": "سنندج- کشتی گیر کردستانی با پیروزی قاطع مقابل حریف مازندرانی خود در دیدار فینال، مدال طلای وزن ۹۲ کیلوگرم رقابت های کشتی آزاد قهرمانی کشور را کسب کرد.",
+    "published": "Thu, 31 Dec 2026 20:52:05 GMT",
+    "collected_at": "2027-01-01T01:58:50.938834+03:30",
+    "filter_market_score": 4,
+    "market_score": 4,
+    "market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "title_market_matches": {},
+    "summary_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "full_text_market_matches": {
+      "gold": [
+        "طلا"
+      ]
+    },
+    "driver_matches": [],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true
+  },
+  {
     "source": "تابناک",
     "title": "هدفم قهرمانی در لاس وگاس است + فیلم",
     "link": "https://tabnak.ir/fa/news/4211773/%D9%87%D8%AF%D9%81%D9%85-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%84%D8%A7%D8%B3%D9%88%DA%AF%D8%A7%D8%B3-%D8%A7%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85",
@@ -4373,37 +4361,6 @@
     "full_text_market_matches": {
       "currency": [
         "دلار"
-      ]
-    },
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true
-  },
-  {
-    "source": "تابناک",
-    "title": "صنایع بزرگ کردستان حتی یک ریال به کشتی کمک نکردند؛ سنگ اندازی برای میزبانی سنندج + فیلم",
-    "link": "https://tabnak.ir/fa/news/4210924/%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%A8%D8%B2%D8%B1%DA%AF-%DA%A9%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%AD%D8%AA%DB%8C-%DB%8C%DA%A9-%D8%B1%DB%8C%D8%A7%D9%84-%D8%A8%D9%87-%DA%A9%D8%B4%D8%AA%DB%8C-%DA%A9%D9%85%DA%A9-%D9%86%DA%A9%D8%B1%D8%AF%D9%86%D8%AF-%D8%B3%D9%86%DA%AF%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86%DB%8C-%D8%B3%D9%86%D9%86%D8%AF%D8%AC-%D9%81%DB%8C%D9%84%D9%85",
-    "summary": "گروه استان ها - رئیس هیات کشتی استان کردستان با انتقاد از بی توجهی صنایع بزرگ استان، گفت: از یکسو مجموعه هایی همچون پتروشیمی کردستان، لاستیک بارز، معدن طلای قروه و ... تاکنون ریالی به کشتی استان کمک نکرده و از سوی دیگر حتی برخی دستگاه ها برای میزبانی از مسابقات انتخابی تیم ملی کشتی آزاد در سنندج، در تأمین خوابگاه ورزشکاران مانع تراشی کردند.",
-    "published": "Sun, 27 Dec 2026 20:40:07 +0000",
-    "collected_at": "2026-12-28T02:18:06.329657+03:30",
-    "filter_market_score": 4,
-    "market_score": 4,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {
-      "gold": [
-        "طلا"
       ]
     },
     "driver_matches": [],

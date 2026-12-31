@@ -121025,5 +121025,66 @@
     "group_sent_at": "2026-12-31T20:12:37.064826+03:30",
     "group_message_id": 5332,
     "published_at": "2026-12-31T20:12:37.184923+03:30"
+  },
+  "https://t.me/drarashamini/7816": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "دونالد ترامپ به شبکه ۱۲ اسرائیل گفت: هنوز تصمیمی درباره ایران نگرفته‌ام.",
+      "summary": "دونالد ترامپ به شبکه ۱۲ اسرائیل گفت: هنوز تصمیمی درباره ایران نگرفته‌ام.\n\nپ.ن: واقعا سرگیجه گرفتیم. آقا هر اتفاقی می افته لطفا زودتر تکلیف روشن شه. \n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "دونالد ترامپ به شبکه ۱۲ اسرائیل گفت: هنوز تصمیمی درباره ایران نگرفته‌ام.\n\nپ.ن: واقعا سرگیجه گرفتیم. آقا هر اتفاقی می افته لطفا زودتر تکلیف روشن شه. \n\n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7816",
+      "analysis_score": 8,
+      "market_matches": [
+        "طلا"
+      ],
+      "analysis_matches": [],
+      "market_groups": [
+        "gold"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای توضیح",
+        "دارای داده عددی",
+        "دارای استدلال"
+      ],
+      "priority": "medium",
+      "content_length": 273,
+      "content_complete_from_source": true,
+      "collected_at": "2027-01-01T01:59:53.245977+03:30"
+    },
+    "content_signature": "84c5c8e23684076a63e3a3902533c934cb1ecfbdb7a528b6060d609444f32b24",
+    "first_seen_at": "2027-01-01T01:59:59.865285+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5570
+    ],
+    "telegram_last_success_at": "2027-01-01T02:00:00.235314+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2027-01-01T02:00:00.374202+03:30",
+    "telegram_message_id": 5570,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      190369622
+    ],
+    "eitaa_last_success_at": "2027-01-01T02:00:01.180281+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2027-01-01T02:00:01.303502+03:30",
+    "eitaa_message_id": 190369622,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5334
+    ],
+    "group_last_success_at": "2027-01-01T02:00:01.798799+03:30",
+    "group_sent": true,
+    "group_sent_at": "2027-01-01T02:00:01.915584+03:30",
+    "group_message_id": 5334,
+    "published_at": "2027-01-01T02:00:02.035475+03:30"
   }
 }

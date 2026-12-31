@@ -69806,5 +69806,29 @@
     "group_message_id": 5325,
     "fully_published": true,
     "last_checked_at": "2026-12-31T16:42:12.668082+00:00"
+  },
+  "899f545a1bd6966dfd0f07249e38b2c128c902eeb3a2b27fb8f690ea8938405b": {
+    "title": "قبض سنگین تغییرات اقلیمی برای چین",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405101006375/%D9%82%D8%A8%D8%B6-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D8%A7%D9%82%D9%84%DB%8C%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%86%DB%8C%D9%86",
+    "telegram_message_ids": [
+      5569
+    ],
+    "eitaa_message_ids": [
+      190369621
+    ],
+    "group_message_ids": [
+      5333
+    ],
+    "content_hash": "c13db4b3006dfc47cdb199f3e2d954437234e0b42364985362397bb0242973cf",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2026-12-31T22:29:56.469826+00:00",
+    "telegram_message_id": 5569,
+    "eitaa_last_sent_at": "2026-12-31T22:29:57.771450+00:00",
+    "eitaa_message_id": 190369621,
+    "group_last_sent_at": "2026-12-31T22:29:59.444275+00:00",
+    "group_message_id": 5333,
+    "fully_published": true,
+    "last_checked_at": "2026-12-31T22:29:59.530557+00:00"
   }
 }
