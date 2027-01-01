@@ -121178,5 +121178,197 @@
     "group_sent_at": "2027-01-01T14:15:20.731610+03:30",
     "group_message_id": 5340,
     "published_at": "2027-01-01T14:15:20.836296+03:30"
+  },
+  "https://t.me/PayamElyaskordi/27113": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "⭕️ یه نکته دیگه هم اضافه کنم شاید جالب باشد بیشترین آسیب رو طلا و دلار از شرایط جنگ میبرن , دلیل هم واضح هست : بازار...",
+      "summary": "⭕️ یه نکته دیگه هم اضافه کنم شاید جالب باشد بیشترین آسیب رو طلا و دلار از شرایط جنگ میبرن , دلیل هم واضح هست : بازار ها بسته میشن و مردم سراغ نقدشونده ترین دارایی میرن که طلا و دلاره دقیقا مثل سری قبل بعدش بستگی به اتفاقات دارد !!! احتمالا باز هم رفتار مشابه…",
+      "full_text": "⭕️ یه نکته دیگه هم اضافه کنم شاید جالب باشد بیشترین آسیب رو طلا و دلار از شرایط جنگ میبرن , دلیل هم واضح هست : بازار ها بسته میشن و مردم سراغ نقدشونده ترین دارایی میرن که طلا و دلاره دقیقا مثل سری قبل بعدش بستگی به اتفاقات دارد !!! احتمالا باز هم رفتار مشابه…",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/27113",
+      "analysis_score": 10,
+      "market_matches": [
+        "طلا",
+        "دلار"
+      ],
+      "analysis_matches": [
+        "احتمال"
+      ],
+      "market_groups": [
+        "gold",
+        "currency"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "ارتباط میان چند حوزه بازار"
+      ],
+      "priority": "medium",
+      "content_length": 259,
+      "content_complete_from_source": true,
+      "collected_at": "2027-01-01T22:16:55.605927+03:30"
+    },
+    "content_signature": "6e031cd5ff96915e32ea63d86e4453eae868150e10b46ae9de4368d8e22f42e3",
+    "first_seen_at": "2027-01-01T22:17:21.084719+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5581
+    ],
+    "telegram_last_success_at": "2027-01-01T22:17:21.526102+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2027-01-01T22:17:21.646621+03:30",
+    "telegram_message_id": 5581,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      190506729
+    ],
+    "eitaa_last_success_at": "2027-01-01T22:17:22.922946+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2027-01-01T22:17:23.041658+03:30",
+    "eitaa_message_id": 190506729,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5345
+    ],
+    "group_last_success_at": "2027-01-01T22:17:23.835271+03:30",
+    "group_sent": true,
+    "group_sent_at": "2027-01-01T22:17:23.954480+03:30",
+    "group_message_id": 5345,
+    "published_at": "2027-01-01T22:17:24.072374+03:30"
+  },
+  "https://t.me/PayamElyaskordi/27115": {
+    "item": {
+      "analyst": "پیام الیاس کردی",
+      "title": "داشتم گزارش چک‌ها برگشت خورده تو ۴ سال اخیرو که بانک مرکزی گزارش داده رو میدیم ، خلاصشو براتون نوشتم",
+      "summary": "داشتم گزارش چک‌ها برگشت خورده تو ۴ سال اخیرو که بانک مرکزی گزارش داده رو میدیم ، خلاصشو براتون نوشتم \n\nچهار سال پیش، متوسط مبلغ هر چک برگشتی ۷۳ میلیون تومان بوده ، امروز به ۳۹۷ میلیون تومان رسیده یعنی رشد ۴۴۴ درصدی.\nحالا تو مهر ۱۴۰۵ ، نسبت تعدادی چک‌های برگشتی به ۸.۹ درصد کاهش پیدا کرد ، اما متوسط مبلغ هر چک برگشتی به بالاترین سطح چهار سال اخیر رسید.\n یعنی نسبت چک‌هایی که برگشت می‌خورن کمتر شده، اما مبلغ هر چک برگشتی سنگین‌تر از همیشه است \n\n @payamelyaskordi ✅",
+      "full_text": "داشتم گزارش چک‌ها برگشت خورده تو ۴ سال اخیرو که بانک مرکزی گزارش داده رو میدیم ، خلاصشو براتون نوشتم \n\nچهار سال پیش، متوسط مبلغ هر چک برگشتی ۷۳ میلیون تومان بوده ، امروز به ۳۹۷ میلیون تومان رسیده یعنی رشد ۴۴۴ درصدی.\nحالا تو مهر ۱۴۰۵ ، نسبت تعدادی چک‌های برگشتی به ۸.۹ درصد کاهش پیدا کرد ، اما متوسط مبلغ هر چک برگشتی به بالاترین سطح چهار سال اخیر رسید.\n یعنی نسبت چک‌هایی که برگشت می‌خورن کمتر شده، اما مبلغ هر چک برگشتی سنگین‌تر از همیشه است \n\n @payamelyaskordi ✅",
+      "source": "پیام الیاس کردی",
+      "link": "https://t.me/PayamElyaskordi/27115",
+      "analysis_score": 9,
+      "market_matches": [
+        "بانک مرکزی"
+      ],
+      "analysis_matches": [
+        "رشد",
+        "کاهش"
+      ],
+      "market_groups": [
+        "economy"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای داده عددی"
+      ],
+      "priority": "medium",
+      "content_length": 464,
+      "content_complete_from_source": true,
+      "collected_at": "2027-01-01T22:16:55.611094+03:30"
+    },
+    "content_signature": "c12e14609abef49df800c028c1dc3ebc7e56c35bd1077f6d9d2adcfce1de94e7",
+    "first_seen_at": "2027-01-01T22:17:24.192386+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5582
+    ],
+    "telegram_last_success_at": "2027-01-01T22:17:24.626828+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2027-01-01T22:17:24.744959+03:30",
+    "telegram_message_id": 5582,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      190506738
+    ],
+    "eitaa_last_success_at": "2027-01-01T22:17:25.963221+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2027-01-01T22:17:26.081551+03:30",
+    "eitaa_message_id": 190506738,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5346
+    ],
+    "group_last_success_at": "2027-01-01T22:17:26.631833+03:30",
+    "group_sent": true,
+    "group_sent_at": "2027-01-01T22:17:26.750902+03:30",
+    "group_message_id": 5346,
+    "published_at": "2027-01-01T22:17:26.868672+03:30"
+  },
+  "https://t.me/drarashamini/7817": {
+    "item": {
+      "analyst": "دکتر آرش امینی",
+      "title": "وزیر خارجه مصر فردا به تهران می‌آید",
+      "summary": "وزیر خارجه مصر فردا به تهران می‌آید \n\n ➖ سخنگوی وزارت امور خارجه از سفر بدر عبدالعاطی وزیر امور خارجه مصر، به تهران فردا شنبه خبر داد.\n\nپس احتمالا فردا جنگ نشه \n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "full_text": "وزیر خارجه مصر فردا به تهران می‌آید \n\n ➖ سخنگوی وزارت امور خارجه از سفر بدر عبدالعاطی وزیر امور خارجه مصر، به تهران فردا شنبه خبر داد.\n\nپس احتمالا فردا جنگ نشه \n———————————————————————-\n ✅ اگر در بازارهای مالی و طلا فعال هستی کانال زیر رو دنبال کن:\n\n @DrArashAmini \n @drarashamini_bot",
+      "source": "دکتر آرش امینی",
+      "link": "https://t.me/drarashamini/7817",
+      "analysis_score": 8,
+      "market_matches": [
+        "طلا"
+      ],
+      "analysis_matches": [
+        "احتمال"
+      ],
+      "market_groups": [
+        "gold"
+      ],
+      "analysis_reasons": [
+        "ارتباط با بازار",
+        "دارای نشانه‌های تحلیل",
+        "دارای توضیح",
+        "دارای استدلال"
+      ],
+      "priority": "medium",
+      "content_length": 284,
+      "content_complete_from_source": true,
+      "collected_at": "2027-01-01T22:16:56.016389+03:30"
+    },
+    "content_signature": "091bbd5776d8f0ff9f56ab4af1fe10711e983562b68806b0d2f459b05bdb48a3",
+    "first_seen_at": "2027-01-01T22:17:26.993032+03:30",
+    "telegram_parts_sent": [
+      true
+    ],
+    "telegram_part_message_ids": [
+      5583
+    ],
+    "telegram_last_success_at": "2027-01-01T22:17:27.906917+03:30",
+    "telegram_sent": true,
+    "telegram_sent_at": "2027-01-01T22:17:28.024374+03:30",
+    "telegram_message_id": 5583,
+    "eitaa_parts_sent": [
+      true
+    ],
+    "eitaa_part_message_ids": [
+      190506747
+    ],
+    "eitaa_last_success_at": "2027-01-01T22:17:29.301502+03:30",
+    "eitaa_sent": true,
+    "eitaa_sent_at": "2027-01-01T22:17:29.419380+03:30",
+    "eitaa_message_id": 190506747,
+    "group_parts_sent": [
+      true
+    ],
+    "group_part_message_ids": [
+      5347
+    ],
+    "group_last_success_at": "2027-01-01T22:17:29.899243+03:30",
+    "group_sent": true,
+    "group_sent_at": "2027-01-01T22:17:30.016609+03:30",
+    "group_message_id": 5347,
+    "published_at": "2027-01-01T22:17:30.137358+03:30"
   }
 }
