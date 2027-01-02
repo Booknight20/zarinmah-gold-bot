@@ -70046,5 +70046,21 @@
     "group_message_id": 5344,
     "fully_published": true,
     "last_checked_at": "2027-01-01T18:47:20.737550+00:00"
+  },
+  "6f80ce1f62eb20e51507c0840b3f547863162bdc2b352734eb7efce514dd3975": {
+    "title": "بررسی راهکارهای جدید برای رفع تعهدات ارزی صادرکنندگان به افغانستان",
+    "source": "ایسنا",
+    "link": "https://www.isna.ir/news/1405101106840/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%81%D8%B9-%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%DA%A9%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+    "telegram_message_ids": [
+      5584
+    ],
+    "eitaa_message_ids": [
+      null
+    ],
+    "group_message_ids": [],
+    "content_hash": "39c386c638ee941807c454c897155a8703ece08e350a18a9a5bef217464264cc",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2027-01-02T00:28:08.037037+00:00",
+    "telegram_message_id": 5584
   }
 }

@@ -637,211 +637,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "قیمت طلا و سکه امروز سه شنبه ۸ دی ۱۴۰۵ /افزایش قیمت طلا و سکه",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317474-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
-    "summary": "طلای 18 عیار رشد کرد و قیمت سکه امامی امروز با افزایش، در نرخ 253 میلیون و 500 هزار تومان در معامله بود.",
-    "published": "Tue, 29 Dec 2026 10:41:57 +0000",
-    "collected_at": "2026-12-29T15:00:29.031396+03:30",
-    "filter_market_score": 24,
-    "market_score": 32,
-    "market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی",
-        "طلای ۱۸ عیار",
-        "طلای 18 عیار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "رشد",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا",
-      "سکه",
-      "سکه امامی",
-      "طلای ۱۸ عیار",
-      "طلای 18 عیار"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "طلای 18 عیار رشد کرد و قیمت سکه امامی امروز با افزایش، در نرخ 253 میلیون و 500 هزار تومان در معامله بود.",
-    "telegram_preview": "📰 قیمت طلا و سکه امروز سه شنبه ۸ دی ۱۴۰۵ /افزایش قیمت طلا و سکه\n\nطلای 18 عیار رشد کرد و قیمت سکه امامی امروز با افزایش، در نرخ 253 میلیون و 500 هزار تومان در معامله بود.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317474-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت سکه، نیم سکه و ربع سکه امروز سه شنبه ۸ دی ۱۴۰۵ / افزایش قیمت سکه",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317499-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87",
-    "summary": "در نرخ 253 میلیون و 500 هزار تومان در معامله بود.",
-    "published": "Tue, 29 Dec 2026 10:46:18 +0000",
-    "collected_at": "2026-12-29T15:00:29.031359+03:30",
-    "filter_market_score": 23,
-    "market_score": 31,
-    "market_matches": {
-      "gold": [
-        "سکه",
-        "نیم سکه",
-        "ربع سکه",
-        "طلا",
-        "سکه امامی"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "سکه",
-        "نیم سکه",
-        "ربع سکه"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا",
-        "سکه",
-        "سکه امامی"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "سکه",
-      "نیم سکه",
-      "ربع سکه",
-      "طلا",
-      "سکه امامی"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "در نرخ 253 میلیون و 500 هزار تومان در معامله بود.",
-    "telegram_preview": "📰 قیمت سکه، نیم سکه و ربع سکه امروز سه شنبه ۸ دی ۱۴۰۵ / افزایش قیمت سکه\n\nدر نرخ 253 میلیون و 500 هزار تومان در معامله بود.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317499-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87"
-  },
-  {
-    "source": "مهر",
-    "title": "بازار جهانی ارز؛ تقویت موقت یورو و پوند در برابر دلار",
-    "link": "https://www.mehrnews.com/news/7057506/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B1%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%85%D9%88%D9%82%D8%AA-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D9%BE%D9%88%D9%86%D8%AF-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1",
-    "summary": "بازار جهانی ارز در معاملات امروز شاهد عقب نشینی محدود دلار آمریکا پس از رشد روز گذشته بود؛ با این حال، این ارز همچنان در نزدیکی بالاترین سطح خود طی حدود دو هفته اخیر قرار دارد.",
-    "published": "Tue, 29 Dec 2026 11:05:50 GMT",
-    "collected_at": "2026-12-29T15:00:17.497265+03:30",
-    "filter_market_score": 34,
-    "market_score": 30,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو",
-        "پوند"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز",
-        "یورو",
-        "پوند"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار",
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "ارز",
-      "یورو",
-      "پوند"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "بازار جهانی ارز در معاملات امروز شاهد عقب نشینی محدود دلار آمریکا پس از رشد روز گذشته بود؛ با این حال، این ارز همچنان در نزدیکی بالاترین سطح خود طی حدود دو هفته اخیر قرار دارد.",
-    "telegram_preview": "📰 بازار جهانی ارز؛ تقویت موقت یورو و پوند در برابر دلار\n\nبازار جهانی ارز در معاملات امروز شاهد عقب نشینی محدود دلار آمریکا پس از رشد روز گذشته بود؛ با این حال، این ارز همچنان در نزدیکی بالاترین سطح خود طی حدود دو هفته اخیر قرار دارد.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7057506/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B1%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%85%D9%88%D9%82%D8%AA-%DB%8C%D9%88%D8%B1%D9%88-%D9%88-%D9%BE%D9%88%D9%86%D8%AF-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1"
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "رشد 5 میلیون تومانی سکه امامی در ۱۰ روز/ پیش بینی قیمت طلا و سکه در هفته آینده",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318042-%D8%B1%D8%B4%D8%AF-5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1-%DB%B1%DB%B0-%D8%B1%D9%88%D8%B2-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B3%DA%A9%D9%87-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A2%DB%8C%D9%86%D8%AF%D9%87",
     "summary": "سکه امامی از اول دی ماه تا کنون پنج میلیون تومان افزایش قیمت داشته است و بازدهی حدود ۱.۹۸ درصدی را ثبت کرده است.",
@@ -1104,69 +899,6 @@
   },
   {
     "source": "دنیای اقتصاد",
-    "title": "قیمت دلار، یورو و درهم امروز سه شنبه ۸ دی ۱۴۰۵/ افزایش قیمت دلار",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317498-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
-    "summary": "قیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 292,600 (دویست و نود و دو هزار و ششصد) تومان نرخ گذاری شد.",
-    "published": "Tue, 29 Dec 2026 10:50:31 +0000",
-    "collected_at": "2026-12-29T15:00:29.031333+03:30",
-    "filter_market_score": 23,
-    "market_score": 27,
-    "market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "دلار",
-        "یورو",
-        "درهم"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار",
-      "یورو",
-      "درهم"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 292,600 (دویست و نود و دو هزار و ششصد) تومان نرخ گذاری شد.",
-    "telegram_preview": "📰 قیمت دلار، یورو و درهم امروز سه شنبه ۸ دی ۱۴۰۵/ افزایش قیمت دلار\n\nقیمت دلار در بازار آزاد امروز با افزایش نسبت به نرخ بسته شدن روز گذشته، 292,600 (دویست و نود و دو هزار و ششصد) تومان نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317498-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1"
-  },
-  {
-    "source": "دنیای اقتصاد",
     "title": "ریزش ۷ روزه بورس عربستان / بازار سهام سعودی به کف دسامبر رسید",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317682-%D8%B1%DB%8C%D8%B2%D8%B4-%DB%B7-%D8%B1%D9%88%D8%B2%D9%87-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%B3%D8%B9%D9%88%D8%AF%DB%8C-%D8%A8%D9%87-%DA%A9%D9%81-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF",
     "summary": "شاخص بورس عربستان برای هفتمین روز متوالی کاهش یافت و به پایین ترین سطح پایانی خود در ماه دسامبر رسید.",
@@ -1226,69 +958,6 @@
     "duplicate_count": 1,
     "full_text": "شاخص بورس عربستان برای هفتمین روز متوالی کاهش یافت و به پایین ترین سطح پایانی خود در ماه دسامبر رسید.",
     "telegram_preview": "📰 ریزش ۷ روزه بورس عربستان / بازار سهام سعودی به کف دسامبر رسید\n\nشاخص بورس عربستان برای هفتمین روز متوالی کاهش یافت و به پایین ترین سطح پایانی خود در ماه دسامبر رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317682-%D8%B1%DB%8C%D8%B2%D8%B4-%DB%B7-%D8%B1%D9%88%D8%B2%D9%87-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%B3%D8%B9%D9%88%D8%AF%DB%8C-%D8%A8%D9%87-%DA%A9%D9%81-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF"
-  },
-  {
-    "source": "مهر",
-    "title": "زمان معاملات بازار سهام از امروز ۳۰ دقیقه افزایش می یابد",
-    "link": "https://www.mehrnews.com/news/7057517/%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D8%B2-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%AF%D9%82%DB%8C%D9%82%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%85%DB%8C-%DB%8C%D8%A7%D8%A8%D8%AF",
-    "summary": "مدیر نظارت بر بورس های سازمان بورس و اوراق بهادار از افزایش زمان معاملات بازار سهام از امروز سه شنبه ۸ دی ۱۴۰۵ خبر داد.",
-    "published": "Tue, 29 Dec 2026 11:10:34 GMT",
-    "collected_at": "2026-12-29T15:00:17.497173+03:30",
-    "filter_market_score": 22,
-    "market_score": 26,
-    "market_matches": {
-      "stock": [
-        "سهام",
-        "بازار سهام",
-        "بورس"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "معاملات"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "سهام",
-      "بازار سهام",
-      "بورس"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "مدیر نظارت بر بورس های سازمان بورس و اوراق بهادار از افزایش زمان معاملات بازار سهام از امروز سه شنبه ۸ دی ۱۴۰۵ خبر داد.",
-    "telegram_preview": "📰 زمان معاملات بازار سهام از امروز ۳۰ دقیقه افزایش می یابد\n\nمدیر نظارت بر بورس های سازمان بورس و اوراق بهادار از افزایش زمان معاملات بازار سهام از امروز سه شنبه ۸ دی ۱۴۰۵ خبر داد.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7057517/%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D8%B2-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B3%DB%B0-%D8%AF%D9%82%DB%8C%D9%82%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%85%DB%8C-%DB%8C%D8%A7%D8%A8%D8%AF"
   },
   {
     "source": "دنیای اقتصاد",
@@ -1351,68 +1020,6 @@
     "duplicate_count": 1,
     "full_text": "تعطیلی دو روزه بورس و تغییر برخی متغیرهای اثرگذار بر بازار سرمایه، شرایط پیش بینی بورس فردا 12 دی ماه را متفاوت کرده است.",
     "telegram_preview": "📰 پیش بینی بورس فردا شنبه ۱۲ دی ماه ۱۴۰۵/ دو محرک جدید برای ادامه صعود بازار سرمایه\n\nتعطیلی دو روزه بورس و تغییر برخی متغیرهای اثرگذار بر بازار سرمایه، شرایط پیش بینی بورس فردا 12 دی ماه را متفاوت کرده است.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318161-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B2-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AF%D9%88-%D9%85%D8%AD%D8%B1%DA%A9-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "بورس رکورد جدید زد/ ورود بیش از ۱۱ هزار میلیارد تومان پول حقیقی به بازار سهام",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317517-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B2%D8%AF-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B1%DB%B1-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%BE%D9%88%D9%84-%D8%AD%D9%82%DB%8C%D9%82%DB%8C-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85",
-    "summary": "بر اساس آمار نهایی، ۱۱ هزار و ۳۱۳ میلیارد تومان پول حقیقی وارد سهام، حق تقدم و صندوق های سهامی شد.",
-    "published": "Tue, 29 Dec 2026 10:34:00 +0000",
-    "collected_at": "2026-12-29T15:00:29.031420+03:30",
-    "filter_market_score": 21,
-    "market_score": 26,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس",
-        "سهام",
-        "بازار سهام"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رکورد",
-      "آمار"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "سهام",
-      "بازار سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "بر اساس آمار نهایی، ۱۱ هزار و ۳۱۳ میلیارد تومان پول حقیقی وارد سهام، حق تقدم و صندوق های سهامی شد.",
-    "telegram_preview": "📰 بورس رکورد جدید زد/ ورود بیش از ۱۱ هزار میلیارد تومان پول حقیقی به بازار سهام\n\nبر اساس آمار نهایی، ۱۱ هزار و ۳۱۳ میلیارد تومان پول حقیقی وارد سهام، حق تقدم و صندوق های سهامی شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317517-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B2%D8%AF-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B1%DB%B1-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%BE%D9%88%D9%84-%D8%AD%D9%82%DB%8C%D9%82%DB%8C-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85"
   },
   {
     "source": "دنیای اقتصاد",
@@ -1545,72 +1152,6 @@
     "duplicate_count": 1,
     "full_text": "قیمت طلا امروز با کاهش نسبت به روز گذشته، 3542 (سه هزار و پانصد و چهل و دو) دلار نرخ گذاری شد.",
     "telegram_preview": "📰 قیمت طلا امروز چهارشنبه ۹دی ۱۴۰۵ / کاهش قیمت طلا\n\nقیمت طلا امروز با کاهش نسبت به روز گذشته، 3542 (سه هزار و پانصد و چهل و دو) دلار نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317686-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت طلا امروز سه شنبه ۸دی ۱۴۰۵ / افزایش قیمت طلا",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317476-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
-    "summary": "قیمت طلا امروز با افزایش 2 دلاری نسبت به روز گذشته، 3,601 (سه هزار و ششصد و یک) دلار نرخ گذاری شد.",
-    "published": "Tue, 29 Dec 2026 10:43:52 +0000",
-    "collected_at": "2026-12-29T15:00:29.031371+03:30",
-    "filter_market_score": 18,
-    "market_score": 25,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ],
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت",
-      "نرخ"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 2,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "ارتباط با چند بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "قیمت طلا امروز با افزایش 2 دلاری نسبت به روز گذشته، 3,601 (سه هزار و ششصد و یک) دلار نرخ گذاری شد.",
-    "telegram_preview": "📰 قیمت طلا امروز سه شنبه ۸دی ۱۴۰۵ / افزایش قیمت طلا\n\nقیمت طلا امروز با افزایش 2 دلاری نسبت به روز گذشته، 3,601 (سه هزار و ششصد و یک) دلار نرخ گذاری شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317476-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7"
   },
   {
     "source": "دنیای اقتصاد",
@@ -2491,124 +2032,6 @@
     "telegram_preview": "📰 بازار خودرو در مارپیچ قیمت ها؛ ۹ خودرو گران شدند/ کاهش قیمت ۵ خودرو + جدول\n\nبا وجود افزایش قیمت دلار و بازگشت آن به محدوده ۲۹۴ هزار تومان، بازار خودرو روند قیمتی مشخصی را دنبال نمی کند. افزایش و کاهش هم زمان قیمت محصولات در تمامی بخش های بازار نشان می دهد که انتظارات تورمی و رکود معاملات همچنان در تقابل با یکدیگر قرار دارند.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317886-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%D9%85%D8%A7%D8%B1%D9%BE%DB%8C%DA%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%DB%B9-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%AF%D8%B1%D8%A7%D9%86-%D8%B4%D8%AF%D9%86%D8%AF-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%DB%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%D9%88%D9%84"
   },
   {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "همتی: مردم ارز خود را وارد چرخه اقتصادی کنند/ بانک مرکزی بازپرداخت ارزی سپرده ها را تضمین می کند",
-    "link": "https://www.khabaronline.ir/tiny/news-2320302",
-    "summary": "رئیس کل بانک مرکزی گفت: افرادی که بیش از ۱۰ هزار یورو دارند، می توانند در سامانه اظهار کنند و از شمول قاچاق خارج شوند.",
-    "published": "Tue, 29 Dec 2026 11:20:43 +0000",
-    "collected_at": "2026-12-29T15:00:43.291233+03:30",
-    "filter_market_score": 13,
-    "market_score": 20,
-    "market_matches": {
-      "currency": [
-        "ارز",
-        "یورو"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "یورو"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "بانک مرکزی"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز",
-      "یورو"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [
-      "بانک مرکزی"
-    ],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "عامل پراثر اقتصادی یا سیاسی",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "رئیس کل بانک مرکزی گفت: افرادی که بیش از ۱۰ هزار یورو دارند، می توانند در سامانه اظهار کنند و از شمول قاچاق خارج شوند.",
-    "telegram_preview": "📰 همتی: مردم ارز خود را وارد چرخه اقتصادی کنند/ بانک مرکزی بازپرداخت ارزی سپرده ها را تضمین می کند\n\nرئیس کل بانک مرکزی گفت: افرادی که بیش از ۱۰ هزار یورو دارند، می توانند در سامانه اظهار کنند و از شمول قاچاق خارج شوند.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/tiny/news-2320302"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "زمان معاملات بورس تغییر کرد+ جزئیات",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317511-%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%DA%A9%D8%B1%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA",
-    "summary": "زمان بندی جلسه معاملاتی در بازارهای بورس تهران و فرابورس از امروز نیم ساعت افزایش می یابد",
-    "published": "Tue, 29 Dec 2026 10:01:54 +0000",
-    "collected_at": "2026-12-29T15:00:29.031509+03:30",
-    "filter_market_score": 15,
-    "market_score": 19,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "فرابورس"
-      ]
-    },
-    "title_market_matches": {
-      "stock": [
-        "بورس"
-      ]
-    },
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "فرابورس"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "معاملات",
-      "تغییر",
-      "افزایش"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "فرابورس"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "زمان بندی جلسه معاملاتی در بازارهای بورس تهران و فرابورس از امروز نیم ساعت افزایش می یابد",
-    "telegram_preview": "📰 زمان معاملات بورس تغییر کرد+ جزئیات\n\nزمان بندی جلسه معاملاتی در بازارهای بورس تهران و فرابورس از امروز نیم ساعت افزایش می یابد\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317511-%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%DA%A9%D8%B1%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA"
-  },
-  {
     "source": "دنیای اقتصاد",
     "title": "قیمت طلا ۱۸ عیار امروز پنجشنبه ۱۰ دی۱۴۰۵ / افزایش قیمت طلا",
     "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317914-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
@@ -2663,62 +2086,6 @@
     "duplicate_count": 1,
     "full_text": "به 25 میلیون و 402 هزار و 900 تومان رسید.",
     "telegram_preview": "📰 قیمت طلا ۱۸ عیار امروز پنجشنبه ۱۰ دی۱۴۰۵ / افزایش قیمت طلا\n\nبه 25 میلیون و 402 هزار و 900 تومان رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317914-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "قیمت طلا ۱۸ عیار امروز سه شنبه ۸ دی۱۴۰۵ / افزایش قیمت طلا",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317475-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7",
-    "summary": "به 25 میلیون و 188 هزار و 200 تومان رسید.",
-    "published": "Tue, 29 Dec 2026 10:42:52 +0000",
-    "collected_at": "2026-12-29T15:00:29.031384+03:30",
-    "filter_market_score": 15,
-    "market_score": 18,
-    "market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "title_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "summary_market_matches": {
-      "gold": [
-        "طلا"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "افزایش",
-      "قیمت"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "high",
-    "filter_score_bonus": 6,
-    "gold_matches": [
-      "طلا"
-    ],
-    "currency_matches": [],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "به 25 میلیون و 188 هزار و 200 تومان رسید.",
-    "telegram_preview": "📰 قیمت طلا ۱۸ عیار امروز سه شنبه ۸ دی۱۴۰۵ / افزایش قیمت طلا\n\nبه 25 میلیون و 188 هزار و 200 تومان رسید.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317475-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7"
   },
   {
     "source": "خبرآنلاین اقتصادی",
@@ -2835,6 +2202,62 @@
     "duplicate_count": 1,
     "full_text": "سازمان تروریستی سنتکام ضمن تأکید بر ادامه تلاش برای خشکاندن منابع مالی ایران مدعی شد که ۴۷۵ میلیون دلار از دارایی های ارز دیجیتال ایران را توقیف کرده است.",
     "telegram_preview": "📰 ادعای سنتکام درباره توقیف ۴۷۵ میلیون دلار از دارایی های دیجیتال ایران\n\nسازمان تروریستی سنتکام ضمن تأکید بر ادامه تلاش برای خشکاندن منابع مالی ایران مدعی شد که ۴۷۵ میلیون دلار از دارایی های ارز دیجیتال ایران را توقیف کرده است.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7059968/%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%B3%D9%86%D8%AA%DA%A9%D8%A7%D9%85-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D9%88%D9%82%DB%8C%D9%81-%DB%B4%DB%B7%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B2-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84"
+  },
+  {
+    "source": "ایسنا",
+    "title": "بررسی راهکارهای جدید برای رفع تعهدات ارزی صادرکنندگان به افغانستان",
+    "link": "https://www.isna.ir/news/1405101106840/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%81%D8%B9-%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%DA%A9%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+    "summary": "معاون سازمان توسعه تجارت ایران از پیگیری ایجاد ریال آف شور(ریال برون مرزی) و بازگشت صرافی ها به چرخه ایفای تعهدات ارزی برای رفع مشکلات صادرکنندگان به افغانستان خبر داد و گفت: پیشنهاد اتاق بازرگانی برای تعیین تکلیف تعهدات ارزی گذشته صادرکنندگان از طریق بررسی صورت های مالی و تاییدیه های مالیاتی نیز در کارگروه تخصصی با حضور نمایندگان بانک مرکزی و سازمان امور مالیاتی بررسی خواهد شد.",
+    "published": "Sat, 02 Jan 2027 00:10:00 GMT",
+    "collected_at": "2027-01-02T03:57:08.083015+03:30",
+    "filter_market_score": 12,
+    "market_score": 18,
+    "market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "title_market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "summary_market_matches": {
+      "currency": [
+        "ارز"
+      ]
+    },
+    "full_text_market_matches": {},
+    "driver_matches": [
+      "بانک مرکزی"
+    ],
+    "major_event_matches": [],
+    "signal_matches": [],
+    "filter_reason": "relevant_market_news",
+    "filter_applied": true,
+    "priority": "high",
+    "filter_score_bonus": 6,
+    "gold_matches": [],
+    "currency_matches": [
+      "ارز"
+    ],
+    "stock_matches": [],
+    "high_impact_matches": [
+      "بانک مرکزی"
+    ],
+    "medium_impact_matches": [],
+    "has_numeric_evidence": false,
+    "market_count": 1,
+    "ranking_reasons": [
+      "ارتباط بازار در عنوان",
+      "ارتباط بازار در خلاصه",
+      "عامل پراثر اقتصادی یا سیاسی",
+      "امتیاز کمکی مرحله فیلتر"
+    ],
+    "ranking_applied": true,
+    "duplicate_count": 1,
+    "full_text": "معاون سازمان توسعه تجارت ایران از پیگیری ایجاد ریال آف شور(ریال برون مرزی) و بازگشت صرافی ها به چرخه ایفای تعهدات ارزی برای رفع مشکلات صادرکنندگان به افغانستان خبر داد و گفت: پیشنهاد اتاق بازرگانی برای تعیین تکلیف تعهدات ارزی گذشته صادرکنندگان از طریق بررسی صورت های مالی و تاییدیه های مالیاتی نیز در کارگروه تخصصی با حضور نمایندگان بانک مرکزی و سازمان امور مالیاتی بررسی خواهد شد.",
+    "telegram_preview": "📰 بررسی راهکارهای جدید برای رفع تعهدات ارزی صادرکنندگان به افغانستان\n\nمعاون سازمان توسعه تجارت ایران از پیگیری ایجاد ریال آف شور(ریال برون مرزی) و بازگشت صرافی ها به چرخه ایفای تعهدات ارزی برای رفع مشکلات صادرکنندگان به افغانستان خبر داد و گفت: پیشنهاد اتاق بازرگانی برای تعیین تکلیف تعهدات ارزی گذشته صادرکنندگان از طریق بررسی صورت های مالی و تاییدیه های مالیاتی نیز در کارگروه تخصصی با حضور نمایندگان بانک مرکزی و سازمان امور مالیاتی بررسی خواهد شد.\n\n📌 منبع: ایسنا\n\n🔗 https://www.isna.ir/news/1405101106840/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%81%D8%B9-%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%DA%A9%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86"
   },
   {
     "source": "تابناک",
@@ -3485,57 +2908,6 @@
     "telegram_preview": "📰 سنندج در انتظار دو طلای خانگی کشتی آزاد؛ پرسته و عظیمی به فینال رسیدند\n\nگروه استان ها - در نخستین روز رقابت های کشتی آزاد بزرگسالان قهرمانی کشور و انتخابی تیم ملی در سنندج، امیر پرسته و محمدمبین عظیمی، دو نماینده کردستان، با شکست حریفان خود به دیدار فینال راه یافتند و در آستانه کسب دو مدال طلا برای میزبان قرار گرفتند.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4211656/%D8%B3%D9%86%D9%86%D8%AF%D8%AC-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AF%D9%88-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AE%D8%A7%D9%86%DA%AF%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%BE%D8%B1%D8%B3%D8%AA%D9%87-%D9%88-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D8%A8%D9%87-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86%D8%AF"
   },
   {
-    "source": "دنیای اقتصاد",
-    "title": "همتی: بازگشت ارزی خوداظهاری ارزهای در اختیار مردم را تضمین می کنیم",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317510-%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%AE%D9%88%D8%AF%D8%A7%D8%B8%D9%87%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1-%D9%85%D8%B1%D8%AF%D9%85-%D8%B1%D8%A7-%D8%AA%D8%B6%D9%85%DB%8C%D9%86-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85",
-    "summary": "عبدالناصر همتی گفت : در صورت خود اظهاری ارزهای مردم و ارائه آن به بانک، بازگشت ارزی آن را تضمین می کنیم.",
-    "published": "Tue, 29 Dec 2026 09:44:15 +0000",
-    "collected_at": "2026-12-29T15:00:29.031520+03:30",
-    "filter_market_score": 10,
-    "market_score": 14,
-    "market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "title_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "summary_market_matches": {
-      "currency": [
-        "ارز"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "ارز"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در عنوان",
-      "ارتباط بازار در خلاصه",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "عبدالناصر همتی گفت : در صورت خود اظهاری ارزهای مردم و ارائه آن به بانک، بازگشت ارزی آن را تضمین می کنیم.",
-    "telegram_preview": "📰 همتی: بازگشت ارزی خوداظهاری ارزهای در اختیار مردم را تضمین می کنیم\n\nعبدالناصر همتی گفت : در صورت خود اظهاری ارزهای مردم و ارائه آن به بانک، بازگشت ارزی آن را تضمین می کنیم.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317510-%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A7%D8%B1%D8%B2%DB%8C-%D8%AE%D9%88%D8%AF%D8%A7%D8%B8%D9%87%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1-%D9%85%D8%B1%D8%AF%D9%85-%D8%B1%D8%A7-%D8%AA%D8%B6%D9%85%DB%8C%D9%86-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85"
-  },
-  {
     "source": "مشرق",
     "title": "محاصره دریایی ایران میلیاردها دلار هزینه روی دست آمریکا گذاشت",
     "link": "https://www.mashreghnews.ir/news/1862830/%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%D9%87%D8%A7-%D8%AF%D9%84%D8%A7%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D9%88%DB%8C-%D8%AF%D8%B3%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
@@ -4098,106 +3470,6 @@
     "telegram_preview": "📰 ضربه تازه ترامپ به اقتصاد سومالی / کاخ سفید راه حواله های دلاری را بست\n\nکاخ سفید در بیانیه ای اعلام کرد که رئیس جمهوری آمریکا فرمان اجرایی ممنوعیت انتقال پول به سومالی از مبدأ آمریکا یا از طریق آن را امضا کرده است.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4317918-%D8%B6%D8%B1%D8%A8%D9%87-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A8%D9%87-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%B3%D9%88%D9%85%D8%A7%D9%84%DB%8C-%DA%A9%D8%A7%D8%AE-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B1%D8%A7%D9%87-%D8%AD%D9%88%D8%A7%D9%84%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B3%D8%AA"
   },
   {
-    "source": "مهر",
-    "title": "رشد بازارهای آسیا و اروپا در برابر افت وال استریت",
-    "link": "https://www.mehrnews.com/news/7057520/%D8%B1%D8%B4%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7-%D9%88-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%A7%D9%81%D8%AA-%D9%88%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA%D8%B1%DB%8C%D8%AA",
-    "summary": "بازارهای سهام جهان امروز روندی متفاوت را تجربه کردند؛ شاخص های آسیایی و اروپایی عمدتاً رشد کردند، اما وال استریت تحت فشار سهام فناوری با افت شاخص های اصلی مواجه شد.",
-    "published": "Tue, 29 Dec 2026 11:20:26 GMT",
-    "collected_at": "2026-12-29T15:00:17.497081+03:30",
-    "filter_market_score": 7,
-    "market_score": 11,
-    "market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "stock": [
-        "سهام"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد",
-      "افت",
-      "روند"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "سهام"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "بازارهای سهام جهان امروز روندی متفاوت را تجربه کردند؛ شاخص های آسیایی و اروپایی عمدتاً رشد کردند، اما وال استریت تحت فشار سهام فناوری با افت شاخص های اصلی مواجه شد.",
-    "telegram_preview": "📰 رشد بازارهای آسیا و اروپا در برابر افت وال استریت\n\nبازارهای سهام جهان امروز روندی متفاوت را تجربه کردند؛ شاخص های آسیایی و اروپایی عمدتاً رشد کردند، اما وال استریت تحت فشار سهام فناوری با افت شاخص های اصلی مواجه شد.\n\n📌 منبع: مهر\n\n🔗 https://www.mehrnews.com/news/7057520/%D8%B1%D8%B4%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7-%D9%88-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%A7%D9%81%D8%AA-%D9%88%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA%D8%B1%DB%8C%D8%AA"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "کارآمد برترین نهاد در حوزه تأمین مالی از طریق انتشار اوراق شد",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4317514-%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D8%AF-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%86%D9%87%D8%A7%D8%AF-%D8%AF%D8%B1-%D8%AD%D9%88%D8%B2%D9%87-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D9%85%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%B7%D8%B1%DB%8C%D9%82-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%B4%D8%AF",
-    "summary": "گروه مالی کارآمد در هشتمین همایش تأمین مالی فینکو، برای سومین سال متوالی موفق به کسب عنوان برتر شد و این بار به عنوان برترین نهاد در حوزه تأمین مالی از طریق انتشار اوراق معرفی شد. این موفقیت در ادامه افتخارات این گروه در دو دوره گذشته همایش به دست آمده است؛ رویدادی که به عنوان یکی از گردهمایی های تخصصی و مهم حوزه تأمین مالی بازار سرمایه، با هدف شناسایی و تقدیر از نهادهای اثرگذار این صنعت برگزار می شود. هشتمین همایش تامین مالی با عنوان «تأمین مالی در شرایط تعلیق اقتصادی؛ راهکارهای تجهیز منابع و تداوم فعالیت بنگاه ها» و با حضور معصومه آقاپور مشاور رئیس جمهور در امور همکاری های اقتصادی و عضو شورای عالی بورس، عباس علی آبادی، وزیر نیرو و حجت الله صیدی، رئیس سازمان بورس و اوراق بهادار برگزار و گروه مالی کارآمد موفق به کسب عنوان برترین در حوزه تأمین مالی از طریق انتشار اوراق شد.",
-    "published": "Tue, 29 Dec 2026 10:10:00 +0000",
-    "collected_at": "2026-12-29T15:00:29.031469+03:30",
-    "filter_market_score": 8,
-    "market_score": 10,
-    "market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "stock": [
-        "بورس",
-        "بازار سرمایه"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بورس",
-      "بازار سرمایه"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": false,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "گروه مالی کارآمد در هشتمین همایش تأمین مالی فینکو، برای سومین سال متوالی موفق به کسب عنوان برتر شد و این بار به عنوان برترین نهاد در حوزه تأمین مالی از طریق انتشار اوراق معرفی شد. این موفقیت در ادامه افتخارات این گروه در دو دوره گذشته همایش به دست آمده است؛ رویدادی که به عنوان یکی از گردهمایی های تخصصی و مهم حوزه تأمین مالی بازار سرمایه، با هدف شناسایی و تقدیر از نهادهای اثرگذار این صنعت برگزار می شود. هشتمین همایش تامین مالی با عنوان «تأمین مالی در شرایط تعلیق اقتصادی؛ راهکارهای تجهیز منابع و تداوم فعالیت بنگاه ها» و با حضور معصومه آقاپور مشاور رئیس جمهور در امور همکاری های اقتصادی و عضو شورای عالی بورس، عباس علی آبادی، وزیر نیرو و حجت الله صیدی، رئیس سازمان بورس و اوراق بهادار برگزار و گروه مالی کارآمد موفق به کسب عنوان برترین در حوزه تأمین مالی از طریق انتشار اوراق شد.",
-    "telegram_preview": "📰 کارآمد برترین نهاد در حوزه تأمین مالی از طریق انتشار اوراق شد\n\nگروه مالی کارآمد در هشتمین همایش تأمین مالی فینکو، برای سومین سال متوالی موفق به کسب عنوان برتر شد و این بار به عنوان برترین نهاد در حوزه تأمین مالی از طریق انتشار اوراق معرفی شد. این موفقیت در ادامه افتخارات این گروه در دو دوره گذشته همایش به دست آمده است؛ رویدادی که به عنوان یکی از گردهمایی های تخصصی و مهم حوزه تأمین مالی بازار سرمایه، با هدف شناسایی و تقدیر از نهادهای اثرگذار این صنعت برگزار می شود. هشتمین همایش تامین مالی با عنوان «تأمین مالی در شرایط تعلیق اقتصادی؛ راهکارهای تجهیز منابع و تداوم فعالیت بنگاه ها» و با حضور معصومه آقاپور مشاور رئیس جمهور در امور همکاری های اقتصادی و عضو شورای عالی بورس، عباس علی آبادی، وزیر نیرو و حجت الله صیدی، رئیس سازمان بورس و اوراق بهادار برگزار و گروه مالی کارآمد موفق به کسب عنوان برترین در حوزه تأمین مالی از طریق انتشار اوراق شد.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-96/4317514-%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D8%AF-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%86%D9%87%D8%A7%D8%AF-%D8%AF%D8%B1-%D8%AD%D9%88%D8%B2%D9%87-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D9%85%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%B7%D8%B1%DB%8C%D9%82-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%B4%D8%AF"
-  },
-  {
     "source": "ایسنا",
     "title": "ثروتمندترین های جهان برای چهارمین سال متوالی ثروتمندتر شدند",
     "link": "https://www.isna.ir/news/1405101006389/%D8%AB%D8%B1%D9%88%D8%AA%D9%85%D9%86%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%B3%D8%A7%D9%84-%D9%85%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D8%AB%D8%B1%D9%88%D8%AA%D9%85%D9%86%D8%AF%D8%AA%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
@@ -4344,55 +3616,6 @@
     "duplicate_count": 1,
     "full_text": "رئیس قوه قضاییه گفت: خطاب به تمامی تراستی ها و اشخاصی که ارز دریافت کرده یا از محل صادرات مکلف به ایفای تعهدات ارزی هستند، تأکید می کنم که پیش از ورود دستگاه قضایی، خودشان برای رفع تعهدات و تسویه بدهی های ارزی اقدام کنند.",
     "telegram_preview": "📰 هشدار قاطع رئیس قوه قضاییه خطاب به تراستی ها؛ پیش از ورود دستگاه قضایی، بدهی ها را تسویه کنید\n\nرئیس قوه قضاییه گفت: خطاب به تمامی تراستی ها و اشخاصی که ارز دریافت کرده یا از محل صادرات مکلف به ایفای تعهدات ارزی هستند، تأکید می کنم که پیش از ورود دستگاه قضایی، خودشان برای رفع تعهدات و تسویه بدهی های ارزی اقدام کنند.\n\n📌 منبع: مشرق\n\n🔗 https://www.mashreghnews.ir/news/1862574/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%82%D8%A7%D8%B7%D8%B9-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%82%D9%88%D9%87-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C%D9%87-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%A8%D9%87-%D8%AA%D8%B1%D8%A7%D8%B3%D8%AA%DB%8C-%D9%87%D8%A7-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%88%D8%B1%D9%88%D8%AF-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87"
-  },
-  {
-    "source": "خبرآنلاین اقتصادی",
-    "title": "واکنش سخنگوی دولت به ماجرای بازنگشتن درآمد فروش نفت توسط تراستی ها؛ در شورای عالی امنیت ملی در حال بررسی است",
-    "link": "https://www.khabaronline.ir/tiny/news-2320355",
-    "summary": "فاطمه مهاجرانی، سخنگوی دولت، در پاسخ به پرسشی درباره ادعای برخی نمایندگان مجلس مبنی بر بازنگشتن ۹ میلیارد دلار از درآمد حاصل از فروش ۸۶ میلیون بشکه نفت توسط چهار تراستی، اعلام کرد که این موضوع در شورای عالی امنیت ملی در حال بررسی است.",
-    "published": "Tue, 29 Dec 2026 11:27:15 +0000",
-    "collected_at": "2026-12-29T15:00:43.291192+03:30",
-    "filter_market_score": 7,
-    "market_score": 10,
-    "market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "currency": [
-        "دلار"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [
-      "نفت"
-    ],
-    "major_event_matches": [],
-    "signal_matches": [],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 6,
-    "gold_matches": [],
-    "currency_matches": [
-      "دلار"
-    ],
-    "stock_matches": [],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "فاطمه مهاجرانی، سخنگوی دولت، در پاسخ به پرسشی درباره ادعای برخی نمایندگان مجلس مبنی بر بازنگشتن ۹ میلیارد دلار از درآمد حاصل از فروش ۸۶ میلیون بشکه نفت توسط چهار تراستی، اعلام کرد که این موضوع در شورای عالی امنیت ملی در حال بررسی است.",
-    "telegram_preview": "📰 واکنش سخنگوی دولت به ماجرای بازنگشتن درآمد فروش نفت توسط تراستی ها؛ در شورای عالی امنیت ملی در حال بررسی است\n\nفاطمه مهاجرانی، سخنگوی دولت، در پاسخ به پرسشی درباره ادعای برخی نمایندگان مجلس مبنی بر بازنگشتن ۹ میلیارد دلار از درآمد حاصل از فروش ۸۶ میلیون بشکه نفت توسط چهار تراستی، اعلام کرد که این موضوع در شورای عالی امنیت ملی در حال بررسی است.\n\n📌 منبع: خبرآنلاین اقتصادی\n\n🔗 https://www.khabaronline.ir/tiny/news-2320355"
   },
   {
     "source": "مهر",
@@ -4589,56 +3812,6 @@
     "duplicate_count": 1,
     "full_text": "ظرفیت صدور واحدهای سرمایه گذاری صندوق درآمد ثابت «اعتماد» کارگزاری بانک ملی ایران با افزایش ۷ میلیارد و ۳۵۰ میلیون واحدی، از ۳۰ میلیارد به ۳۷ میلیارد و ۳۵۰ میلیون واحد رسید.",
     "telegram_preview": "📰 ظرفیت صندوق سرمایه گذاری اعتماد کارگزاری بانک ملی ایران\n\nظرفیت صدور واحدهای سرمایه گذاری صندوق درآمد ثابت «اعتماد» کارگزاری بانک ملی ایران با افزایش ۷ میلیارد و ۳۵۰ میلیون واحدی، از ۳۰ میلیارد به ۳۷ میلیارد و ۳۵۰ میلیون واحد رسید.\n\n📌 منبع: تابناک\n\n🔗 https://tabnak.ir/fa/news/4211582/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86"
-  },
-  {
-    "source": "دنیای اقتصاد",
-    "title": "کدام سهم بانکی را بخریم؟ پاسخ تازه ویستا به سرمایه گذاران",
-    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B1-104/4317505-%DA%A9%D8%AF%D8%A7%D9%85-%D8%B3%D9%87%D9%85-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%AE%D8%B1%DB%8C%D9%85-%D9%BE%D8%A7%D8%B3%D8%AE-%D8%AA%D8%A7%D8%B2%D9%87-%D9%88%DB%8C%D8%B3%D8%AA%D8%A7-%D8%A8%D9%87-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%D8%A7%D9%86",
-    "summary": "از میان ۱۶ نماد بانکی حاضر در بازار سرمایه، کدام یک ظرفیت بیشتری برای رشد دارد؟ این پرسشی است که بسیاری از علاقه مندان به سرمایه گذاری در صنعت بانکداری با آن مواجه اند. سبدگردان ویستا با معرفی صندوق بخشی بانکی «امضا»، راهکار تازه ای برای پاسخ به این پرسش ارائه کرده است.",
-    "published": "Tue, 29 Dec 2026 08:51:00 +0000",
-    "collected_at": "2026-12-29T15:00:29.031606+03:30",
-    "filter_market_score": 5,
-    "market_score": 10,
-    "market_matches": {
-      "stock": [
-        "بازار سرمایه"
-      ]
-    },
-    "title_market_matches": {},
-    "summary_market_matches": {
-      "stock": [
-        "بازار سرمایه"
-      ]
-    },
-    "full_text_market_matches": {},
-    "driver_matches": [],
-    "major_event_matches": [],
-    "signal_matches": [
-      "رشد"
-    ],
-    "filter_reason": "relevant_market_news",
-    "filter_applied": true,
-    "priority": "medium",
-    "filter_score_bonus": 5,
-    "gold_matches": [],
-    "currency_matches": [],
-    "stock_matches": [
-      "بازار سرمایه"
-    ],
-    "high_impact_matches": [],
-    "medium_impact_matches": [],
-    "has_numeric_evidence": true,
-    "market_count": 1,
-    "ranking_reasons": [
-      "ارتباط بازار در خلاصه",
-      "نشانه اطلاعات کاربردی بازار",
-      "وجود عدد در متن",
-      "امتیاز کمکی مرحله فیلتر"
-    ],
-    "ranking_applied": true,
-    "duplicate_count": 1,
-    "full_text": "از میان ۱۶ نماد بانکی حاضر در بازار سرمایه، کدام یک ظرفیت بیشتری برای رشد دارد؟ این پرسشی است که بسیاری از علاقه مندان به سرمایه گذاری در صنعت بانکداری با آن مواجه اند. سبدگردان ویستا با معرفی صندوق بخشی بانکی «امضا»، راهکار تازه ای برای پاسخ به این پرسش ارائه کرده است.",
-    "telegram_preview": "📰 کدام سهم بانکی را بخریم؟ پاسخ تازه ویستا به سرمایه گذاران\n\nاز میان ۱۶ نماد بانکی حاضر در بازار سرمایه، کدام یک ظرفیت بیشتری برای رشد دارد؟ این پرسشی است که بسیاری از علاقه مندان به سرمایه گذاری در صنعت بانکداری با آن مواجه اند. سبدگردان ویستا با معرفی صندوق بخشی بانکی «امضا»، راهکار تازه ای برای پاسخ به این پرسش ارائه کرده است.\n\n📌 منبع: دنیای اقتصاد\n\n🔗 https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B1-104/4317505-%DA%A9%D8%AF%D8%A7%D9%85-%D8%B3%D9%87%D9%85-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%AE%D8%B1%DB%8C%D9%85-%D9%BE%D8%A7%D8%B3%D8%AE-%D8%AA%D8%A7%D8%B2%D9%87-%D9%88%DB%8C%D8%B3%D8%AA%D8%A7-%D8%A8%D9%87-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%D8%A7%D9%86"
   },
   {
     "source": "مهر",
