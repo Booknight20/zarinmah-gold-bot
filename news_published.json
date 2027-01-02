@@ -70142,5 +70142,69 @@
     "expected_parts": 1,
     "telegram_last_sent_at": "2027-01-02T07:09:37.288751+00:00",
     "telegram_message_id": 5589
+  },
+  "03c0768a71a607ea83326947343b3924b017e700b44063b12ef2aeef60b88bdc": {
+    "title": "نرخ دلار، طلا و یورو امروز شنبه ۱۲ دی ۱۴۰۵ / کاهش قیمت طلا و سکه",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318342-%D9%86%D8%B1%D8%AE-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7-%DB%8C%D9%88%D8%B1%D9%88-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87",
+    "telegram_message_ids": [
+      5591
+    ],
+    "eitaa_message_ids": [
+      null
+    ],
+    "group_message_ids": [],
+    "content_hash": "15342503219d2f353f317725fb9312ef23ba0eead4dd8d602ac4ac510d954f9a",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2027-01-02T14:25:41.036238+00:00",
+    "telegram_message_id": 5591
+  },
+  "bf13c764d4dbeea0c284286be3b2cd599faf1c4bfc78ba59665d781453fd460f": {
+    "title": "قیمت دلار، یورو و درهم امروز شنبه ۱۲دی ۱۴۰۵/ کاهش قیمت دلار",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318337-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88-%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AF%D9%84%D8%A7%D8%B1",
+    "telegram_message_ids": [
+      5592
+    ],
+    "eitaa_message_ids": [
+      null
+    ],
+    "group_message_ids": [],
+    "content_hash": "8634efbba03de7df138a5be86ad602e44df387268d807bc3d2dba4ee16ff060b",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2027-01-02T14:26:13.921821+00:00",
+    "telegram_message_id": 5592
+  },
+  "3dc0806863ed33a65bcc613afd46a0953f327abe11bbff38941d71f68d576fec": {
+    "title": "قیمت سکه، نیم سکه و ربع سکه امروز شنبه ۱۲ دی ۱۴۰۵ / کاهش قیمت سکه",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318340-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%B3%DA%A9%D9%87",
+    "telegram_message_ids": [
+      5593
+    ],
+    "eitaa_message_ids": [
+      null
+    ],
+    "group_message_ids": [],
+    "content_hash": "cdd716bd1bcbfc140f29c548e654f6c519166badbf6d8caf9e30ed17efc0ed13",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2027-01-02T14:26:46.839820+00:00",
+    "telegram_message_id": 5593
+  },
+  "108a8ce65ed0449fe1b9917a8341d5764aa2ee34eb5bfb0ad8761a78a23b50a0": {
+    "title": "بهترین بروکر فارکس برای ایرانیان برای سال ۲۰۲۷؛ مقایسه ترید طلا، پشتیبانی و راهکارهای دسترسی",
+    "source": "دنیای اقتصاد",
+    "link": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B1-104/4318369-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%B1%D9%88%DA%A9%D8%B1-%D9%81%D8%A7%D8%B1%DA%A9%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B7-%D9%85%D9%82%D8%A7%DB%8C%D8%B3%D9%87-%D8%AA%D8%B1%DB%8C%D8%AF-%D8%B7%D9%84%D8%A7-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D9%88-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C",
+    "telegram_message_ids": [
+      5594
+    ],
+    "eitaa_message_ids": [
+      null
+    ],
+    "group_message_ids": [],
+    "content_hash": "8ea145bd52697c3bc554e98cb1354f8083c29d09942b08239a7e4ae3b68ae51a",
+    "expected_parts": 1,
+    "telegram_last_sent_at": "2027-01-02T14:27:21.650547+00:00",
+    "telegram_message_id": 5594
   }
 }
